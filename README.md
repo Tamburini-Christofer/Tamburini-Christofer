@@ -49,7 +49,9 @@ const christofer = {
 
 <br />
 
----
+<hr />
+
+<br />
 
 <h2 align="center">Tech Stack & Competenze</h2>
 
@@ -117,7 +119,7 @@ const christofer = {
 
 <br />
 
----
+<hr />
 
 <h2 align="center">Progetti in Evidenza</h2>
 <p align="center">10 progetti selezionati in ordine cronologico (dal più recente), tra applicazioni Full Stack, Frontend e UI Design.</p>
