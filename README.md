@@ -122,7 +122,7 @@ const christofer = {
   <tr>
     <td width="40%" align="center" valign="middle">
       <a href="https://github.com/Tamburini-Christofer/Cv-Vetrina">
-        <img src="./assets/previews/cv-vetrina.png?v=7" width="320" height="192" alt="CV Vetrina Preview" />
+        <img src="./assets/previews/cv-vetrina.png?v=8" width="320" height="192" alt="CV Vetrina Preview" />
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
@@ -147,7 +147,7 @@ const christofer = {
 
   <tr>
     <td width="40%" align="center" valign="middle">
-      <img src="./assets/chrisbook-preview.png?v=7" width="320" height="192" alt="ChrisBook Preview" />
+      <img src="./assets/chrisbook-preview.png?v=8" width="320" height="192" alt="ChrisBook Preview" />
     </td>
     <td width="60%" align="left" valign="middle">
       <br />
@@ -171,7 +171,7 @@ const christofer = {
 
   <tr>
     <td width="40%" align="center" valign="middle">
-      <img src="./assets/chriscash-preview.png?v=7" width="320" height="192" alt="ChrisCash Preview" />
+      <img src="./assets/chriscash-preview.png?v=8" width="320" height="192" alt="ChrisCash Preview" />
     </td>
     <td width="60%" align="left" valign="middle">
       <br />
@@ -195,7 +195,7 @@ const christofer = {
 
   <tr>
     <td width="40%" align="center" valign="middle">
-      <img src="./assets/chrisdo-preview.png?v=7" width="320" height="192" alt="ChrisDo Preview" />
+      <img src="./assets/chrisdo-preview.png?v=8" width="320" height="192" alt="ChrisDo Preview" />
     </td>
     <td width="60%" align="left" valign="middle">
       <br />
@@ -219,7 +219,7 @@ const christofer = {
 
   <tr>
     <td width="40%" align="center" valign="middle">
-      <img src="./assets/chrisgym-preview.png?v=7" width="320" height="192" alt="ChrisGym Preview" />
+      <img src="./assets/chrisgym-preview.png?v=8" width="320" height="192" alt="ChrisGym Preview" />
     </td>
     <td width="60%" align="left" valign="middle">
       <br />
@@ -243,7 +243,7 @@ const christofer = {
 
   <tr>
     <td width="40%" align="center" valign="middle">
-      <img src="./assets/chrisfood-preview.png?v=7" width="320" height="192" alt="ChrisFood Preview" />
+      <img src="./assets/chrisfood-preview.png?v=8" width="320" height="192" alt="ChrisFood Preview" />
     </td>
     <td width="60%" align="left" valign="middle">
       <br />
@@ -267,7 +267,7 @@ const christofer = {
 
   <tr>
     <td width="40%" align="center" valign="middle">
-      <img src="./assets/chrisnd-preview.png?v=7" width="320" height="192" alt="Chris&D Preview" />
+      <img src="./assets/chrisnd-preview.png?v=8" width="320" height="192" alt="Chris&D Preview" />
     </td>
     <td width="60%" align="left" valign="middle">
       <br />
@@ -292,7 +292,7 @@ const christofer = {
   <tr>
     <td width="40%" align="center" valign="middle">
       <a href="https://github.com/Tamburini-Christofer/progetto-finale-spec-frontend-front">
-        <img src="./assets/previews/final-frontend.png?v=7" width="320" height="192" alt="Final Project Frontend Preview" />
+        <img src="./assets/previews/final-frontend.png?v=8" width="320" height="192" alt="Final Project Frontend Preview" />
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
@@ -318,7 +318,7 @@ const christofer = {
   <tr>
     <td width="40%" align="center" valign="middle">
       <a href="https://github.com/Tamburini-Christofer/Magic-TheGathering">
-        <img src="./assets/previews/magic-mtg.png?v=7" width="320" height="192" alt="Magic The Gathering Preview" />
+        <img src="./assets/previews/magic-mtg.png?v=8" width="320" height="192" alt="Magic The Gathering Preview" />
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
@@ -344,7 +344,7 @@ const christofer = {
   <tr>
     <td width="40%" align="center" valign="middle">
       <a href="https://github.com/Tamburini-Christofer/booroad-cs5-main">
-        <img src="./assets/previews/booroad.png?v=7" width="320" height="192" alt="BooRoad Preview" />
+        <img src="./assets/previews/booroad.png?v=8" width="320" height="192" alt="BooRoad Preview" />
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
@@ -370,7 +370,7 @@ const christofer = {
   <tr>
     <td width="40%" align="center" valign="middle">
       <a href="https://github.com/Tamburini-Christofer/FrontendMentor-1-Tailwindcss">
-        <img src="./assets/previews/tailwind-landing.png?v=7" width="320" height="192" alt="Tailwind CSS Landing Preview" />
+        <img src="./assets/previews/tailwind-landing.png?v=8" width="320" height="192" alt="Tailwind CSS Landing Preview" />
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
@@ -396,7 +396,7 @@ const christofer = {
   <tr>
     <td width="40%" align="center" valign="middle">
       <a href="https://github.com/Tamburini-Christofer/Junior-Ex_Front-browser-extensions-manager-ui-main">
-        <img src="./assets/previews/browser-extensions.png?v=7" width="320" height="192" alt="Browser Extensions Manager UI Preview" />
+        <img src="./assets/previews/browser-extensions.png?v=8" width="320" height="192" alt="Browser Extensions Manager UI Preview" />
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
@@ -422,7 +422,7 @@ const christofer = {
   <tr>
     <td width="40%" align="center" valign="middle">
       <a href="https://github.com/Tamburini-Christofer/Special-Art-Supermario">
-        <img src="./assets/previews/super-mario.png?v=7" width="320" height="192" alt="Speciale Super Mario Preview" />
+        <img src="./assets/previews/super-mario.png?v=8" width="320" height="192" alt="Speciale Super Mario Preview" />
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
