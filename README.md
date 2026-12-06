@@ -120,8 +120,7 @@ const christofer = {
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
-      <h3>1. CV Vetrina</h3>
-      <sub>Portfolio & Curriculum Interattivo · Dic 2026</sub>
+      <p><strong>1. CV Vetrina</strong><br /><sub>Portfolio & Curriculum Interattivo · Dic 2026</sub></p>
       <p>Sito vetrina personale pensato per presentare a colpo d'occhio competenze, formazione, certificazioni, esperienze lavorative e progetti svolti.</p>
       <ul>
         <li>Navigazione fluida a sezioni, effetto typewriter e animazioni CSS su scroll.</li>
@@ -143,8 +142,7 @@ const christofer = {
       <img src="./assets/chrisbook-preview.jpg" width="320" alt="ChrisBook Preview" />
     </td>
     <td width="60%" align="left" valign="middle">
-      <h3>2. ChrisBook — Book Companion</h3>
-      <sub>Libreria 3D & Catalogo · Dic 2026</sub>
+      <p><strong>2. ChrisBook — Book Companion</strong><br /><sub>Libreria 3D & Catalogo · Dic 2026</sub></p>
       <p>Web App responsive per catalogare libri, manga e graphic novel con scaffale 3D interattivo, copertine editoriali e statistiche di lettura.</p>
       <ul>
         <li>Mensole 3D con ispezione volumi, citazioni, segnalibri e carrello acquisti drag-and-drop.</li>
@@ -166,8 +164,7 @@ const christofer = {
       <img src="./assets/chriscash-preview.jpg" width="320" alt="ChrisCash Preview" />
     </td>
     <td width="60%" align="left" valign="middle">
-      <h3>3. ChrisCash — Expense Companion</h3>
-      <sub>PWA Finanza Personale · Dic 2026</sub>
+      <p><strong>3. ChrisCash — Expense Companion</strong><br /><sub>PWA Finanza Personale · Dic 2026</sub></p>
       <p>Applicazione web progressiva (PWA) per il controllo del budget, previsioni di liquidità, gestione conti e analisi delle spese personali.</p>
       <ul>
         <li>Uscite, entrate, giroconti, tetti mensili, simulazioni acquisti, abbonamenti e rate BNPL.</li>
@@ -189,8 +186,7 @@ const christofer = {
       <img src="./assets/chrisdo-preview.jpg" width="320" alt="ChrisDo Preview" />
     </td>
     <td width="60%" align="left" valign="middle">
-      <h3>4. ChrisDo — Task Companion</h3>
-      <sub>PWA Produttività & Gamification · Nov 2026</sub>
+      <p><strong>4. ChrisDo — Task Companion</strong><br /><sub>PWA Produttività & Gamification · Nov 2026</sub></p>
       <p>Applicazione web progressiva per la pianificazione giornaliera e settimanale a due livelli (Macro-Trofei e Micro-Task) con motore XP.</p>
       <ul>
         <li>Riporto automatico task, timer integrati, Quest sbloccabili e rarità dei trofei.</li>
@@ -212,8 +208,7 @@ const christofer = {
       <img src="./assets/chrisgym-preview.jpg" width="320" alt="ChrisGym Preview" />
     </td>
     <td width="60%" align="left" valign="middle">
-      <h3>5. ChrisGym — Gym Companion</h3>
-      <sub>PWA Allenamento & Analytics · Dic 2026</sub>
+      <p><strong>5. ChrisGym — Gym Companion</strong><br /><sub>PWA Allenamento & Analytics · Dic 2026</sub></p>
       <p>Web App per programmazione atletica, tracciamento del volume allenante e analisi delle metriche corporee con Angular Signals.</p>
       <ul>
         <li>Split settimanale, timer di recupero automatico, database 890+ esercizi con mappa anatomica.</li>
@@ -235,8 +230,7 @@ const christofer = {
       <img src="./assets/chrisfood-preview.jpg" width="320" alt="ChrisFood Preview" />
     </td>
     <td width="60%" align="left" valign="middle">
-      <h3>6. ChrisFood — Food Companion</h3>
-      <sub>PWA Nutrizione & Meal Planning · Dic 2026</sub>
+      <p><strong>6. ChrisFood — Food Companion</strong><br /><sub>PWA Nutrizione & Meal Planning · Dic 2026</sub></p>
       <p>Web App basata su Svelte 5 Runes per pianificazione nutrizionale, calcolo scientifico della resa Crudo vs Cotto e gestione dispensa.</p>
       <ul>
         <li>Diete su 52 settimane con drag-and-drop, scanner Open Food Facts e ricette multi-ingrediente.</li>
@@ -258,8 +252,7 @@ const christofer = {
       <img src="./assets/chrisnd-preview.jpg" width="320" alt="Chris&D Preview" />
     </td>
     <td width="60%" align="left" valign="middle">
-      <h3>7. Chris&D — D&D Companion</h3>
-      <sub>Piattaforma GDR & Tavolo 3D · Nov 2026</sub>
+      <p><strong>7. Chris&D — D&D Companion</strong><br /><sub>Piattaforma GDR & Tavolo 3D · Nov 2026</sub></p>
       <p>Piattaforma interattiva per Dungeons & Dragons 5e con wizard creazione personaggio a 9 tappe, schermo del Master e tavolo virtuale.</p>
       <ul>
         <li>Scheda multipagina, compendio regole SRD 5.1, generatori procedurali e motore dadi 3D.</li>
@@ -283,8 +276,7 @@ const christofer = {
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
-      <h3>8. Final Project Frontend</h3>
-      <sub>WebApp Film & Comparatore · Feb 2026</sub>
+      <p><strong>8. Final Project Frontend</strong><br /><sub>WebApp Film & Comparatore · Feb 2026</sub></p>
       <p>Applicazione React per cercare, filtrare, ordinare e confrontare fino a 4 film contemporaneamente, salvando i titoli preferiti.</p>
       <ul>
         <li>Ricerca dinamica, filtri combinati e comparatore side-by-side multi-elemento.</li>
@@ -308,8 +300,7 @@ const christofer = {
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
-      <h3>9. Magic: The Gathering</h3>
-      <sub>WebApp API Carte · Feb 2026</sub>
+      <p><strong>9. Magic: The Gathering</strong><br /><sub>WebApp API Carte · Feb 2026</sub></p>
       <p>Applicazione dedicata al gioco di carte Magic: The Gathering per consultare il catalogo tramite chiamate asincrone a REST API esterne.</p>
       <ul>
         <li>Ricerca in tempo reale per nome, colore, rarità ed espansione delle carte.</li>
@@ -333,8 +324,7 @@ const christofer = {
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
-      <h3>10. BooRoad</h3>
-      <sub>Gestione Viaggi & Contatti · Nov 2025</sub>
+      <p><strong>10. BooRoad</strong><br /><sub>Gestione Viaggi & Contatti · Nov 2025</sub></p>
       <p>Applicazione web collaborativa per organizzare itinerari di viaggio e rubrica dei partecipanti con layout a griglia e schede interattive.</p>
       <ul>
         <li>Aggiunta dinamica di nuovi viaggi/contatti e navigazione tra viste di dettaglio.</li>
@@ -358,8 +348,7 @@ const christofer = {
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
-      <h3>11. Christofer Tamburini — Il Sito</h3>
-      <sub>Portfolio & Design System · Apr 2026</sub>
+      <p><strong>11. Christofer Tamburini — Il Sito</strong><br /><sub>Portfolio & Design System · Apr 2026</sub></p>
       <p>Sito web personale sviluppato e documentato passo dopo passo, dalla progettazione della macro-struttura fino all'implementazione.</p>
       <ul>
         <li>Workflow completo: architettura su Draw.io, wireframe/prototipo Figma e codice React.</li>
@@ -383,8 +372,7 @@ const christofer = {
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
-      <h3>12. Landing Page Tailwind CSS</h3>
-      <sub>UI & Responsive Design · Mag 2026</sub>
+      <p><strong>12. Landing Page Tailwind CSS</strong><br /><sub>UI & Responsive Design · Mag 2026</sub></p>
       <p>Interfaccia frontend moderna progettata con Tailwind CSS per tradurre un mockup in una pagina responsive fedele al pixel.</p>
       <ul>
         <li>Approccio utility-first con attenzione a spaziatura, tipografia e gerarchia visiva.</li>
@@ -408,8 +396,7 @@ const christofer = {
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
-      <h3>13. Mythos Grecia</h3>
-      <sub>Applicazione Web TypeScript · Giu 2026</sub>
+      <p><strong>13. Mythos Grecia</strong><br /><sub>Applicazione Web TypeScript · Giu 2026</sub></p>
       <p>Applicazione web interattiva dedicata alla mitologia greca per esplorare divinità, eroi, leggende e schede tematiche.</p>
       <ul>
         <li>Tipizzazione rigorosa con interfacce TypeScript per modelli dati e componenti.</li>
