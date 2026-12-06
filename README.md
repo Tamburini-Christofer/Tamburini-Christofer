@@ -132,7 +132,7 @@ const christofer = {
     <td width="60%" align="left" valign="middle">
       <br />
       <p><img src="./assets/titles/proj/cv-vetrina.svg?v=2" height="26" alt="CV Vetrina" /><br /><sub>Portfolio & Curriculum Interattivo · Dic 2026</sub><br />
-      <img src="./assets/badges/proj/html5.svg?v=5" width="90" height="20" alt="HTML5" /> <img src="./assets/badges/proj/css3.svg?v=5" width="90" height="20" alt="CSS3" /> <img src="./assets/badges/proj/javascript.svg?v=5" width="90" height="20" alt="JavaScript" /></p>
+      <img src="./assets/badges/proj/html5.svg?v=6" width="90" height="25" alt="HTML5" /> <img src="./assets/badges/proj/css3.svg?v=6" width="90" height="25" alt="CSS3" /> <img src="./assets/badges/proj/javascript.svg?v=6" width="90" height="25" alt="JavaScript" /></p>
       <p>Sito vetrina personale pensato per presentare a colpo d'occhio competenze, formazione, certificazioni, esperienze lavorative e progetti svolti.</p>
       <ul>
         <li>Navigazione fluida a sezioni, effetto typewriter e animazioni CSS su scroll.</li>
@@ -150,7 +150,7 @@ const christofer = {
     <td width="60%" align="left" valign="middle">
       <br />
       <p><img src="./assets/titles/proj/chrisbook.svg?v=2" height="26" alt="ChrisBook — Book Companion" /><br /><sub>Libreria 3D & Catalogo · Dic 2026</sub><br />
-      <img src="./assets/badges/proj/react-19.svg?v=5" width="90" height="20" alt="React 19" /> <img src="./assets/badges/proj/typescript.svg?v=5" width="90" height="20" alt="TypeScript" /> <img src="./assets/badges/proj/tailwindcss.svg?v=5" width="90" height="20" alt="Tailwind CSS" /></p>
+      <img src="./assets/badges/proj/react-19.svg?v=6" width="90" height="25" alt="React 19" /> <img src="./assets/badges/proj/typescript.svg?v=6" width="90" height="25" alt="TypeScript" /> <img src="./assets/badges/proj/tailwindcss.svg?v=6" width="90" height="25" alt="Tailwind CSS" /></p>
       <p>Web App responsive per catalogare libri, manga e graphic novel con scaffale 3D interattivo, copertine editoriali e statistiche di lettura.</p>
       <ul>
         <li>Mensole 3D con ispezione volumi, citazioni, segnalibri e carrello acquisti drag-and-drop.</li>
@@ -168,7 +168,7 @@ const christofer = {
     <td width="60%" align="left" valign="middle">
       <br />
       <p><img src="./assets/titles/proj/chriscash.svg?v=2" height="26" alt="ChrisCash — Expense Companion" /><br /><sub>PWA Finanza Personale · Dic 2026</sub><br />
-      <img src="./assets/badges/proj/solidjs.svg?v=5" width="90" height="20" alt="Solid.js" /> <img src="./assets/badges/proj/typescript.svg?v=5" width="90" height="20" alt="TypeScript" /> <img src="./assets/badges/proj/tailwindcss.svg?v=5" width="90" height="20" alt="Tailwind CSS" /></p>
+      <img src="./assets/badges/proj/solidjs.svg?v=6" width="90" height="25" alt="Solid.js" /> <img src="./assets/badges/proj/typescript.svg?v=6" width="90" height="25" alt="TypeScript" /> <img src="./assets/badges/proj/tailwindcss.svg?v=6" width="90" height="25" alt="Tailwind CSS" /></p>
       <p>Applicazione web progressiva (PWA) per il controllo del budget, previsioni di liquidità, gestione conti e analisi delle spese personali.</p>
       <ul>
         <li>Uscite, entrate, giroconti, tetti mensili, simulazioni acquisti, abbonamenti e rate BNPL.</li>
@@ -186,7 +186,7 @@ const christofer = {
     <td width="60%" align="left" valign="middle">
       <br />
       <p><img src="./assets/titles/proj/chrisdo.svg?v=2" height="26" alt="ChrisDo — Task Companion" /><br /><sub>PWA Produttività & Gamification · Nov 2026</sub><br />
-      <img src="./assets/badges/proj/react-19.svg?v=5" width="90" height="20" alt="React 19" /> <img src="./assets/badges/proj/typescript.svg?v=5" width="90" height="20" alt="TypeScript" /> <img src="./assets/badges/proj/tailwindcss.svg?v=5" width="90" height="20" alt="Tailwind CSS" /></p>
+      <img src="./assets/badges/proj/react-19.svg?v=6" width="90" height="25" alt="React 19" /> <img src="./assets/badges/proj/typescript.svg?v=6" width="90" height="25" alt="TypeScript" /> <img src="./assets/badges/proj/tailwindcss.svg?v=6" width="90" height="25" alt="Tailwind CSS" /></p>
       <p>Applicazione web progressiva per la pianificazione giornaliera e settimanale a due livelli (Macro-Trofei e Micro-Task) con motore XP.</p>
       <ul>
         <li>Riporto automatico task, timer integrati, Quest sbloccabili e rarità dei trofei.</li>
@@ -204,7 +204,7 @@ const christofer = {
     <td width="60%" align="left" valign="middle">
       <br />
       <p><img src="./assets/titles/proj/chrisgym.svg?v=2" height="26" alt="ChrisGym — Gym Companion" /><br /><sub>PWA Allenamento & Analytics · Dic 2026</sub><br />
-      <img src="./assets/badges/proj/angular-18.svg?v=5" width="90" height="20" alt="Angular 18" /> <img src="./assets/badges/proj/typescript.svg?v=5" width="90" height="20" alt="TypeScript" /> <img src="./assets/badges/proj/scss.svg?v=5" width="90" height="20" alt="SCSS" /></p>
+      <img src="./assets/badges/proj/angular-18.svg?v=6" width="90" height="25" alt="Angular 18" /> <img src="./assets/badges/proj/typescript.svg?v=6" width="90" height="25" alt="TypeScript" /> <img src="./assets/badges/proj/scss.svg?v=6" width="90" height="25" alt="SCSS" /></p>
       <p>Web App per programmazione atletica, tracciamento del volume allenante e analisi delle metriche corporee con Angular Signals.</p>
       <ul>
         <li>Split settimanale, timer di recupero automatico, database 890+ esercizi con mappa anatomica.</li>
@@ -222,7 +222,7 @@ const christofer = {
     <td width="60%" align="left" valign="middle">
       <br />
       <p><img src="./assets/titles/proj/chrisfood.svg?v=2" height="26" alt="ChrisFood — Food Companion" /><br /><sub>PWA Nutrizione & Meal Planning · Dic 2026</sub><br />
-      <img src="./assets/badges/proj/svelte-5.svg?v=5" width="90" height="20" alt="Svelte 5" /> <img src="./assets/badges/proj/javascript.svg?v=5" width="90" height="20" alt="JavaScript" /> <img src="./assets/badges/proj/tailwindcss.svg?v=5" width="90" height="20" alt="Tailwind CSS" /></p>
+      <img src="./assets/badges/proj/svelte-5.svg?v=6" width="90" height="25" alt="Svelte 5" /> <img src="./assets/badges/proj/javascript.svg?v=6" width="90" height="25" alt="JavaScript" /> <img src="./assets/badges/proj/tailwindcss.svg?v=6" width="90" height="25" alt="Tailwind CSS" /></p>
       <p>Web App basata su Svelte 5 Runes per pianificazione nutrizionale, calcolo scientifico della resa Crudo vs Cotto e gestione dispensa.</p>
       <ul>
         <li>Diete su 52 settimane con drag-and-drop, scanner Open Food Facts e ricette multi-ingrediente.</li>
@@ -240,7 +240,7 @@ const christofer = {
     <td width="60%" align="left" valign="middle">
       <br />
       <p><img src="./assets/titles/proj/chrisnd.svg?v=2" height="26" alt="Chris&D — D&D Companion" /><br /><sub>Piattaforma GDR & Tavolo 3D · Nov 2026</sub><br />
-      <img src="./assets/badges/proj/vuejs-3.svg?v=5" width="90" height="20" alt="Vue.js 3" /> <img src="./assets/badges/proj/typescript.svg?v=5" width="90" height="20" alt="TypeScript" /> <img src="./assets/badges/proj/tailwindcss.svg?v=5" width="90" height="20" alt="Tailwind CSS" /></p>
+      <img src="./assets/badges/proj/vuejs-3.svg?v=6" width="90" height="25" alt="Vue.js 3" /> <img src="./assets/badges/proj/typescript.svg?v=6" width="90" height="25" alt="TypeScript" /> <img src="./assets/badges/proj/tailwindcss.svg?v=6" width="90" height="25" alt="Tailwind CSS" /></p>
       <p>Piattaforma interattiva per Dungeons & Dragons 5e con wizard creazione personaggio a 9 tappe, schermo del Master e tavolo virtuale.</p>
       <ul>
         <li>Scheda multipagina, compendio regole SRD 5.1, generatori procedurali e motore dadi 3D.</li>
@@ -260,7 +260,7 @@ const christofer = {
     <td width="60%" align="left" valign="middle">
       <br />
       <p><img src="./assets/titles/proj/final-frontend.svg?v=2" height="26" alt="Final Project Frontend" /><br /><sub>WebApp Film & Comparatore · Feb 2026</sub><br />
-      <img src="./assets/badges/proj/react.svg?v=5" width="90" height="20" alt="React" /> <img src="./assets/badges/proj/javascript.svg?v=5" width="90" height="20" alt="JavaScript" /> <img src="./assets/badges/proj/css3.svg?v=5" width="90" height="20" alt="CSS3" /></p>
+      <img src="./assets/badges/proj/react.svg?v=6" width="90" height="25" alt="React" /> <img src="./assets/badges/proj/javascript.svg?v=6" width="90" height="25" alt="JavaScript" /> <img src="./assets/badges/proj/css3.svg?v=6" width="90" height="25" alt="CSS3" /></p>
       <p>Applicazione React per cercare, filtrare, ordinare e confrontare fino a 4 film contemporaneamente, salvando i titoli preferiti.</p>
       <ul>
         <li>Ricerca dinamica, filtri combinati e comparatore side-by-side multi-elemento.</li>
@@ -280,7 +280,7 @@ const christofer = {
     <td width="60%" align="left" valign="middle">
       <br />
       <p><img src="./assets/titles/proj/magic-mtg.svg?v=2" height="26" alt="Magic: The Gathering" /><br /><sub>WebApp API Carte · Feb 2026</sub><br />
-      <img src="./assets/badges/proj/react.svg?v=5" width="90" height="20" alt="React" /> <img src="./assets/badges/proj/rest-api.svg?v=5" width="90" height="20" alt="REST API" /> <img src="./assets/badges/proj/css3.svg?v=5" width="90" height="20" alt="CSS3" /></p>
+      <img src="./assets/badges/proj/react.svg?v=6" width="90" height="25" alt="React" /> <img src="./assets/badges/proj/rest-api.svg?v=6" width="90" height="25" alt="REST API" /> <img src="./assets/badges/proj/css3.svg?v=6" width="90" height="25" alt="CSS3" /></p>
       <p>Applicazione dedicata al gioco di carte Magic: The Gathering per consultare il catalogo tramite chiamate asincrone a REST API esterne.</p>
       <ul>
         <li>Ricerca in tempo reale per nome, colore, rarità ed espansione delle carte.</li>
@@ -300,7 +300,7 @@ const christofer = {
     <td width="60%" align="left" valign="middle">
       <br />
       <p><img src="./assets/titles/proj/booroad.svg?v=2" height="26" alt="BooRoad" /><br /><sub>Gestione Viaggi & Contatti · Nov 2025</sub><br />
-      <img src="./assets/badges/proj/react.svg?v=5" width="90" height="20" alt="React" /> <img src="./assets/badges/proj/javascript.svg?v=5" width="90" height="20" alt="JavaScript" /> <img src="./assets/badges/proj/bootstrap.svg?v=5" width="90" height="20" alt="Bootstrap" /></p>
+      <img src="./assets/badges/proj/react.svg?v=6" width="90" height="25" alt="React" /> <img src="./assets/badges/proj/javascript.svg?v=6" width="90" height="25" alt="JavaScript" /> <img src="./assets/badges/proj/bootstrap.svg?v=6" width="90" height="25" alt="Bootstrap" /></p>
       <p>Applicazione web collaborativa per organizzare itinerari di viaggio e rubrica dei partecipanti con layout a griglia e schede interattive.</p>
       <ul>
         <li>Aggiunta dinamica di nuovi viaggi/contatti e navigazione tra viste di dettaglio.</li>
@@ -320,7 +320,7 @@ const christofer = {
     <td width="60%" align="left" valign="middle">
       <br />
       <p><img src="./assets/titles/proj/tailwind-landing.svg?v=2" height="26" alt="Landing Page Tailwind CSS" /><br /><sub>UI & Responsive Design · Mag 2026</sub><br />
-      <img src="./assets/badges/proj/tailwindcss.svg?v=5" width="90" height="20" alt="Tailwind CSS" /> <img src="./assets/badges/proj/html5.svg?v=5" width="90" height="20" alt="HTML5" /> <img src="./assets/badges/proj/css3.svg?v=5" width="90" height="20" alt="CSS3" /></p>
+      <img src="./assets/badges/proj/tailwindcss.svg?v=6" width="90" height="25" alt="Tailwind CSS" /> <img src="./assets/badges/proj/html5.svg?v=6" width="90" height="25" alt="HTML5" /> <img src="./assets/badges/proj/css3.svg?v=6" width="90" height="25" alt="CSS3" /></p>
       <p>Interfaccia frontend moderna progettata con Tailwind CSS per tradurre un mockup in una pagina responsive fedele al pixel.</p>
       <ul>
         <li>Approccio utility-first con attenzione a spaziatura, tipografia e gerarchia visiva.</li>
@@ -340,7 +340,7 @@ const christofer = {
     <td width="60%" align="left" valign="middle">
       <br />
       <p><img src="./assets/titles/proj/browser-extensions.svg?v=2" height="26" alt="Browser Extensions Manager UI" /><br /><sub>Dashboard Interattiva · Set 2025</sub><br />
-      <img src="./assets/badges/proj/html5.svg?v=5" width="90" height="20" alt="HTML5" /> <img src="./assets/badges/proj/css3.svg?v=5" width="90" height="20" alt="CSS3" /> <img src="./assets/badges/proj/javascript.svg?v=5" width="90" height="20" alt="JavaScript" /></p>
+      <img src="./assets/badges/proj/html5.svg?v=6" width="90" height="25" alt="HTML5" /> <img src="./assets/badges/proj/css3.svg?v=6" width="90" height="25" alt="CSS3" /> <img src="./assets/badges/proj/javascript.svg?v=6" width="90" height="25" alt="JavaScript" /></p>
       <p>Interfaccia web per gestire, filtrare e attivare estensioni del browser con griglia responsive e componenti UI dinamici.</p>
       <ul>
         <li>Filtri di stato (All / Active / Inactive), toggle interattivi e rimozione card.</li>
@@ -360,7 +360,7 @@ const christofer = {
     <td width="60%" align="left" valign="middle">
       <br />
       <p><img src="./assets/titles/proj/super-mario.svg?v=2" height="26" alt="Speciale: Super Mario" /><br /><sub>CSS Grid Pixel Art · Set 2025</sub><br />
-      <img src="./assets/badges/proj/html5.svg?v=5" width="90" height="20" alt="HTML5" /> <img src="./assets/badges/proj/css3.svg?v=5" width="90" height="20" alt="CSS3" /> <img src="./assets/badges/proj/css-grid.svg?v=5" width="90" height="20" alt="CSS Grid" /></p>
+      <img src="./assets/badges/proj/html5.svg?v=6" width="90" height="25" alt="HTML5" /> <img src="./assets/badges/proj/css3.svg?v=6" width="90" height="25" alt="CSS3" /> <img src="./assets/badges/proj/css-grid.svg?v=6" width="90" height="25" alt="CSS Grid" /></p>
       <p>Riproduzione del primo livello di Super Mario realizzata interamente in HTML e CSS puro sfruttando la potenza di CSS Display Grid.</p>
       <ul>
         <li>Costruzione della scena a griglia senza immagini raster né librerie esterne.</li>
