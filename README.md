@@ -122,7 +122,7 @@ const christofer = {
   <tr>
     <td width="40%" align="center" valign="middle">
       <a href="https://github.com/Tamburini-Christofer/Cv-Vetrina">
-        <img src="https://raw.githubusercontent.com/Tamburini-Christofer/Cv-Vetrina/main/Completato/desktop.png" width="320" alt="CV Vetrina Preview" />
+        <img src="./assets/previews/cv-vetrina.png" width="320" height="192" alt="CV Vetrina Preview" />
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
@@ -147,7 +147,7 @@ const christofer = {
 
   <tr>
     <td width="40%" align="center" valign="middle">
-      <img src="./assets/chrisbook-preview.png" width="320" alt="ChrisBook Preview" />
+      <img src="./assets/chrisbook-preview.png" width="320" height="192" alt="ChrisBook Preview" />
     </td>
     <td width="60%" align="left" valign="middle">
       <br />
@@ -171,7 +171,7 @@ const christofer = {
 
   <tr>
     <td width="40%" align="center" valign="middle">
-      <img src="./assets/chriscash-preview.png" width="320" alt="ChrisCash Preview" />
+      <img src="./assets/chriscash-preview.png" width="320" height="192" alt="ChrisCash Preview" />
     </td>
     <td width="60%" align="left" valign="middle">
       <br />
@@ -195,7 +195,7 @@ const christofer = {
 
   <tr>
     <td width="40%" align="center" valign="middle">
-      <img src="./assets/chrisdo-preview.png" width="320" alt="ChrisDo Preview" />
+      <img src="./assets/chrisdo-preview.png" width="320" height="192" alt="ChrisDo Preview" />
     </td>
     <td width="60%" align="left" valign="middle">
       <br />
@@ -219,7 +219,7 @@ const christofer = {
 
   <tr>
     <td width="40%" align="center" valign="middle">
-      <img src="./assets/chrisgym-preview.png" width="320" alt="ChrisGym Preview" />
+      <img src="./assets/chrisgym-preview.png" width="320" height="192" alt="ChrisGym Preview" />
     </td>
     <td width="60%" align="left" valign="middle">
       <br />
@@ -243,7 +243,7 @@ const christofer = {
 
   <tr>
     <td width="40%" align="center" valign="middle">
-      <img src="./assets/chrisfood-preview.png" width="320" alt="ChrisFood Preview" />
+      <img src="./assets/chrisfood-preview.png" width="320" height="192" alt="ChrisFood Preview" />
     </td>
     <td width="60%" align="left" valign="middle">
       <br />
@@ -267,7 +267,7 @@ const christofer = {
 
   <tr>
     <td width="40%" align="center" valign="middle">
-      <img src="./assets/chrisnd-preview.png" width="320" alt="Chris&D Preview" />
+      <img src="./assets/chrisnd-preview.png" width="320" height="192" alt="Chris&D Preview" />
     </td>
     <td width="60%" align="left" valign="middle">
       <br />
@@ -292,7 +292,7 @@ const christofer = {
   <tr>
     <td width="40%" align="center" valign="middle">
       <a href="https://github.com/Tamburini-Christofer/progetto-finale-spec-frontend-front">
-        <img src="https://raw.githubusercontent.com/Tamburini-Christofer/progetto-finale-spec-frontend-front/master/public/complete/preferiti.png" width="320" alt="Final Project Frontend Preview" />
+        <img src="./assets/previews/final-frontend.png" width="320" height="192" alt="Final Project Frontend Preview" />
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
@@ -318,7 +318,7 @@ const christofer = {
   <tr>
     <td width="40%" align="center" valign="middle">
       <a href="https://github.com/Tamburini-Christofer/Magic-TheGathering">
-        <img src="https://raw.githubusercontent.com/Tamburini-Christofer/Magic-TheGathering/main/public/Completato/Screenshot%202026-01-13%20141310.png" width="320" alt="Magic The Gathering Preview" />
+        <img src="./assets/previews/magic-mtg.png" width="320" height="192" alt="Magic The Gathering Preview" />
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
@@ -344,7 +344,7 @@ const christofer = {
   <tr>
     <td width="40%" align="center" valign="middle">
       <a href="https://github.com/Tamburini-Christofer/booroad-cs5-main">
-        <img src="https://raw.githubusercontent.com/Tamburini-Christofer/booroad-cs5-main/main/Completate/HomePage.png" height="200" alt="BooRoad Preview" />
+        <img src="./assets/previews/booroad.png" width="320" height="192" alt="BooRoad Preview" />
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
@@ -370,7 +370,7 @@ const christofer = {
   <tr>
     <td width="40%" align="center" valign="middle">
       <a href="https://github.com/Tamburini-Christofer/Christofer.Tamburini.il.sito">
-        <img src="https://raw.githubusercontent.com/Tamburini-Christofer/Christofer.Tamburini.il.sito/main/Complete-per-readme/3.a.HomepageCode.png" height="200" alt="Christofer Tamburini Il Sito Preview" />
+        <img src="./assets/previews/il-sito.png" width="320" height="192" alt="Christofer Tamburini Il Sito Preview" />
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
@@ -396,7 +396,7 @@ const christofer = {
   <tr>
     <td width="40%" align="center" valign="middle">
       <a href="https://github.com/Tamburini-Christofer/FrontendMentor-1-Tailwindcss">
-        <img src="https://raw.githubusercontent.com/Tamburini-Christofer/FrontendMentor-1-Tailwindcss/main/CompleteImg/2.a.FinitoDextop.png" width="320" alt="Tailwind CSS Landing Preview" />
+        <img src="./assets/previews/tailwind-landing.png" width="320" height="192" alt="Tailwind CSS Landing Preview" />
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
@@ -422,7 +422,7 @@ const christofer = {
   <tr>
     <td width="40%" align="center" valign="middle">
       <a href="https://github.com/Tamburini-Christofer/Progetto-2-TypeScript-Mythos-Grecia">
-        <img src="https://raw.githubusercontent.com/Tamburini-Christofer/Progetto-2-TypeScript-Mythos-Grecia/main/public/Dextop.png" height="200" alt="Mythos Grecia Preview" />
+        <img src="./assets/previews/mythos-grecia.png" width="320" height="192" alt="Mythos Grecia Preview" />
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
