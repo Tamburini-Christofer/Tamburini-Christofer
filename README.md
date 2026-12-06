@@ -134,11 +134,11 @@ const christofer = {
         <li>Download immediato del CV in PDF e modulo di contatto integrato.</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/HTML5-131824?style=flat-square&logo=html5&logoColor=93c5fd" alt="HTML5" />
-        <img src="https://img.shields.io/badge/CSS3-131824?style=flat-square&logo=css3&logoColor=93c5fd" alt="CSS3" />
-        <img src="https://img.shields.io/badge/JavaScript-131824?style=flat-square&logo=javascript&logoColor=93c5fd" alt="JavaScript" />
+        <img src="./assets/badges/proj/html5.svg" width="115" height="26" alt="HTML5" />
+        <img src="./assets/badges/proj/css3.svg" width="115" height="26" alt="CSS3" />
+        <img src="./assets/badges/proj/javascript.svg" width="115" height="26" alt="JavaScript" />
         <a href="https://github.com/Tamburini-Christofer/Cv-Vetrina">
-          <img src="https://img.shields.io/badge/Vedi_Repository-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
+          <img src="./assets/badges/proj/vedi-repository.svg" width="155" height="26" alt="Vedi Repository" />
         </a>
       </p>
       <br />
@@ -158,11 +158,11 @@ const christofer = {
         <li>Compilazione rapida tramite Open Library, scanner ISBN da fotocamera (ZXing Wasm) e export JSON.</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/React_19-131824?style=flat-square&logo=react&logoColor=93c5fd" alt="React 19" />
-        <img src="https://img.shields.io/badge/TypeScript-131824?style=flat-square&logo=typescript&logoColor=93c5fd" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/Tailwind_CSS-131824?style=flat-square&logo=tailwindcss&logoColor=93c5fd" alt="Tailwind CSS" />
+        <img src="./assets/badges/proj/react-19.svg" width="115" height="26" alt="React 19" />
+        <img src="./assets/badges/proj/typescript.svg" width="115" height="26" alt="TypeScript" />
+        <img src="./assets/badges/proj/tailwindcss.svg" width="115" height="26" alt="Tailwind CSS" />
         <a href="mailto:christofer.tamburini92@gmail.com?subject=Richiesta%20codice%20ChrisBook">
-          <img src="https://img.shields.io/badge/Privato_%C2%B7_Su_richiesta-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Privato Su richiesta" />
+          <img src="./assets/badges/proj/privato-su-richiesta.svg" width="155" height="26" alt="Privato · Su richiesta" />
         </a>
       </p>
       <br />
@@ -182,11 +182,11 @@ const christofer = {
         <li>OCR locale per scontrini, sync PocketBase/Docker offline-first ed export A4/PDF e CSV.</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Solid.js-131824?style=flat-square&logo=solid&logoColor=93c5fd" alt="Solid.js" />
-        <img src="https://img.shields.io/badge/TypeScript-131824?style=flat-square&logo=typescript&logoColor=93c5fd" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/Tailwind_CSS-131824?style=flat-square&logo=tailwindcss&logoColor=93c5fd" alt="Tailwind CSS" />
+        <img src="./assets/badges/proj/solidjs.svg" width="115" height="26" alt="Solid.js" />
+        <img src="./assets/badges/proj/typescript.svg" width="115" height="26" alt="TypeScript" />
+        <img src="./assets/badges/proj/tailwindcss.svg" width="115" height="26" alt="Tailwind CSS" />
         <a href="mailto:christofer.tamburini92@gmail.com?subject=Richiesta%20codice%20ChrisCash">
-          <img src="https://img.shields.io/badge/Privato_%C2%B7_Su_richiesta-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Privato Su richiesta" />
+          <img src="./assets/badges/proj/privato-su-richiesta.svg" width="155" height="26" alt="Privato · Su richiesta" />
         </a>
       </p>
       <br />
@@ -206,11 +206,11 @@ const christofer = {
         <li>Architettura 100% locale con Heatmap annuale, trend XP ed export report A4/PDF.</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/React_19-131824?style=flat-square&logo=react&logoColor=93c5fd" alt="React 19" />
-        <img src="https://img.shields.io/badge/TypeScript-131824?style=flat-square&logo=typescript&logoColor=93c5fd" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/Tailwind_CSS-131824?style=flat-square&logo=tailwindcss&logoColor=93c5fd" alt="Tailwind CSS" />
+        <img src="./assets/badges/proj/react-19.svg" width="115" height="26" alt="React 19" />
+        <img src="./assets/badges/proj/typescript.svg" width="115" height="26" alt="TypeScript" />
+        <img src="./assets/badges/proj/tailwindcss.svg" width="115" height="26" alt="Tailwind CSS" />
         <a href="mailto:christofer.tamburini92@gmail.com?subject=Richiesta%20codice%20ChrisDo">
-          <img src="https://img.shields.io/badge/Privato_%C2%B7_Su_richiesta-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Privato Su richiesta" />
+          <img src="./assets/badges/proj/privato-su-richiesta.svg" width="155" height="26" alt="Privato · Su richiesta" />
         </a>
       </p>
       <br />
@@ -230,11 +230,11 @@ const christofer = {
         <li>Tracking peso, BMI, TDEE, sicurezza PIN, sync PocketBase offline-first e stampa schede A4.</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Angular_18-131824?style=flat-square&logo=angular&logoColor=93c5fd" alt="Angular 18" />
-        <img src="https://img.shields.io/badge/TypeScript-131824?style=flat-square&logo=typescript&logoColor=93c5fd" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/SCSS-131824?style=flat-square&logo=sass&logoColor=93c5fd" alt="SCSS" />
+        <img src="./assets/badges/proj/angular-18.svg" width="115" height="26" alt="Angular 18" />
+        <img src="./assets/badges/proj/typescript.svg" width="115" height="26" alt="TypeScript" />
+        <img src="./assets/badges/proj/scss.svg" width="115" height="26" alt="SCSS" />
         <a href="mailto:christofer.tamburini92@gmail.com?subject=Richiesta%20codice%20ChrisGym">
-          <img src="https://img.shields.io/badge/Privato_%C2%B7_Su_richiesta-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Privato Su richiesta" />
+          <img src="./assets/badges/proj/privato-su-richiesta.svg" width="155" height="26" alt="Privato · Su richiesta" />
         </a>
       </p>
       <br />
@@ -254,11 +254,11 @@ const christofer = {
         <li>Dispensa/frigo virtuale con scarico scorte, idratazione, digiuno intermittente e report PDF A4.</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Svelte_5-131824?style=flat-square&logo=svelte&logoColor=93c5fd" alt="Svelte 5" />
-        <img src="https://img.shields.io/badge/JavaScript-131824?style=flat-square&logo=javascript&logoColor=93c5fd" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/Tailwind_CSS-131824?style=flat-square&logo=tailwindcss&logoColor=93c5fd" alt="Tailwind CSS" />
+        <img src="./assets/badges/proj/svelte-5.svg" width="115" height="26" alt="Svelte 5" />
+        <img src="./assets/badges/proj/javascript.svg" width="115" height="26" alt="JavaScript" />
+        <img src="./assets/badges/proj/tailwindcss.svg" width="115" height="26" alt="Tailwind CSS" />
         <a href="mailto:christofer.tamburini92@gmail.com?subject=Richiesta%20codice%20ChrisFood">
-          <img src="https://img.shields.io/badge/Privato_%C2%B7_Su_richiesta-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Privato Su richiesta" />
+          <img src="./assets/badges/proj/privato-su-richiesta.svg" width="155" height="26" alt="Privato · Su richiesta" />
         </a>
       </p>
       <br />
@@ -278,11 +278,11 @@ const christofer = {
         <li>Architettura Local-First reattiva con Pinia e import/export completo delle campagne in JSON.</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Vue.js_3-131824?style=flat-square&logo=vuedotjs&logoColor=93c5fd" alt="Vue.js 3" />
-        <img src="https://img.shields.io/badge/TypeScript-131824?style=flat-square&logo=typescript&logoColor=93c5fd" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/Tailwind_CSS-131824?style=flat-square&logo=tailwindcss&logoColor=93c5fd" alt="Tailwind CSS" />
+        <img src="./assets/badges/proj/vuejs-3.svg" width="115" height="26" alt="Vue.js 3" />
+        <img src="./assets/badges/proj/typescript.svg" width="115" height="26" alt="TypeScript" />
+        <img src="./assets/badges/proj/tailwindcss.svg" width="115" height="26" alt="Tailwind CSS" />
         <a href="mailto:christofer.tamburini92@gmail.com?subject=Richiesta%20codice%20Chris%26D">
-          <img src="https://img.shields.io/badge/Privato_%C2%B7_Su_richiesta-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Privato Su richiesta" />
+          <img src="./assets/badges/proj/privato-su-richiesta.svg" width="155" height="26" alt="Privato · Su richiesta" />
         </a>
       </p>
       <br />
@@ -304,11 +304,11 @@ const christofer = {
         <li>Gestione stato globale per lista preferiti e viste di dettaglio.</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/React-131824?style=flat-square&logo=react&logoColor=93c5fd" alt="React" />
-        <img src="https://img.shields.io/badge/JavaScript-131824?style=flat-square&logo=javascript&logoColor=93c5fd" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/CSS3-131824?style=flat-square&logo=css3&logoColor=93c5fd" alt="CSS3" />
+        <img src="./assets/badges/proj/react.svg" width="115" height="26" alt="React" />
+        <img src="./assets/badges/proj/javascript.svg" width="115" height="26" alt="JavaScript" />
+        <img src="./assets/badges/proj/css3.svg" width="115" height="26" alt="CSS3" />
         <a href="https://github.com/Tamburini-Christofer/progetto-finale-spec-frontend-front">
-          <img src="https://img.shields.io/badge/Vedi_Repository-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
+          <img src="./assets/badges/proj/vedi-repository.svg" width="155" height="26" alt="Vedi Repository" />
         </a>
       </p>
       <br />
@@ -330,11 +330,11 @@ const christofer = {
         <li>Visualizzazione dettagliata di statistiche, costi di mana e artwork.</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/React-131824?style=flat-square&logo=react&logoColor=93c5fd" alt="React" />
-        <img src="https://img.shields.io/badge/REST_API-131824?style=flat-square" alt="REST API" />
-        <img src="https://img.shields.io/badge/CSS3-131824?style=flat-square&logo=css3&logoColor=93c5fd" alt="CSS3" />
+        <img src="./assets/badges/proj/react.svg" width="115" height="26" alt="React" />
+        <img src="./assets/badges/proj/rest-api.svg" width="115" height="26" alt="REST API" />
+        <img src="./assets/badges/proj/css3.svg" width="115" height="26" alt="CSS3" />
         <a href="https://github.com/Tamburini-Christofer/Magic-TheGathering">
-          <img src="https://img.shields.io/badge/Vedi_Repository-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
+          <img src="./assets/badges/proj/vedi-repository.svg" width="155" height="26" alt="Vedi Repository" />
         </a>
       </p>
       <br />
@@ -356,11 +356,11 @@ const christofer = {
         <li>Componenti React riutilizzabili e interfaccia responsive con Bootstrap.</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/React-131824?style=flat-square&logo=react&logoColor=93c5fd" alt="React" />
-        <img src="https://img.shields.io/badge/JavaScript-131824?style=flat-square&logo=javascript&logoColor=93c5fd" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/Bootstrap-131824?style=flat-square&logo=bootstrap&logoColor=93c5fd" alt="Bootstrap" />
+        <img src="./assets/badges/proj/react.svg" width="115" height="26" alt="React" />
+        <img src="./assets/badges/proj/javascript.svg" width="115" height="26" alt="JavaScript" />
+        <img src="./assets/badges/proj/bootstrap.svg" width="115" height="26" alt="Bootstrap" />
         <a href="https://github.com/Tamburini-Christofer/booroad-cs5-main">
-          <img src="https://img.shields.io/badge/Vedi_Repository-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
+          <img src="./assets/badges/proj/vedi-repository.svg" width="155" height="26" alt="Vedi Repository" />
         </a>
       </p>
       <br />
@@ -382,11 +382,11 @@ const christofer = {
         <li>Componenti riutilizzabili, carosello interattivo e sezioni dedicate ai lavori.</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/React-131824?style=flat-square&logo=react&logoColor=93c5fd" alt="React" />
-        <img src="https://img.shields.io/badge/Vite-131824?style=flat-square&logo=vite&logoColor=93c5fd" alt="Vite" />
-        <img src="https://img.shields.io/badge/Figma-131824?style=flat-square&logo=figma&logoColor=93c5fd" alt="Figma" />
+        <img src="./assets/badges/proj/react.svg" width="115" height="26" alt="React" />
+        <img src="./assets/badges/proj/vite.svg" width="115" height="26" alt="Vite" />
+        <img src="./assets/badges/proj/figma.svg" width="115" height="26" alt="Figma" />
         <a href="https://github.com/Tamburini-Christofer/Christofer.Tamburini.il.sito">
-          <img src="https://img.shields.io/badge/Vedi_Repository-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
+          <img src="./assets/badges/proj/vedi-repository.svg" width="155" height="26" alt="Vedi Repository" />
         </a>
       </p>
       <br />
@@ -408,11 +408,11 @@ const christofer = {
         <li>Struttura modulare e codice CSS ottimizzato per la manutenibilità.</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Tailwind_CSS-131824?style=flat-square&logo=tailwindcss&logoColor=93c5fd" alt="Tailwind CSS" />
-        <img src="https://img.shields.io/badge/HTML5-131824?style=flat-square&logo=html5&logoColor=93c5fd" alt="HTML5" />
-        <img src="https://img.shields.io/badge/CSS3-131824?style=flat-square&logo=css3&logoColor=93c5fd" alt="CSS3" />
+        <img src="./assets/badges/proj/tailwindcss.svg" width="115" height="26" alt="Tailwind CSS" />
+        <img src="./assets/badges/proj/html5.svg" width="115" height="26" alt="HTML5" />
+        <img src="./assets/badges/proj/css3.svg" width="115" height="26" alt="CSS3" />
         <a href="https://github.com/Tamburini-Christofer/FrontendMentor-1-Tailwindcss">
-          <img src="https://img.shields.io/badge/Vedi_Repository-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
+          <img src="./assets/badges/proj/vedi-repository.svg" width="155" height="26" alt="Vedi Repository" />
         </a>
       </p>
       <br />
@@ -434,11 +434,11 @@ const christofer = {
         <li>Layout responsive curato per una consultazione chiara su desktop e mobile.</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/TypeScript-131824?style=flat-square&logo=typescript&logoColor=93c5fd" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/HTML5-131824?style=flat-square&logo=html5&logoColor=93c5fd" alt="HTML5" />
-        <img src="https://img.shields.io/badge/CSS3-131824?style=flat-square&logo=css3&logoColor=93c5fd" alt="CSS3" />
+        <img src="./assets/badges/proj/typescript.svg" width="115" height="26" alt="TypeScript" />
+        <img src="./assets/badges/proj/html5.svg" width="115" height="26" alt="HTML5" />
+        <img src="./assets/badges/proj/css3.svg" width="115" height="26" alt="CSS3" />
         <a href="https://github.com/Tamburini-Christofer/Progetto-2-TypeScript-Mythos-Grecia">
-          <img src="https://img.shields.io/badge/Vedi_Repository-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
+          <img src="./assets/badges/proj/vedi-repository.svg" width="155" height="26" alt="Vedi Repository" />
         </a>
       </p>
       <br />
