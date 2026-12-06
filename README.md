@@ -1,184 +1,244 @@
-<div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&color=gradient"  />
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&reversal=false&color=0:0b0d12,35:1d4ed8,75:3b82f6,100:c81e3a&text=Christofer%20Tamburini&fontSize=52&fontColor=FFFFFF&fontAlign=50&fontAlignY=40&desc=Full%20Stack%20Web%20Developer&descSize=20&descColor=93c5fd&descAlign=50&descAlignY=65" alt="Christofer Tamburini Header" />
 </div>
 
-###
+<p align="center">
+  Sviluppatore Web con preparazione <strong>Full Stack</strong> conseguita presso <strong>Boolean</strong>.<br />
+  Appassionato di interfacce moderne, codice pulito e architetture web scalabili.
+</p>
 
-<h1 align="right">Christofer Tamburini</h1>
-
-###
-
-<h2 align="left">Junior Frontend Developer</h2>
-
-###
-<h3 align="left">Linguaggi | Librerie | Framework | Frontend</h3>
-<div align="left">
-  <img src="https://img.shields.io/badge/HTML5-C2355A?logo=html5&logoColor=white&style=for-the-badge" height="40" alt="html5 logo" />
-  <img src="https://img.shields.io/badge/Markdown-C2355A?logo=markdown&logoColor=white&style=for-the-badge" height="40" alt="markdown logo" />
-  <img src="https://img.shields.io/badge/CSS-C2355A?logo=css&logoColor=white&style=for-the-badge" height="40" alt="css logo" />
-  <img src="https://img.shields.io/badge/JavaScript-C2355A?logo=javascript&logoColor=white&style=for-the-badge" height="40" alt="javascript logo" />
-  <img src="https://img.shields.io/badge/TypeScript-C2355A?logo=typescript&logoColor=white&style=for-the-badge" height="40" alt="typescript logo" />
-  <img src="https://img.shields.io/badge/React-C2355A?logo=react&logoColor=white&style=for-the-badge" height="40" alt="react logo" />
-  <img src="https://img.shields.io/badge/Vue-C2355A?logo=vue&logoColor=white&style=for-the-badge" height="40" alt="Vue logo" />
-  <img src="https://img.shields.io/badge/Angular-C2355A?logo=angular&logoColor=white&style=for-the-badge" height="40" alt="angular logo" />
-  <img src="https://img.shields.io/badge/Svelte-C2355A?logo=svelte&logoColor=white&style=for-the-badge" height="40" alt="svelte logo" />
-  <img src="https://img.shields.io/badge/Next.js-C2355A?logo=nextdotjs&logoColor=white&style=for-the-badge" height="40" alt="nextjs logo" />
-  <img src="https://img.shields.io/badge/Bootstrap-C2355A?logo=bootstrap&logoColor=white&style=for-the-badge" height="40" alt="bootstrap logo" />
-  <img src="https://img.shields.io/badge/Tailwind CSS-C2355A?logo=tailwindcss&logoColor=white&style=for-the-badge" height="40" alt="tailwindcss logo" />
+<div align="center">
+  <a href="https://github.com/Tamburini-Christofer/Cv-Vetrina">
+    <img src="https://img.shields.io/badge/CV_Vetrina-c81e3a?style=for-the-badge&logo=vercel&logoColor=white" height="30" alt="CV Vetrina" />
+  </a>
+  <a href="https://www.linkedin.com/in/christofer-tamburini-6710b5346/">
+    <img src="https://img.shields.io/badge/LinkedIn-1d4ed8?style=for-the-badge&logo=linkedin&logoColor=white" height="30" alt="LinkedIn" />
+  </a>
+  <a href="mailto:christofer.tamburini92@gmail.com">
+    <img src="https://img.shields.io/badge/Email-3b82f6?style=for-the-badge&logo=gmail&logoColor=white" height="30" alt="Email" />
+  </a>
+  <a href="https://github.com/Tamburini-Christofer?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-131824?style=for-the-badge&logo=github&logoColor=93c5fd" height="30" alt="Repositories" />
+  </a>
 </div>
 
-<h3 align="left">Linguaggi | Librerie | Framework | Backend</h3>
-<div align="left">
-  <img src="https://img.shields.io/badge/MySQL-971B9D?logo=mysql&logoColor=white&style=for-the-badge" height="40" alt="mysql logo" />
-  <img src="https://img.shields.io/badge/Node.js-971B9D?logo=nodedotjs&logoColor=white&style=for-the-badge" height="40" alt="nodejs logo" />
-  <img src="https://img.shields.io/badge/Express-971B9D?logo=express&logoColor=white&style=for-the-badge" height="40" alt="express logo" />
-  <img src="https://img.shields.io/badge/Python-971B9D?logo=python&logoColor=white&style=for-the-badge" height="40" alt="python logo" />
-  <img src="https://img.shields.io/badge/Java-971B9D?logo=java&logoColor=white&style=for-the-badge" height="40" alt="java logo" />
-  <img src="https://img.shields.io/badge/PHP-971B9D?logo=PHP&logoColor=white&style=for-the-badge" height="40" alt="PHP logo" />
+<br />
+
+---
+
+<h2 align="center">Tech Stack & Competenze</h2>
+
+<h3 align="center">Frontend · Librerie · Framework</h3>
+<div align="center">
+  <img src="https://img.shields.io/badge/HTML5-3b82f6?style=for-the-badge&logo=html5&logoColor=white" height="28" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-3b82f6?style=for-the-badge&logo=css3&logoColor=white" height="28" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-3b82f6?style=for-the-badge&logo=javascript&logoColor=white" height="28" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3b82f6?style=for-the-badge&logo=typescript&logoColor=white" height="28" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-3b82f6?style=for-the-badge&logo=react&logoColor=white" height="28" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-3b82f6?style=for-the-badge&logo=nextdotjs&logoColor=white" height="28" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Vue.js-3b82f6?style=for-the-badge&logo=vuedotjs&logoColor=white" height="28" alt="Vue.js" />
+  <img src="https://img.shields.io/badge/Angular-3b82f6?style=for-the-badge&logo=angular&logoColor=white" height="28" alt="Angular" />
+  <img src="https://img.shields.io/badge/Svelte-3b82f6?style=for-the-badge&logo=svelte&logoColor=white" height="28" alt="Svelte" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-3b82f6?style=for-the-badge&logo=tailwindcss&logoColor=white" height="28" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Bootstrap-3b82f6?style=for-the-badge&logo=bootstrap&logoColor=white" height="28" alt="Bootstrap" />
 </div>
 
-<h3 align="left">Dev Tools</h3>
-<div align="left">
-  <img src="https://img.shields.io/badge/npm-CA0F5C?logo=npm&logoColor=white&style=for-the-badge" height="40" alt="npm logo" />
-  <img src="https://img.shields.io/badge/Yarn-CA0F5C?logo=yarn&logoColor=white&style=for-the-badge" height="40" alt="yarn logo" />
-  <img src="https://img.shields.io/badge/Vite-CA0F5C?logo=vite&logoColor=white&style=for-the-badge" height="40" alt="vite logo" />
-  <img src="https://img.shields.io/badge/Postman-CA0F5C?logo=postman&logoColor=white&style=for-the-badge" height="40" alt="postman logo" />
-  <img src="https://img.shields.io/badge/Trello-CA0F5C?logo=trello&logoColor=white&style=for-the-badge" height="40" alt="trello logo" />
-  <img src="https://img.shields.io/badge/Notion-CA0F5C?logo=notion&logoColor=white&style=for-the-badge" height="40" alt="notion logo" />
-  <img src="https://img.shields.io/badge/Obsidian-CA0F5C?logo=obsidian&logoColor=white&style=for-the-badge" height="40" alt="obsidian logo" />
-  <img src="https://img.shields.io/badge/GitHub-CA0F5C?logo=github&logoColor=white&style=for-the-badge" height="40" alt="github logo" />
-  <img src="https://img.shields.io/badge/GitLab-CA0F5C?logo=gitlab&logoColor=white&style=for-the-badge" height="40" alt="gitlab logo" />
-  <img src="https://img.shields.io/badge/Jest-CA0F5C?logo=jest&logoColor=white&style=for-the-badge" height="40" alt="jest logo" />
+<h3 align="center">Backend · Database · Linguaggi</h3>
+<div align="center">
+  <img src="https://img.shields.io/badge/Node.js-1d4ed8?style=for-the-badge&logo=nodedotjs&logoColor=white" height="28" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-1d4ed8?style=for-the-badge&logo=express&logoColor=white" height="28" alt="Express" />
+  <img src="https://img.shields.io/badge/MySQL-1d4ed8?style=for-the-badge&logo=mysql&logoColor=white" height="28" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Python-1d4ed8?style=for-the-badge&logo=python&logoColor=white" height="28" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-1d4ed8?style=for-the-badge&logo=openjdk&logoColor=white" height="28" alt="Java" />
+  <img src="https://img.shields.io/badge/PHP-1d4ed8?style=for-the-badge&logo=php&logoColor=white" height="28" alt="PHP" />
 </div>
 
-<h3 align="left">Altre competenze</h3>
-<div align="left">
-  <img src="https://img.shields.io/badge/Adobe Photoshop-F4A4D0?logo=adobephotoshop&logoColor=black&style=for-the-badge" height="40" alt="photoshop logo" />
-  <img src="https://img.shields.io/badge/Adobe Premiere Pro-F4A4D0?logo=adobepremierepro&logoColor=black&style=for-the-badge" height="40" alt="premierepro logo" />
-  <img src="https://img.shields.io/badge/Blender-F4A4D0?logo=blender&logoColor=black&style=for-the-badge" height="40" alt="blender logo" />
-  <img src="https://img.shields.io/badge/Arduino-F4A4D0?logo=arduino&logoColor=black&style=for-the-badge" height="40" alt="arduino logo" />
-  <img src="https://img.shields.io/badge/Raspberry Pi-F4A4D0?logo=raspberrypi&logoColor=black&style=for-the-badge" height="40" alt="raspberrypi logo" />
-  <img src="https://img.shields.io/badge/Canva-F4A4D0?logo=canva&logoColor=black&style=for-the-badge" height="40" alt="canva logo" />
+<h3 align="center">Dev Tools · Testing · Workflow</h3>
+<div align="center">
+  <img src="https://img.shields.io/badge/Vite-c81e3a?style=for-the-badge&logo=vite&logoColor=white" height="28" alt="Vite" />
+  <img src="https://img.shields.io/badge/npm-c81e3a?style=for-the-badge&logo=npm&logoColor=white" height="28" alt="npm" />
+  <img src="https://img.shields.io/badge/Yarn-c81e3a?style=for-the-badge&logo=yarn&logoColor=white" height="28" alt="Yarn" />
+  <img src="https://img.shields.io/badge/GitHub-c81e3a?style=for-the-badge&logo=github&logoColor=white" height="28" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitLab-c81e3a?style=for-the-badge&logo=gitlab&logoColor=white" height="28" alt="GitLab" />
+  <img src="https://img.shields.io/badge/Jest-c81e3a?style=for-the-badge&logo=jest&logoColor=white" height="28" alt="Jest" />
+  <img src="https://img.shields.io/badge/Postman-c81e3a?style=for-the-badge&logo=postman&logoColor=white" height="28" alt="Postman" />
+  <img src="https://img.shields.io/badge/Notion-c81e3a?style=for-the-badge&logo=notion&logoColor=white" height="28" alt="Notion" />
+  <img src="https://img.shields.io/badge/Obsidian-c81e3a?style=for-the-badge&logo=obsidian&logoColor=white" height="28" alt="Obsidian" />
+  <img src="https://img.shields.io/badge/Trello-c81e3a?style=for-the-badge&logo=trello&logoColor=white" height="28" alt="Trello" />
 </div>
 
-<h3 align="left">Altre competenze IA</h3>
-<div align="left">
-  <img src="https://img.shields.io/badge/Gemini-C2355A?logo=logoColor=white&style=for-the-badge" height="40" alt="Gemini" />
-  <img src="https://img.shields.io/badge/Antigravity-C2355A?logo=logoColor=white&style=for-the-badge" height="40" alt="Antigravity" />
-  <img src="https://img.shields.io/badge/ChatGpt-C2355A?logo=logoColor=white&style=for-the-badge" height="40" alt="ChatGpt" />
-  <img src="https://img.shields.io/badge/Grok-C2355A?logo=logoColor=white&style=for-the-badge" height="40" alt="Grok" />
-  <img src="https://img.shields.io/badge/Claude-C2355A?logo=logoColor=white&style=for-the-badge" height="40" alt="Claude" />
-  <img src="https://img.shields.io/badge/Lovable-C2355A?logo=logoColor=white&style=for-the-badge" height="40" alt="Lovable logo" />
-  <img src="https://img.shields.io/badge/Notebook-C2355A?logo=logoColor=white&style=for-the-badge" height="40" alt="Notebook LM logo" />
-  <img src="https://img.shields.io/badge/n8n-C2355A?logo=logoColor=white&style=for-the-badge" height="40" alt="n8n logo" />
-  <img src="https://img.shields.io/badge/Higgsfield-C2355A?logo=logoColor=white&style=for-the-badge" height="40" alt="Higgsfield" />
-  <img src="https://img.shields.io/badge/Comet-C2355A?logo=logoColor=white&style=for-the-badge" height="40" alt="Comet" />
-  <img src="https://img.shields.io/badge/OpenCode-C2355A?logo=logoColor=white&style=for-the-badge" height="40" alt="OpenCode" />
+<h3 align="center">Design · Creatività · Hardware</h3>
+<div align="center">
+  <img src="https://img.shields.io/badge/Figma-131824?style=for-the-badge&logo=figma&logoColor=93c5fd" height="28" alt="Figma" />
+  <img src="https://img.shields.io/badge/Photoshop-131824?style=for-the-badge&logo=adobephotoshop&logoColor=93c5fd" height="28" alt="Adobe Photoshop" />
+  <img src="https://img.shields.io/badge/Premiere_Pro-131824?style=for-the-badge&logo=adobepremierepro&logoColor=93c5fd" height="28" alt="Adobe Premiere Pro" />
+  <img src="https://img.shields.io/badge/Blender-131824?style=for-the-badge&logo=blender&logoColor=93c5fd" height="28" alt="Blender" />
+  <img src="https://img.shields.io/badge/Canva-131824?style=for-the-badge&logo=canva&logoColor=93c5fd" height="28" alt="Canva" />
+  <img src="https://img.shields.io/badge/Arduino-131824?style=for-the-badge&logo=arduino&logoColor=93c5fd" height="28" alt="Arduino" />
+  <img src="https://img.shields.io/badge/Raspberry_Pi-131824?style=for-the-badge&logo=raspberrypi&logoColor=93c5fd" height="28" alt="Raspberry Pi" />
 </div>
 
-<br/>
+<h3 align="center">Strumenti & Automazioni AI</h3>
+<div align="center">
+  <img src="https://img.shields.io/badge/Gemini-0b0d12?style=for-the-badge&logo=googlegemini&logoColor=f999a6" height="26" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Claude-0b0d12?style=for-the-badge&logo=anthropic&logoColor=f999a6" height="26" alt="Claude" />
+  <img src="https://img.shields.io/badge/ChatGPT-0b0d12?style=for-the-badge&logo=openai&logoColor=f999a6" height="26" alt="ChatGPT" />
+  <img src="https://img.shields.io/badge/n8n-0b0d12?style=for-the-badge&logo=n8n&logoColor=f999a6" height="26" alt="n8n" />
+  <img src="https://img.shields.io/badge/Antigravity-0b0d12?style=for-the-badge&logoColor=f999a6" height="26" alt="Antigravity" />
+  <img src="https://img.shields.io/badge/NotebookLM-0b0d12?style=for-the-badge&logoColor=f999a6" height="26" alt="NotebookLM" />
+  <img src="https://img.shields.io/badge/Lovable-0b0d12?style=for-the-badge&logoColor=f999a6" height="26" alt="Lovable" />
+  <img src="https://img.shields.io/badge/OpenCode-0b0d12?style=for-the-badge&logoColor=f999a6" height="26" alt="OpenCode" />
+</div>
+
+<br />
+
+---
+
+<h2 align="center">Progetti in Evidenza</h2>
+<p align="center">Una selezione di progetti tra Full Stack, UI Design, Tailwind CSS e JavaScript.</p>
 
 <table width="100%">
   <tr>
-    <td align="center" width="50%" valign="top" style="padding: 10px;">
-      <h3>Final Project Frontend</h3>
-      <a href="https://github.com/Tamburini-Christofer/progetto-finale-spec-frontend-front">
-        <img src="https://github.com/Tamburini-Christofer/progetto-finale-spec-frontend-front/blob/master/public/complete/preferiti.png?raw=true" width="400">
+    <td width="50%" valign="top" align="center">
+      <h3>Christofer Tamburini — Il Sito</h3>
+      <sub>Portfolio & Design System</sub><br /><br />
+      <a href="https://github.com/Tamburini-Christofer/Christofer.Tamburini.il.sito">
+        <img src="https://raw.githubusercontent.com/Tamburini-Christofer/Christofer.Tamburini.il.sito/main/Complete-per-readme/3.a.HomepageCode.png" width="380" alt="Christofer Tamburini Il Sito Preview" />
       </a>
-      <div style="height: 80px;">
-        <p>App React per cercare, ordinare e confrontare fino a 4 film e aggiungerli alla lista preferiti.</p>
-      </div>
+      <p>
+        Sito web personale documentato dalla progettazione su Draw.io e Figma fino allo sviluppo frontend.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/React-3b82f6?style=flat-square&logo=react&logoColor=white" alt="React" />
+        <img src="https://img.shields.io/badge/Vite-1d4ed8?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+        <img src="https://img.shields.io/badge/Figma-131824?style=flat-square&logo=figma&logoColor=93c5fd" alt="Figma" />
+      </p>
+      <a href="https://github.com/Tamburini-Christofer/Christofer.Tamburini.il.sito">
+        <img src="https://img.shields.io/badge/Vedi_Repository-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
+      </a>
     </td>
-    <td align="center" width="50%" valign="top" style="padding: 10px;">
-      <h3>Magic The Gathering</h3>
-      <a href="https://github.com/Tamburini-Christofer/Magic-TheGathering">
-        <img src="https://github.com/Tamburini-Christofer/Magic-TheGathering/raw/main/public/Completato/Screenshot%202026-01-13%20141310.png" width="400">
+    <td width="50%" valign="top" align="center">
+      <h3>WebApp Cinema Full Stack</h3>
+      <sub>React + Express + MySQL</sub><br /><br />
+      <a href="https://github.com/Tamburini-Christofer/webapp-react">
+        <img src="https://raw.githubusercontent.com/Tamburini-Christofer/webapp-react/main/Img_complete/Completato2.png" width="380" alt="WebApp Cinema Preview" />
       </a>
-      <div style="height: 80px;">
-        <p>App basata su API dedicata al gioco di carte Magic: The Gathering.</p>
-      </div>
-    </td>
-  </tr>
-  
-  <tr>
-    <td align="center" width="50%" valign="top" style="padding: 10px;">
-      <h3>Boolflix</h3>
-      <a href="https://github.com/Tamburini-Christofer/react-boolflix">
-        <img src="https://github.com/Tamburini-Christofer/react-boolflix/blob/main/immaginiComplete/film.png?raw=true" width="400">
+      <p>
+        Applicazione completa per consultare film e inviare recensioni con backend REST e database MySQL.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/React-3b82f6?style=flat-square&logo=react&logoColor=white" alt="React" />
+        <img src="https://img.shields.io/badge/Express-1d4ed8?style=flat-square&logo=express&logoColor=white" alt="Express" />
+        <img src="https://img.shields.io/badge/MySQL-131824?style=flat-square&logo=mysql&logoColor=93c5fd" alt="MySQL" />
+      </p>
+      <a href="https://github.com/Tamburini-Christofer/webapp-react">
+        <img src="https://img.shields.io/badge/Vedi_Repository-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
       </a>
-      <div style="height: 80px;">
-        <p>Clone di Netflix in React con ricerca, filtri, dettagli film e animazioni CSS.</p>
-      </div>
-    </td>
-    <td align="center" width="50%" valign="top" style="padding: 10px;">
-      <h3>Weather App</h3>
-      <a href="https://github.com/Tamburini-Christofer/react-ex-weather-app-main">
-        <img src="https://github.com/Tamburini-Christofer/react-ex-weather-app-main/blob/main/Completato.png?raw=true" width="400">
-      </a>
-      <div style="height: 80px;">
-        <p>App meteo React per ricerca città e visualizzazione dinamica previsioni.</p>
-      </div>
     </td>
   </tr>
 
   <tr>
-    <td align="center" width="50%" valign="top" style="padding: 10px;">
-      <h3>DC Comics React</h3>
-      <a href="https://github.com/Tamburini-Christofer/react-dc-comics">
-        <img src="https://github.com/Tamburini-Christofer/react-dc-comics/blob/main/Immagine%20Readmi.png?raw=true" width="400">
+    <td width="50%" valign="top" align="center">
+      <h3>DogmaNotIa — Calcolatrice</h3>
+      <sub>Sfida 100% No-AI</sub><br /><br />
+      <a href="https://github.com/Tamburini-Christofer/dogmaNotIa-Calcolatrice">
+        <img src="https://raw.githubusercontent.com/Tamburini-Christofer/dogmaNotIa-Calcolatrice/main/Completato.png" width="380" alt="DogmaNotIa Calcolatrice Preview" />
       </a>
-      <div style="height: 80px;">
-        <p>App React per esplorare personaggi e contenuti dell’universo DC Comics.</p>
-      </div>
+      <p>
+        Calcolatrice React realizzata interamente senza supporto IA, curando logica di stato e resa visiva.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/React-3b82f6?style=flat-square&logo=react&logoColor=white" alt="React" />
+        <img src="https://img.shields.io/badge/JavaScript-1d4ed8?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/CSS3-131824?style=flat-square&logo=css3&logoColor=93c5fd" alt="CSS3" />
+      </p>
+      <a href="https://github.com/Tamburini-Christofer/dogmaNotIa-Calcolatrice">
+        <img src="https://img.shields.io/badge/Vedi_Repository-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
+      </a>
     </td>
-    <td align="center" width="50%" valign="top" style="padding: 10px;">
-      <h3>BooRoad</h3>
-      <a href="https://github.com/Tamburini-Christofer/booroad-cs5-main">
-        <img src="https://github.com/Tamburini-Christofer/booroad-cs5-main/blob/main/Completate/HomePage.png?raw=true" width="400">
+    <td width="50%" valign="top" align="center">
+      <h3>Landing Page Tailwind CSS</h3>
+      <sub>UI & Responsive Design</sub><br /><br />
+      <a href="https://github.com/Tamburini-Christofer/FrontendMentor-1-Tailwindcss">
+        <img src="https://raw.githubusercontent.com/Tamburini-Christofer/FrontendMentor-1-Tailwindcss/main/CompleteImg/2.a.FinitoDextop.png" width="380" alt="Tailwind CSS Landing Preview" />
       </a>
-      <div style="height: 80px;">
-        <p>Gestione contatti e viaggi con layout a griglia e funzionalità di aggiunta.</p>
-      </div>
+      <p>
+        Layout moderno costruito con Tailwind CSS, focalizzato su struttura pulita, gerarchia e adattabilità.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Tailwind_CSS-3b82f6?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+        <img src="https://img.shields.io/badge/HTML5-1d4ed8?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-131824?style=flat-square&logo=css3&logoColor=93c5fd" alt="CSS3" />
+      </p>
+      <a href="https://github.com/Tamburini-Christofer/FrontendMentor-1-Tailwindcss">
+        <img src="https://img.shields.io/badge/Vedi_Repository-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
+      </a>
     </td>
   </tr>
+
   <tr>
-    <td align="center" width="50%" valign="top" style="padding: 10px;">
-      <h3>Mythos Grecia</h3>
-      <a href="https://github.com/Tamburini-Christofer/Progetto-2-TypeScript-Mythos-Grecia">
-        <img src="https://github.com/Tamburini-Christofer/Progetto-2-TypeScript-Mythos-Grecia/blob/main/public/Dextop.png?raw=true" width="400">
+    <td width="50%" valign="top" align="center">
+      <h3>Browser Extensions Manager UI</h3>
+      <sub>Dashboard Interattiva</sub><br /><br />
+      <a href="https://github.com/Tamburini-Christofer/Junior-Ex_Front-browser-extensions-manager-ui-main">
+        <img src="https://raw.githubusercontent.com/Tamburini-Christofer/Junior-Ex_Front-browser-extensions-manager-ui-main/main/pagina.png" width="380" alt="Browser Extensions Manager Preview" />
       </a>
-      <div style="height: 80px;">
-        <p>Progetto realizzato con TypeScript dedicato alla mitologia greca.</p>
-      </div>
+      <p>
+        Interfaccia per gestire e filtrare estensioni browser con griglia responsive e componenti dinamici.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/HTML5-3b82f6?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-1d4ed8?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+        <img src="https://img.shields.io/badge/JavaScript-131824?style=flat-square&logo=javascript&logoColor=93c5fd" alt="JavaScript" />
+      </p>
+      <a href="https://github.com/Tamburini-Christofer/Junior-Ex_Front-browser-extensions-manager-ui-main">
+        <img src="https://img.shields.io/badge/Vedi_Repository-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
+      </a>
     </td>
-    <td align="center" width="50%" valign="top" style="padding: 10px;">
-      <h3>CV Vetrina</h3>
-      <a href="https://github.com/Tamburini-Christofer/Cv-Vetrina">
-        <img src="https://github.com/Tamburini-Christofer/Cv-Vetrina/blob/main/Completato/desktop.png?raw=true" width="400" alt="CV Vetrina Preview">
+    <td width="50%" valign="top" align="center">
+      <h3>Bootstrap Admin Dashboard</h3>
+      <sub>Multi-page Web Interface</sub><br /><br />
+      <a href="https://github.com/Tamburini-Christofer/html-css-bootstrap-dashboard">
+        <img src="https://raw.githubusercontent.com/Tamburini-Christofer/html-css-bootstrap-dashboard/main/pag1.png" width="380" alt="Bootstrap Dashboard Preview" />
       </a>
-      <div style="height: 80px;">
-        <p>Sito web portfolio interattivo per presentare curriculum vitae, competenze e progetti svolti.</p>
-      </div>
+      <p>
+        Pannello amministrativo multi-pagina con sidebar, tabelle dati, card riepilogative e layout responsive.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Bootstrap-3b82f6?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+        <img src="https://img.shields.io/badge/HTML5-1d4ed8?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-131824?style=flat-square&logo=css3&logoColor=93c5fd" alt="CSS3" />
+      </p>
+      <a href="https://github.com/Tamburini-Christofer/html-css-bootstrap-dashboard">
+        <img src="https://img.shields.io/badge/Vedi_Repository-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
+      </a>
     </td>
   </tr>
 </table>
 
+<br />
+
+---
+
 <h3 align="center">Contatti</h3>
 
-###
+<div align="center">
+  <a href="https://www.linkedin.com/in/christofer-tamburini-6710b5346/">
+    <img src="https://img.shields.io/badge/LinkedIn-1d4ed8?style=for-the-badge&logo=linkedin&logoColor=white" height="30" alt="LinkedIn" />
+  </a>
+  <a href="mailto:christofer.tamburini92@gmail.com">
+    <img src="https://img.shields.io/badge/Email-3b82f6?style=for-the-badge&logo=gmail&logoColor=white" height="30" alt="Email" />
+  </a>
+  <a href="https://www.instagram.com/christofer.tamburini/">
+    <img src="https://img.shields.io/badge/Instagram-c81e3a?style=for-the-badge&logo=instagram&logoColor=white" height="30" alt="Instagram" />
+  </a>
+  <a href="https://www.facebook.com/christofer.tamburini">
+    <img src="https://img.shields.io/badge/Facebook-131824?style=for-the-badge&logo=facebook&logoColor=93c5fd" height="30" alt="Facebook" />
+  </a>
+</div>
+
+<br />
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Facebook-1877F2?logo=facebook&logoColor=white&style=for-the-badge" height="40" alt="facebook logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white&style=for-the-badge" height="40" alt="instagram logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white&style=for-the-badge" height="40" alt="discord logo"  />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&reversal=false&color=0:0b0d12,35:1d4ed8,75:3b82f6,100:c81e3a" alt="Christofer Tamburini Footer" />
 </div>
-
-###
-
-<div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&color=gradient"  />
-</div>
-
-###
