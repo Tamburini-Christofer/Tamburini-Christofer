@@ -46,96 +46,69 @@ const christofer = {
 <h2 align="center">Tech Stack & Competenze</h2>
 
 <h3 align="center">Frontend · Librerie · Framework</h3>
-<table width="100%">
-  <tr>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/HTML5-2563eb?style=flat-square&logo=html5&logoColor=white" height="28" alt="HTML5" /></td>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/CSS3-2563eb?style=flat-square&logo=css3&logoColor=white" height="28" alt="CSS3" /></td>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/JavaScript-2563eb?style=flat-square&logo=javascript&logoColor=white" height="28" alt="JavaScript" /></td>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/TypeScript-2563eb?style=flat-square&logo=typescript&logoColor=white" height="28" alt="TypeScript" /></td>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/React-2563eb?style=flat-square&logo=react&logoColor=white" height="28" alt="React" /></td>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/Next.js-2563eb?style=flat-square&logo=nextdotjs&logoColor=white" height="28" alt="Next.js" /></td>
-  </tr>
-  <tr>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/Vue.js-2563eb?style=flat-square&logo=vuedotjs&logoColor=white" height="28" alt="Vue.js" /></td>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/Angular-2563eb?style=flat-square&logo=angular&logoColor=white" height="28" alt="Angular" /></td>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/Svelte-2563eb?style=flat-square&logo=svelte&logoColor=white" height="28" alt="Svelte" /></td>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/Solid.js-2563eb?style=flat-square&logo=solid&logoColor=white" height="28" alt="Solid.js" /></td>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/Tailwind_CSS-2563eb?style=flat-square&logo=tailwindcss&logoColor=white" height="28" alt="Tailwind CSS" /></td>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/Bootstrap-2563eb?style=flat-square&logo=bootstrap&logoColor=white" height="28" alt="Bootstrap" /></td>
-  </tr>
-</table>
+<div align="center">
+  <img src="./assets/badges/html5.svg" width="140" height="32" alt="HTML5" />
+  <img src="./assets/badges/css3.svg" width="140" height="32" alt="CSS3" />
+  <img src="./assets/badges/javascript.svg" width="140" height="32" alt="JavaScript" />
+  <img src="./assets/badges/typescript.svg" width="140" height="32" alt="TypeScript" />
+  <img src="./assets/badges/react.svg" width="140" height="32" alt="React" />
+  <img src="./assets/badges/nextjs.svg" width="140" height="32" alt="Next.js" />
+  <img src="./assets/badges/vuejs.svg" width="140" height="32" alt="Vue.js" />
+  <img src="./assets/badges/angular.svg" width="140" height="32" alt="Angular" />
+  <img src="./assets/badges/svelte.svg" width="140" height="32" alt="Svelte" />
+  <img src="./assets/badges/solidjs.svg" width="140" height="32" alt="Solid.js" />
+  <img src="./assets/badges/tailwindcss.svg" width="140" height="32" alt="Tailwind CSS" />
+  <img src="./assets/badges/bootstrap.svg" width="140" height="32" alt="Bootstrap" />
+</div>
 
 <h3 align="center">Backend · Database · Linguaggi</h3>
-<table width="100%">
-  <tr>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/Node.js-be123c?style=flat-square&logo=nodedotjs&logoColor=white" height="28" alt="Node.js" /></td>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/Express-be123c?style=flat-square&logo=express&logoColor=white" height="28" alt="Express" /></td>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/MySQL-be123c?style=flat-square&logo=mysql&logoColor=white" height="28" alt="MySQL" /></td>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/Python-be123c?style=flat-square&logo=python&logoColor=white" height="28" alt="Python" /></td>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/Java-be123c?style=flat-square&logo=openjdk&logoColor=white" height="28" alt="Java" /></td>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/PHP-be123c?style=flat-square&logo=php&logoColor=white" height="28" alt="PHP" /></td>
-  </tr>
-</table>
+<div align="center">
+  <img src="./assets/badges/nodejs.svg" width="140" height="32" alt="Node.js" />
+  <img src="./assets/badges/express.svg" width="140" height="32" alt="Express" />
+  <img src="./assets/badges/mysql.svg" width="140" height="32" alt="MySQL" />
+  <img src="./assets/badges/python.svg" width="140" height="32" alt="Python" />
+  <img src="./assets/badges/java.svg" width="140" height="32" alt="Java" />
+  <img src="./assets/badges/php.svg" width="140" height="32" alt="PHP" />
+</div>
 
 <h3 align="center">Dev Tools · Testing · Workflow</h3>
-<table width="100%">
-  <tr>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/Vite-2563eb?style=flat-square&logo=vite&logoColor=white" height="28" alt="Vite" /></td>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/npm-2563eb?style=flat-square&logo=npm&logoColor=white" height="28" alt="npm" /></td>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/Yarn-2563eb?style=flat-square&logo=yarn&logoColor=white" height="28" alt="Yarn" /></td>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/Git-2563eb?style=flat-square&logo=git&logoColor=white" height="28" alt="Git" /></td>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/GitHub-2563eb?style=flat-square&logo=github&logoColor=white" height="28" alt="GitHub" /></td>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/GitLab-2563eb?style=flat-square&logo=gitlab&logoColor=white" height="28" alt="GitLab" /></td>
-  </tr>
-  <tr>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/Docker-2563eb?style=flat-square&logo=docker&logoColor=white" height="28" alt="Docker" /></td>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/Jest-2563eb?style=flat-square&logo=jest&logoColor=white" height="28" alt="Jest" /></td>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/Postman-2563eb?style=flat-square&logo=postman&logoColor=white" height="28" alt="Postman" /></td>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/Notion-2563eb?style=flat-square&logo=notion&logoColor=white" height="28" alt="Notion" /></td>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/Obsidian-2563eb?style=flat-square&logo=obsidian&logoColor=white" height="28" alt="Obsidian" /></td>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/Trello-2563eb?style=flat-square&logo=trello&logoColor=white" height="28" alt="Trello" /></td>
-  </tr>
-</table>
+<div align="center">
+  <img src="./assets/badges/vite.svg" width="140" height="32" alt="Vite" />
+  <img src="./assets/badges/npm.svg" width="140" height="32" alt="npm" />
+  <img src="./assets/badges/yarn.svg" width="140" height="32" alt="Yarn" />
+  <img src="./assets/badges/git.svg" width="140" height="32" alt="Git" />
+  <img src="./assets/badges/github.svg" width="140" height="32" alt="GitHub" />
+  <img src="./assets/badges/gitlab.svg" width="140" height="32" alt="GitLab" />
+  <img src="./assets/badges/docker.svg" width="140" height="32" alt="Docker" />
+  <img src="./assets/badges/jest.svg" width="140" height="32" alt="Jest" />
+  <img src="./assets/badges/postman.svg" width="140" height="32" alt="Postman" />
+  <img src="./assets/badges/notion.svg" width="140" height="32" alt="Notion" />
+  <img src="./assets/badges/obsidian.svg" width="140" height="32" alt="Obsidian" />
+  <img src="./assets/badges/trello.svg" width="140" height="32" alt="Trello" />
+</div>
 
 <h3 align="center">Design · Creatività · Hardware</h3>
-<table width="100%">
-  <tr>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/Figma-be123c?style=flat-square&logo=figma&logoColor=white" height="28" alt="Figma" /></td>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/Photoshop-be123c?style=flat-square&logo=adobephotoshop&logoColor=white" height="28" alt="Adobe Photoshop" /></td>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/Premiere_Pro-be123c?style=flat-square&logo=adobepremierepro&logoColor=white" height="28" alt="Adobe Premiere Pro" /></td>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/Blender-be123c?style=flat-square&logo=blender&logoColor=white" height="28" alt="Blender" /></td>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/Canva-be123c?style=flat-square&logo=canva&logoColor=white" height="28" alt="Canva" /></td>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/Arduino-be123c?style=flat-square&logo=arduino&logoColor=white" height="28" alt="Arduino" /></td>
-  </tr>
-  <tr>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/Raspberry_Pi-be123c?style=flat-square&logo=raspberrypi&logoColor=white" height="28" alt="Raspberry Pi" /></td>
-    <td width="16.6%" align="center"></td>
-    <td width="16.6%" align="center"></td>
-    <td width="16.6%" align="center"></td>
-    <td width="16.6%" align="center"></td>
-    <td width="16.6%" align="center"></td>
-  </tr>
-</table>
+<div align="center">
+  <img src="./assets/badges/figma.svg" width="140" height="32" alt="Figma" />
+  <img src="./assets/badges/photoshop.svg" width="140" height="32" alt="Adobe Photoshop" />
+  <img src="./assets/badges/premiere-pro.svg" width="140" height="32" alt="Adobe Premiere Pro" />
+  <img src="./assets/badges/blender.svg" width="140" height="32" alt="Blender" />
+  <img src="./assets/badges/canva.svg" width="140" height="32" alt="Canva" />
+  <img src="./assets/badges/arduino.svg" width="140" height="32" alt="Arduino" />
+  <img src="./assets/badges/raspberry-pi.svg" width="140" height="32" alt="Raspberry Pi" />
+</div>
 
 <h3 align="center">Strumenti & Automazioni AI</h3>
-<table width="100%">
-  <tr>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/Gemini-2563eb?style=flat-square&logo=googlegemini&logoColor=white" height="28" alt="Gemini" /></td>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/Claude-2563eb?style=flat-square&logo=anthropic&logoColor=white" height="28" alt="Claude" /></td>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/ChatGPT-2563eb?style=flat-square&logo=openai&logoColor=white" height="28" alt="ChatGPT" /></td>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/n8n-2563eb?style=flat-square&logo=n8n&logoColor=white" height="28" alt="n8n" /></td>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/Antigravity-2563eb?style=flat-square&logoColor=white" height="28" alt="Antigravity" /></td>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/NotebookLM-2563eb?style=flat-square&logoColor=white" height="28" alt="NotebookLM" /></td>
-  </tr>
-  <tr>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/Lovable-2563eb?style=flat-square&logoColor=white" height="28" alt="Lovable" /></td>
-    <td width="16.6%" align="center"><img src="https://img.shields.io/badge/OpenCode-2563eb?style=flat-square&logoColor=white" height="28" alt="OpenCode" /></td>
-    <td width="16.6%" align="center"></td>
-    <td width="16.6%" align="center"></td>
-    <td width="16.6%" align="center"></td>
-    <td width="16.6%" align="center"></td>
-  </tr>
-</table>
+<div align="center">
+  <img src="./assets/badges/gemini.svg" width="140" height="32" alt="Gemini" />
+  <img src="./assets/badges/claude.svg" width="140" height="32" alt="Claude" />
+  <img src="./assets/badges/chatgpt.svg" width="140" height="32" alt="ChatGPT" />
+  <img src="./assets/badges/n8n.svg" width="140" height="32" alt="n8n" />
+  <img src="./assets/badges/antigravity.svg" width="140" height="32" alt="Antigravity" />
+  <img src="./assets/badges/notebooklm.svg" width="140" height="32" alt="NotebookLM" />
+  <img src="./assets/badges/lovable.svg" width="140" height="32" alt="Lovable" />
+  <img src="./assets/badges/opencode.svg" width="140" height="32" alt="OpenCode" />
+</div>
 
 <br />
 
