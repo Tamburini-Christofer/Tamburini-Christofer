@@ -122,7 +122,7 @@ const christofer = {
   <tr>
     <td width="40%" align="center" valign="middle">
       <a href="https://github.com/Tamburini-Christofer/Cv-Vetrina">
-        <img src="./assets/previews/cv-vetrina.png?v=2" width="320" height="192" alt="CV Vetrina Preview" />
+        <img src="./assets/previews/cv-vetrina.png?v=3" width="320" height="192" alt="CV Vetrina Preview" />
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
