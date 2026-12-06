@@ -370,7 +370,7 @@ const christofer = {
   <tr>
     <td width="40%" align="center" valign="middle">
       <a href="https://github.com/Tamburini-Christofer/FrontendMentor-1-Tailwindcss">
-        <img src="./assets/previews/tailwind-landing.png?v=3" width="320" height="192" alt="Tailwind CSS Landing Preview" />
+        <img src="./assets/previews/tailwind-landing.png?v=4" width="320" height="192" alt="Tailwind CSS Landing Preview" />
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
