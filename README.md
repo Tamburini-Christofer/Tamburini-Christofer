@@ -4,23 +4,23 @@
 
 <div align="center">
   <a href="https://www.linkedin.com/in/christofer-tamburini-6710b5346/" title="LinkedIn">
-    <img src="https://api.iconify.design/mdi/linkedin.svg?color=%23ffffff" height="38" alt="LinkedIn" />
+    <img src="https://api.iconify.design/mdi/linkedin.svg?color=%23ffffff" height="48" alt="LinkedIn" />
   </a>
-  <img width="22" />
+  <img width="26" />
   <a href="mailto:christofer.tamburini92@gmail.com" title="Email">
-    <img src="https://api.iconify.design/mdi/email-outline.svg?color=%23ffffff" height="38" alt="Email" />
+    <img src="https://api.iconify.design/mdi/email-outline.svg?color=%23ffffff" height="48" alt="Email" />
   </a>
-  <img width="22" />
+  <img width="26" />
   <a href="https://github.com/Tamburini-Christofer?tab=repositories" title="GitHub Repositories">
-    <img src="https://api.iconify.design/mdi/github.svg?color=%23ffffff" height="38" alt="GitHub" />
+    <img src="https://api.iconify.design/mdi/github.svg?color=%23ffffff" height="48" alt="GitHub" />
   </a>
-  <img width="22" />
+  <img width="26" />
   <a href="https://www.instagram.com/christofer.tamburini/" title="Instagram">
-    <img src="https://api.iconify.design/mdi/instagram.svg?color=%23ffffff" height="38" alt="Instagram" />
+    <img src="https://api.iconify.design/mdi/instagram.svg?color=%23ffffff" height="48" alt="Instagram" />
   </a>
-  <img width="22" />
+  <img width="26" />
   <a href="https://www.facebook.com/christofer.tamburini" title="Facebook">
-    <img src="https://api.iconify.design/mdi/facebook.svg?color=%23ffffff" height="38" alt="Facebook" />
+    <img src="https://api.iconify.design/mdi/facebook.svg?color=%23ffffff" height="48" alt="Facebook" />
   </a>
 </div>
 
@@ -47,65 +47,65 @@ const christofer = {
 
 <h3 align="center">Frontend · Librerie · Framework</h3>
 <div align="center">
-  <img src="https://img.shields.io/badge/HTML5-131824?style=flat-square&logo=html5&logoColor=93c5fd" height="28" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-131824?style=flat-square&logo=css3&logoColor=93c5fd" height="28" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-131824?style=flat-square&logo=javascript&logoColor=93c5fd" height="28" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-131824?style=flat-square&logo=typescript&logoColor=93c5fd" height="28" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-131824?style=flat-square&logo=react&logoColor=93c5fd" height="28" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-131824?style=flat-square&logo=nextdotjs&logoColor=93c5fd" height="28" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Vue.js-131824?style=flat-square&logo=vuedotjs&logoColor=93c5fd" height="28" alt="Vue.js" />
-  <img src="https://img.shields.io/badge/Angular-131824?style=flat-square&logo=angular&logoColor=93c5fd" height="28" alt="Angular" />
-  <img src="https://img.shields.io/badge/Svelte-131824?style=flat-square&logo=svelte&logoColor=93c5fd" height="28" alt="Svelte" />
-  <img src="https://img.shields.io/badge/Solid.js-131824?style=flat-square&logo=solid&logoColor=93c5fd" height="28" alt="Solid.js" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-131824?style=flat-square&logo=tailwindcss&logoColor=93c5fd" height="28" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Bootstrap-131824?style=flat-square&logo=bootstrap&logoColor=93c5fd" height="28" alt="Bootstrap" />
+  <img src="https://img.shields.io/badge/HTML5-2563eb?style=flat-square&logo=html5&logoColor=white" height="28" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-2563eb?style=flat-square&logo=css3&logoColor=white" height="28" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-2563eb?style=flat-square&logo=javascript&logoColor=white" height="28" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-2563eb?style=flat-square&logo=typescript&logoColor=white" height="28" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-2563eb?style=flat-square&logo=react&logoColor=white" height="28" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-2563eb?style=flat-square&logo=nextdotjs&logoColor=white" height="28" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Vue.js-2563eb?style=flat-square&logo=vuedotjs&logoColor=white" height="28" alt="Vue.js" />
+  <img src="https://img.shields.io/badge/Angular-2563eb?style=flat-square&logo=angular&logoColor=white" height="28" alt="Angular" />
+  <img src="https://img.shields.io/badge/Svelte-2563eb?style=flat-square&logo=svelte&logoColor=white" height="28" alt="Svelte" />
+  <img src="https://img.shields.io/badge/Solid.js-2563eb?style=flat-square&logo=solid&logoColor=white" height="28" alt="Solid.js" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-2563eb?style=flat-square&logo=tailwindcss&logoColor=white" height="28" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Bootstrap-2563eb?style=flat-square&logo=bootstrap&logoColor=white" height="28" alt="Bootstrap" />
 </div>
 
 <h3 align="center">Backend · Database · Linguaggi</h3>
 <div align="center">
-  <img src="https://img.shields.io/badge/Node.js-3b82f6?style=flat-square&logo=nodedotjs&logoColor=white" height="28" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-3b82f6?style=flat-square&logo=express&logoColor=white" height="28" alt="Express" />
-  <img src="https://img.shields.io/badge/MySQL-3b82f6?style=flat-square&logo=mysql&logoColor=white" height="28" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Python-3b82f6?style=flat-square&logo=python&logoColor=white" height="28" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-3b82f6?style=flat-square&logo=openjdk&logoColor=white" height="28" alt="Java" />
-  <img src="https://img.shields.io/badge/PHP-3b82f6?style=flat-square&logo=php&logoColor=white" height="28" alt="PHP" />
+  <img src="https://img.shields.io/badge/Node.js-be123c?style=flat-square&logo=nodedotjs&logoColor=white" height="28" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-be123c?style=flat-square&logo=express&logoColor=white" height="28" alt="Express" />
+  <img src="https://img.shields.io/badge/MySQL-be123c?style=flat-square&logo=mysql&logoColor=white" height="28" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Python-be123c?style=flat-square&logo=python&logoColor=white" height="28" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-be123c?style=flat-square&logo=openjdk&logoColor=white" height="28" alt="Java" />
+  <img src="https://img.shields.io/badge/PHP-be123c?style=flat-square&logo=php&logoColor=white" height="28" alt="PHP" />
 </div>
 
 <h3 align="center">Dev Tools · Testing · Workflow</h3>
 <div align="center">
-  <img src="https://img.shields.io/badge/Vite-131824?style=flat-square&logo=vite&logoColor=93c5fd" height="28" alt="Vite" />
-  <img src="https://img.shields.io/badge/npm-131824?style=flat-square&logo=npm&logoColor=93c5fd" height="28" alt="npm" />
-  <img src="https://img.shields.io/badge/Yarn-131824?style=flat-square&logo=yarn&logoColor=93c5fd" height="28" alt="Yarn" />
-  <img src="https://img.shields.io/badge/GitHub-131824?style=flat-square&logo=github&logoColor=93c5fd" height="28" alt="GitHub" />
-  <img src="https://img.shields.io/badge/GitLab-131824?style=flat-square&logo=gitlab&logoColor=93c5fd" height="28" alt="GitLab" />
-  <img src="https://img.shields.io/badge/Jest-131824?style=flat-square&logo=jest&logoColor=93c5fd" height="28" alt="Jest" />
-  <img src="https://img.shields.io/badge/Postman-131824?style=flat-square&logo=postman&logoColor=93c5fd" height="28" alt="Postman" />
-  <img src="https://img.shields.io/badge/Notion-131824?style=flat-square&logo=notion&logoColor=93c5fd" height="28" alt="Notion" />
-  <img src="https://img.shields.io/badge/Obsidian-131824?style=flat-square&logo=obsidian&logoColor=93c5fd" height="28" alt="Obsidian" />
-  <img src="https://img.shields.io/badge/Trello-131824?style=flat-square&logo=trello&logoColor=93c5fd" height="28" alt="Trello" />
+  <img src="https://img.shields.io/badge/Vite-2563eb?style=flat-square&logo=vite&logoColor=white" height="28" alt="Vite" />
+  <img src="https://img.shields.io/badge/npm-2563eb?style=flat-square&logo=npm&logoColor=white" height="28" alt="npm" />
+  <img src="https://img.shields.io/badge/Yarn-2563eb?style=flat-square&logo=yarn&logoColor=white" height="28" alt="Yarn" />
+  <img src="https://img.shields.io/badge/GitHub-2563eb?style=flat-square&logo=github&logoColor=white" height="28" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitLab-2563eb?style=flat-square&logo=gitlab&logoColor=white" height="28" alt="GitLab" />
+  <img src="https://img.shields.io/badge/Jest-2563eb?style=flat-square&logo=jest&logoColor=white" height="28" alt="Jest" />
+  <img src="https://img.shields.io/badge/Postman-2563eb?style=flat-square&logo=postman&logoColor=white" height="28" alt="Postman" />
+  <img src="https://img.shields.io/badge/Notion-2563eb?style=flat-square&logo=notion&logoColor=white" height="28" alt="Notion" />
+  <img src="https://img.shields.io/badge/Obsidian-2563eb?style=flat-square&logo=obsidian&logoColor=white" height="28" alt="Obsidian" />
+  <img src="https://img.shields.io/badge/Trello-2563eb?style=flat-square&logo=trello&logoColor=white" height="28" alt="Trello" />
 </div>
 
 <h3 align="center">Design · Creatività · Hardware</h3>
 <div align="center">
-  <img src="https://img.shields.io/badge/Figma-3b82f6?style=flat-square&logo=figma&logoColor=white" height="28" alt="Figma" />
-  <img src="https://img.shields.io/badge/Photoshop-3b82f6?style=flat-square&logo=adobephotoshop&logoColor=white" height="28" alt="Adobe Photoshop" />
-  <img src="https://img.shields.io/badge/Premiere_Pro-3b82f6?style=flat-square&logo=adobepremierepro&logoColor=white" height="28" alt="Adobe Premiere Pro" />
-  <img src="https://img.shields.io/badge/Blender-3b82f6?style=flat-square&logo=blender&logoColor=white" height="28" alt="Blender" />
-  <img src="https://img.shields.io/badge/Canva-3b82f6?style=flat-square&logo=canva&logoColor=white" height="28" alt="Canva" />
-  <img src="https://img.shields.io/badge/Arduino-3b82f6?style=flat-square&logo=arduino&logoColor=white" height="28" alt="Arduino" />
-  <img src="https://img.shields.io/badge/Raspberry_Pi-3b82f6?style=flat-square&logo=raspberrypi&logoColor=white" height="28" alt="Raspberry Pi" />
+  <img src="https://img.shields.io/badge/Figma-be123c?style=flat-square&logo=figma&logoColor=white" height="28" alt="Figma" />
+  <img src="https://img.shields.io/badge/Photoshop-be123c?style=flat-square&logo=adobephotoshop&logoColor=white" height="28" alt="Adobe Photoshop" />
+  <img src="https://img.shields.io/badge/Premiere_Pro-be123c?style=flat-square&logo=adobepremierepro&logoColor=white" height="28" alt="Adobe Premiere Pro" />
+  <img src="https://img.shields.io/badge/Blender-be123c?style=flat-square&logo=blender&logoColor=white" height="28" alt="Blender" />
+  <img src="https://img.shields.io/badge/Canva-be123c?style=flat-square&logo=canva&logoColor=white" height="28" alt="Canva" />
+  <img src="https://img.shields.io/badge/Arduino-be123c?style=flat-square&logo=arduino&logoColor=white" height="28" alt="Arduino" />
+  <img src="https://img.shields.io/badge/Raspberry_Pi-be123c?style=flat-square&logo=raspberrypi&logoColor=white" height="28" alt="Raspberry Pi" />
 </div>
 
 <h3 align="center">Strumenti & Automazioni AI</h3>
 <div align="center">
-  <img src="https://img.shields.io/badge/Gemini-131824?style=flat-square&logo=googlegemini&logoColor=93c5fd" height="28" alt="Gemini" />
-  <img src="https://img.shields.io/badge/Claude-131824?style=flat-square&logo=anthropic&logoColor=93c5fd" height="28" alt="Claude" />
-  <img src="https://img.shields.io/badge/ChatGPT-131824?style=flat-square&logo=openai&logoColor=93c5fd" height="28" alt="ChatGPT" />
-  <img src="https://img.shields.io/badge/n8n-131824?style=flat-square&logo=n8n&logoColor=93c5fd" height="28" alt="n8n" />
-  <img src="https://img.shields.io/badge/Antigravity-131824?style=flat-square&logoColor=93c5fd" height="28" alt="Antigravity" />
-  <img src="https://img.shields.io/badge/NotebookLM-131824?style=flat-square&logoColor=93c5fd" height="28" alt="NotebookLM" />
-  <img src="https://img.shields.io/badge/Lovable-131824?style=flat-square&logoColor=93c5fd" height="28" alt="Lovable" />
-  <img src="https://img.shields.io/badge/OpenCode-131824?style=flat-square&logoColor=93c5fd" height="28" alt="OpenCode" />
+  <img src="https://img.shields.io/badge/Gemini-2563eb?style=flat-square&logo=googlegemini&logoColor=white" height="28" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Claude-2563eb?style=flat-square&logo=anthropic&logoColor=white" height="28" alt="Claude" />
+  <img src="https://img.shields.io/badge/ChatGPT-2563eb?style=flat-square&logo=openai&logoColor=white" height="28" alt="ChatGPT" />
+  <img src="https://img.shields.io/badge/n8n-2563eb?style=flat-square&logo=n8n&logoColor=white" height="28" alt="n8n" />
+  <img src="https://img.shields.io/badge/Antigravity-2563eb?style=flat-square&logoColor=white" height="28" alt="Antigravity" />
+  <img src="https://img.shields.io/badge/NotebookLM-2563eb?style=flat-square&logoColor=white" height="28" alt="NotebookLM" />
+  <img src="https://img.shields.io/badge/Lovable-2563eb?style=flat-square&logoColor=white" height="28" alt="Lovable" />
+  <img src="https://img.shields.io/badge/OpenCode-2563eb?style=flat-square&logoColor=white" height="28" alt="OpenCode" />
 </div>
 
 <br />
@@ -119,7 +119,7 @@ const christofer = {
         <img src="https://raw.githubusercontent.com/Tamburini-Christofer/Cv-Vetrina/main/Completato/desktop.png" width="320" alt="CV Vetrina Preview" />
       </a>
     </td>
-    <td width="60%" valign="top">
+    <td width="60%" align="left" valign="middle">
       <h3>1. CV Vetrina</h3>
       <sub>Portfolio & Curriculum Interattivo · Dic 2026</sub>
       <p>Sito vetrina personale pensato per presentare a colpo d'occhio competenze, formazione, certificazioni, esperienze lavorative e progetti svolti.</p>
@@ -142,7 +142,7 @@ const christofer = {
     <td width="40%" align="center" valign="middle">
       <img src="./assets/chrisbook-preview.jpg" width="320" alt="ChrisBook Preview" />
     </td>
-    <td width="60%" valign="top">
+    <td width="60%" align="left" valign="middle">
       <h3>2. ChrisBook — Book Companion</h3>
       <sub>Libreria 3D & Catalogo · Dic 2026</sub>
       <p>Web App responsive per catalogare libri, manga e graphic novel con scaffale 3D interattivo, copertine editoriali e statistiche di lettura.</p>
@@ -165,7 +165,7 @@ const christofer = {
     <td width="40%" align="center" valign="middle">
       <img src="./assets/chriscash-preview.jpg" width="320" alt="ChrisCash Preview" />
     </td>
-    <td width="60%" valign="top">
+    <td width="60%" align="left" valign="middle">
       <h3>3. ChrisCash — Expense Companion</h3>
       <sub>PWA Finanza Personale · Dic 2026</sub>
       <p>Applicazione web progressiva (PWA) per il controllo del budget, previsioni di liquidità, gestione conti e analisi delle spese personali.</p>
@@ -188,7 +188,7 @@ const christofer = {
     <td width="40%" align="center" valign="middle">
       <img src="./assets/chrisdo-preview.jpg" width="320" alt="ChrisDo Preview" />
     </td>
-    <td width="60%" valign="top">
+    <td width="60%" align="left" valign="middle">
       <h3>4. ChrisDo — Task Companion</h3>
       <sub>PWA Produttività & Gamification · Nov 2026</sub>
       <p>Applicazione web progressiva per la pianificazione giornaliera e settimanale a due livelli (Macro-Trofei e Micro-Task) con motore XP.</p>
@@ -211,7 +211,7 @@ const christofer = {
     <td width="40%" align="center" valign="middle">
       <img src="./assets/chrisgym-preview.jpg" width="320" alt="ChrisGym Preview" />
     </td>
-    <td width="60%" valign="top">
+    <td width="60%" align="left" valign="middle">
       <h3>5. ChrisGym — Gym Companion</h3>
       <sub>PWA Allenamento & Analytics · Dic 2026</sub>
       <p>Web App per programmazione atletica, tracciamento del volume allenante e analisi delle metriche corporee con Angular Signals.</p>
@@ -234,7 +234,7 @@ const christofer = {
     <td width="40%" align="center" valign="middle">
       <img src="./assets/chrisfood-preview.jpg" width="320" alt="ChrisFood Preview" />
     </td>
-    <td width="60%" valign="top">
+    <td width="60%" align="left" valign="middle">
       <h3>6. ChrisFood — Food Companion</h3>
       <sub>PWA Nutrizione & Meal Planning · Dic 2026</sub>
       <p>Web App basata su Svelte 5 Runes per pianificazione nutrizionale, calcolo scientifico della resa Crudo vs Cotto e gestione dispensa.</p>
@@ -257,7 +257,7 @@ const christofer = {
     <td width="40%" align="center" valign="middle">
       <img src="./assets/chrisnd-preview.jpg" width="320" alt="Chris&D Preview" />
     </td>
-    <td width="60%" valign="top">
+    <td width="60%" align="left" valign="middle">
       <h3>7. Chris&D — D&D Companion</h3>
       <sub>Piattaforma GDR & Tavolo 3D · Nov 2026</sub>
       <p>Piattaforma interattiva per Dungeons & Dragons 5e con wizard creazione personaggio a 9 tappe, schermo del Master e tavolo virtuale.</p>
@@ -282,7 +282,7 @@ const christofer = {
         <img src="https://raw.githubusercontent.com/Tamburini-Christofer/progetto-finale-spec-frontend-front/master/public/complete/preferiti.png" width="320" alt="Final Project Frontend Preview" />
       </a>
     </td>
-    <td width="60%" valign="top">
+    <td width="60%" align="left" valign="middle">
       <h3>8. Final Project Frontend</h3>
       <sub>WebApp Film & Comparatore · Feb 2026</sub>
       <p>Applicazione React per cercare, filtrare, ordinare e confrontare fino a 4 film contemporaneamente, salvando i titoli preferiti.</p>
@@ -307,7 +307,7 @@ const christofer = {
         <img src="https://raw.githubusercontent.com/Tamburini-Christofer/Magic-TheGathering/main/public/Completato/Screenshot%202026-01-13%20141310.png" width="320" alt="Magic The Gathering Preview" />
       </a>
     </td>
-    <td width="60%" valign="top">
+    <td width="60%" align="left" valign="middle">
       <h3>9. Magic: The Gathering</h3>
       <sub>WebApp API Carte · Feb 2026</sub>
       <p>Applicazione dedicata al gioco di carte Magic: The Gathering per consultare il catalogo tramite chiamate asincrone a REST API esterne.</p>
@@ -332,7 +332,7 @@ const christofer = {
         <img src="https://raw.githubusercontent.com/Tamburini-Christofer/booroad-cs5-main/main/Completate/HomePage.png" height="200" alt="BooRoad Preview" />
       </a>
     </td>
-    <td width="60%" valign="top">
+    <td width="60%" align="left" valign="middle">
       <h3>10. BooRoad</h3>
       <sub>Gestione Viaggi & Contatti · Nov 2025</sub>
       <p>Applicazione web collaborativa per organizzare itinerari di viaggio e rubrica dei partecipanti con layout a griglia e schede interattive.</p>
@@ -357,7 +357,7 @@ const christofer = {
         <img src="https://raw.githubusercontent.com/Tamburini-Christofer/Christofer.Tamburini.il.sito/main/Complete-per-readme/3.a.HomepageCode.png" height="200" alt="Christofer Tamburini Il Sito Preview" />
       </a>
     </td>
-    <td width="60%" valign="top">
+    <td width="60%" align="left" valign="middle">
       <h3>11. Christofer Tamburini — Il Sito</h3>
       <sub>Portfolio & Design System · Apr 2026</sub>
       <p>Sito web personale sviluppato e documentato passo dopo passo, dalla progettazione della macro-struttura fino all'implementazione.</p>
@@ -382,7 +382,7 @@ const christofer = {
         <img src="https://raw.githubusercontent.com/Tamburini-Christofer/FrontendMentor-1-Tailwindcss/main/CompleteImg/2.a.FinitoDextop.png" width="320" alt="Tailwind CSS Landing Preview" />
       </a>
     </td>
-    <td width="60%" valign="top">
+    <td width="60%" align="left" valign="middle">
       <h3>12. Landing Page Tailwind CSS</h3>
       <sub>UI & Responsive Design · Mag 2026</sub>
       <p>Interfaccia frontend moderna progettata con Tailwind CSS per tradurre un mockup in una pagina responsive fedele al pixel.</p>
@@ -407,7 +407,7 @@ const christofer = {
         <img src="https://raw.githubusercontent.com/Tamburini-Christofer/Progetto-2-TypeScript-Mythos-Grecia/main/public/Dextop.png" height="200" alt="Mythos Grecia Preview" />
       </a>
     </td>
-    <td width="60%" valign="top">
+    <td width="60%" align="left" valign="middle">
       <h3>13. Mythos Grecia</h3>
       <sub>Applicazione Web TypeScript · Giu 2026</sub>
       <p>Applicazione web interattiva dedicata alla mitologia greca per esplorare divinità, eroi, leggende e schede tematiche.</p>
