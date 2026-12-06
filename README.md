@@ -2,31 +2,33 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&section=header&reversal=false&color=0:0b0d12,35:1d4ed8,75:3b82f6,100:c81e3a&text=Christofer%20Tamburini&fontSize=48&fontColor=FFFFFF&fontAlign=50&fontAlignY=34&desc=Full%20Stack%20Web%20Developer&descSize=20&descColor=93c5fd&descAlign=50&descAlignY=54" alt="Christofer Tamburini Header" />
 </div>
 
-<div align="center">
-  <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=93C5FD&center=true&vCenter=true&width=620&lines=Full+Stack+Web+Developer+%E2%80%A2+Boolean+Alumni;Frontend%3A+React+%E2%80%A2+TypeScript+%E2%80%A2+Tailwind+CSS;Backend%3A+Node.js+%E2%80%A2+Express+%E2%80%A2+MySQL+%E2%80%A2+Python;Dal+design+su+Figma+al+codice+in+produzione" alt="Typing SVG" />
-  </a>
-</div>
-
-<br />
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/christofer-tamburini-6710b5346/" title="LinkedIn">
-    <img src="https://img.shields.io/badge/-%20-1d4ed8?style=for-the-badge&logo=linkedin&logoColor=white" height="34" alt="LinkedIn" />
-  </a>
-  <a href="mailto:christofer.tamburini92@gmail.com" title="Email">
-    <img src="https://img.shields.io/badge/-%20-c81e3a?style=for-the-badge&logo=gmail&logoColor=white" height="34" alt="Email" />
-  </a>
-  <a href="https://github.com/Tamburini-Christofer?tab=repositories" title="GitHub Repositories">
-    <img src="https://img.shields.io/badge/-%20-1d4ed8?style=for-the-badge&logo=github&logoColor=white" height="34" alt="GitHub Repositories" />
-  </a>
-  <a href="https://www.instagram.com/christofer.tamburini/" title="Instagram">
-    <img src="https://img.shields.io/badge/-%20-c81e3a?style=for-the-badge&logo=instagram&logoColor=white" height="34" alt="Instagram" />
-  </a>
-  <a href="https://www.facebook.com/christofer.tamburini" title="Facebook">
-    <img src="https://img.shields.io/badge/-%20-1d4ed8?style=for-the-badge&logo=facebook&logoColor=white" height="34" alt="Facebook" />
-  </a>
-</div>
+<table width="100%">
+  <tr>
+    <td width="60%" align="left" valign="middle">
+      <strong>Christofer Tamburini</strong> — <em>Full Stack Web Developer</em><br />
+      <a href="https://readme-typing-svg.demolab.com">
+        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=1000&color=93C5FD&center=false&vCenter=true&width=480&lines=Boolean+Alumni+%E2%80%A2+Trento%2C+Italia;React+%E2%80%A2+TypeScript+%E2%80%A2+Tailwind+CSS;Node.js+%E2%80%A2+Express+%E2%80%A2+MySQL+%E2%80%A2+Python;Dal+design+su+Figma+al+codice+in+produzione" alt="Typing SVG" />
+      </a>
+    </td>
+    <td width="40%" align="right" valign="middle">
+      <a href="https://www.linkedin.com/in/christofer-tamburini-6710b5346/" title="LinkedIn">
+        <img src="https://img.shields.io/badge/%E2%80%8B-1d4ed8?style=for-the-badge&logo=linkedin&logoColor=white" height="40" alt="LinkedIn" />
+      </a>
+      <a href="mailto:christofer.tamburini92@gmail.com" title="Email">
+        <img src="https://img.shields.io/badge/%E2%80%8B-1d4ed8?style=for-the-badge&logo=gmail&logoColor=white" height="40" alt="Email" />
+      </a>
+      <a href="https://github.com/Tamburini-Christofer?tab=repositories" title="GitHub Repositories">
+        <img src="https://img.shields.io/badge/%E2%80%8B-1d4ed8?style=for-the-badge&logo=github&logoColor=white" height="40" alt="GitHub Repositories" />
+      </a>
+      <a href="https://www.instagram.com/christofer.tamburini/" title="Instagram">
+        <img src="https://img.shields.io/badge/%E2%80%8B-1d4ed8?style=for-the-badge&logo=instagram&logoColor=white" height="40" alt="Instagram" />
+      </a>
+      <a href="https://www.facebook.com/christofer.tamburini" title="Facebook">
+        <img src="https://img.shields.io/badge/%E2%80%8B-1d4ed8?style=for-the-badge&logo=facebook&logoColor=white" height="40" alt="Facebook" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 <br />
 
