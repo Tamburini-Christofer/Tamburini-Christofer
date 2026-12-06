@@ -147,7 +147,7 @@ const christofer = {
 
   <tr>
     <td width="40%" align="center" valign="middle">
-      <img src="./assets/chrisbook-preview.jpg" width="320" alt="ChrisBook Preview" />
+      <img src="./assets/chrisbook-preview.png" width="320" alt="ChrisBook Preview" />
     </td>
     <td width="60%" align="left" valign="middle">
       <br />
@@ -171,7 +171,7 @@ const christofer = {
 
   <tr>
     <td width="40%" align="center" valign="middle">
-      <img src="./assets/chriscash-preview.jpg" width="320" alt="ChrisCash Preview" />
+      <img src="./assets/chriscash-preview.png" width="320" alt="ChrisCash Preview" />
     </td>
     <td width="60%" align="left" valign="middle">
       <br />
@@ -195,7 +195,7 @@ const christofer = {
 
   <tr>
     <td width="40%" align="center" valign="middle">
-      <img src="./assets/chrisdo-preview.jpg" width="320" alt="ChrisDo Preview" />
+      <img src="./assets/chrisdo-preview.png" width="320" alt="ChrisDo Preview" />
     </td>
     <td width="60%" align="left" valign="middle">
       <br />
@@ -219,7 +219,7 @@ const christofer = {
 
   <tr>
     <td width="40%" align="center" valign="middle">
-      <img src="./assets/chrisgym-preview.jpg" width="320" alt="ChrisGym Preview" />
+      <img src="./assets/chrisgym-preview.png" width="320" alt="ChrisGym Preview" />
     </td>
     <td width="60%" align="left" valign="middle">
       <br />
@@ -243,7 +243,7 @@ const christofer = {
 
   <tr>
     <td width="40%" align="center" valign="middle">
-      <img src="./assets/chrisfood-preview.jpg" width="320" alt="ChrisFood Preview" />
+      <img src="./assets/chrisfood-preview.png" width="320" alt="ChrisFood Preview" />
     </td>
     <td width="60%" align="left" valign="middle">
       <br />
@@ -267,7 +267,7 @@ const christofer = {
 
   <tr>
     <td width="40%" align="center" valign="middle">
-      <img src="./assets/chrisnd-preview.jpg" width="320" alt="Chris&D Preview" />
+      <img src="./assets/chrisnd-preview.png" width="320" alt="Chris&D Preview" />
     </td>
     <td width="60%" align="left" valign="middle">
       <br />
