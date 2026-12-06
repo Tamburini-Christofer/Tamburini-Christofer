@@ -42,7 +42,7 @@ const christofer = {
 ```
 
 <div align="center">
-  <img width="100%" src="https://ghchart.rshah.org/3b82f6/Tamburini-Christofer" alt="Calendario Contributi GitHub di Christofer Tamburini" />
+  <img width="85%" src="https://ghchart.rshah.org/be123c/Tamburini-Christofer" alt="Calendario Contributi GitHub di Christofer Tamburini" />
 </div>
 
 <br />
