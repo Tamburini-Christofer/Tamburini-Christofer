@@ -292,7 +292,7 @@ const christofer = {
   <tr>
     <td width="40%" align="center" valign="middle">
       <a href="https://github.com/Tamburini-Christofer/progetto-finale-spec-frontend-front">
-        <img src="./assets/previews/final-frontend.png?v=3" width="320" height="192" alt="Final Project Frontend Preview" />
+        <img src="./assets/previews/final-frontend.png?v=4" width="320" height="192" alt="Final Project Frontend Preview" />
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
