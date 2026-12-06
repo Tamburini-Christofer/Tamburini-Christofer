@@ -292,7 +292,7 @@ const christofer = {
   <tr>
     <td width="40%" align="center" valign="middle">
       <a href="https://github.com/Tamburini-Christofer/progetto-finale-spec-frontend-front">
-        <img src="./assets/previews/final-frontend.png" width="320" height="192" alt="Final Project Frontend Preview" />
+        <img src="./assets/previews/final-frontend.png?v=3" width="320" height="192" alt="Final Project Frontend Preview" />
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
@@ -318,7 +318,7 @@ const christofer = {
   <tr>
     <td width="40%" align="center" valign="middle">
       <a href="https://github.com/Tamburini-Christofer/Magic-TheGathering">
-        <img src="./assets/previews/magic-mtg.png" width="320" height="192" alt="Magic The Gathering Preview" />
+        <img src="./assets/previews/magic-mtg.png?v=3" width="320" height="192" alt="Magic The Gathering Preview" />
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
@@ -344,7 +344,7 @@ const christofer = {
   <tr>
     <td width="40%" align="center" valign="middle">
       <a href="https://github.com/Tamburini-Christofer/booroad-cs5-main">
-        <img src="./assets/previews/booroad.png" width="320" height="192" alt="BooRoad Preview" />
+        <img src="./assets/previews/booroad.png?v=3" width="320" height="192" alt="BooRoad Preview" />
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
@@ -369,39 +369,13 @@ const christofer = {
 
   <tr>
     <td width="40%" align="center" valign="middle">
-      <a href="https://github.com/Tamburini-Christofer/Christofer.Tamburini.il.sito">
-        <img src="./assets/previews/il-sito.png" width="320" height="192" alt="Christofer Tamburini Il Sito Preview" />
-      </a>
-    </td>
-    <td width="60%" align="left" valign="middle">
-      <br />
-      <p><strong>11. Christofer Tamburini — Il Sito</strong><br /><sub>Portfolio & Design System · Apr 2026</sub></p>
-      <p>Sito web personale sviluppato e documentato passo dopo passo, dalla progettazione della macro-struttura fino all'implementazione.</p>
-      <ul>
-        <li>Workflow completo: architettura su Draw.io, wireframe/prototipo Figma e codice React.</li>
-        <li>Componenti riutilizzabili, carosello interattivo e sezioni dedicate ai lavori.</li>
-      </ul>
-      <p>
-        <img src="./assets/badges/proj/react.svg?v=2" width="102" height="26" alt="React" />
-        <img src="./assets/badges/proj/vite.svg?v=2" width="102" height="26" alt="Vite" />
-        <img src="./assets/badges/proj/figma.svg?v=2" width="102" height="26" alt="Figma" />
-        <a href="https://github.com/Tamburini-Christofer/Christofer.Tamburini.il.sito">
-          <img src="./assets/badges/proj/vedi-repository.svg?v=2" width="144" height="26" alt="Vedi Repository" />
-        </a>
-      </p>
-      <br />
-    </td>
-  </tr>
-
-  <tr>
-    <td width="40%" align="center" valign="middle">
       <a href="https://github.com/Tamburini-Christofer/FrontendMentor-1-Tailwindcss">
-        <img src="./assets/previews/tailwind-landing.png" width="320" height="192" alt="Tailwind CSS Landing Preview" />
+        <img src="./assets/previews/tailwind-landing.png?v=3" width="320" height="192" alt="Tailwind CSS Landing Preview" />
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
       <br />
-      <p><strong>12. Landing Page Tailwind CSS</strong><br /><sub>UI & Responsive Design · Mag 2026</sub></p>
+      <p><strong>11. Landing Page Tailwind CSS</strong><br /><sub>UI & Responsive Design · Mag 2026</sub></p>
       <p>Interfaccia frontend moderna progettata con Tailwind CSS per tradurre un mockup in una pagina responsive fedele al pixel.</p>
       <ul>
         <li>Approccio utility-first con attenzione a spaziatura, tipografia e gerarchia visiva.</li>
@@ -421,23 +395,49 @@ const christofer = {
 
   <tr>
     <td width="40%" align="center" valign="middle">
-      <a href="https://github.com/Tamburini-Christofer/Progetto-2-TypeScript-Mythos-Grecia">
-        <img src="./assets/previews/mythos-grecia.png" width="320" height="192" alt="Mythos Grecia Preview" />
+      <a href="https://github.com/Tamburini-Christofer/Junior-Ex_Front-browser-extensions-manager-ui-main">
+        <img src="./assets/previews/browser-extensions.png" width="320" height="192" alt="Browser Extensions Manager UI Preview" />
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
       <br />
-      <p><strong>13. Mythos Grecia</strong><br /><sub>Applicazione Web TypeScript · Giu 2026</sub></p>
-      <p>Applicazione web interattiva dedicata alla mitologia greca per esplorare divinità, eroi, leggende e schede tematiche.</p>
+      <p><strong>12. Browser Extensions Manager UI</strong><br /><sub>Dashboard Interattiva · Set 2025</sub></p>
+      <p>Interfaccia web per gestire, filtrare e attivare estensioni del browser con griglia responsive e componenti UI dinamici.</p>
       <ul>
-        <li>Tipizzazione rigorosa con interfacce TypeScript per modelli dati e componenti.</li>
-        <li>Layout responsive curato per una consultazione chiara su desktop e mobile.</li>
+        <li>Filtri di stato (All / Active / Inactive), toggle interattivi e rimozione card.</li>
+        <li>Layout adattivo multi-colonna con cura per contrasto e accessibilità.</li>
       </ul>
       <p>
-        <img src="./assets/badges/proj/typescript.svg?v=2" width="102" height="26" alt="TypeScript" />
         <img src="./assets/badges/proj/html5.svg?v=2" width="102" height="26" alt="HTML5" />
         <img src="./assets/badges/proj/css3.svg?v=2" width="102" height="26" alt="CSS3" />
-        <a href="https://github.com/Tamburini-Christofer/Progetto-2-TypeScript-Mythos-Grecia">
+        <img src="./assets/badges/proj/javascript.svg?v=2" width="102" height="26" alt="JavaScript" />
+        <a href="https://github.com/Tamburini-Christofer/Junior-Ex_Front-browser-extensions-manager-ui-main">
+          <img src="./assets/badges/proj/vedi-repository.svg?v=2" width="144" height="26" alt="Vedi Repository" />
+        </a>
+      </p>
+      <br />
+    </td>
+  </tr>
+
+  <tr>
+    <td width="40%" align="center" valign="middle">
+      <a href="https://github.com/Tamburini-Christofer/Special-Art-Supermario">
+        <img src="./assets/previews/super-mario.png" width="320" height="192" alt="Speciale Super Mario Preview" />
+      </a>
+    </td>
+    <td width="60%" align="left" valign="middle">
+      <br />
+      <p><strong>13. Speciale: Super Mario</strong><br /><sub>CSS Grid Pixel Art · Set 2025</sub></p>
+      <p>Riproduzione del primo livello di Super Mario realizzata interamente in HTML e CSS puro sfruttando la potenza di CSS Display Grid.</p>
+      <ul>
+        <li>Costruzione della scena a griglia senza immagini raster né librerie esterne.</li>
+        <li>Esercizio mirato sulla padronanza di posizionamento, proporzioni e CSS Grid.</li>
+      </ul>
+      <p>
+        <img src="./assets/badges/proj/html5.svg?v=2" width="102" height="26" alt="HTML5" />
+        <img src="./assets/badges/proj/css3.svg?v=2" width="102" height="26" alt="CSS3" />
+        <img src="./assets/badges/proj/css-grid.svg" width="102" height="26" alt="CSS Grid" />
+        <a href="https://github.com/Tamburini-Christofer/Special-Art-Supermario">
           <img src="./assets/badges/proj/vedi-repository.svg?v=2" width="144" height="26" alt="Vedi Repository" />
         </a>
       </p>
