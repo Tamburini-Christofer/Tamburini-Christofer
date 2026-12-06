@@ -56,6 +56,7 @@ const christofer = {
   <img src="https://img.shields.io/badge/Vue.js-131824?style=flat-square&logo=vuedotjs&logoColor=93c5fd" height="28" alt="Vue.js" />
   <img src="https://img.shields.io/badge/Angular-131824?style=flat-square&logo=angular&logoColor=93c5fd" height="28" alt="Angular" />
   <img src="https://img.shields.io/badge/Svelte-131824?style=flat-square&logo=svelte&logoColor=93c5fd" height="28" alt="Svelte" />
+  <img src="https://img.shields.io/badge/Solid.js-131824?style=flat-square&logo=solid&logoColor=93c5fd" height="28" alt="Solid.js" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-131824?style=flat-square&logo=tailwindcss&logoColor=93c5fd" height="28" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/Bootstrap-131824?style=flat-square&logo=bootstrap&logoColor=93c5fd" height="28" alt="Bootstrap" />
 </div>
@@ -139,12 +140,150 @@ const christofer = {
 
   <tr>
     <td width="40%" align="center" valign="middle">
+      <img src="./assets/chrisbook-preview.jpg" width="320" alt="ChrisBook Preview" />
+    </td>
+    <td width="60%" valign="top">
+      <h3>2. ChrisBook — Book Companion</h3>
+      <sub>Libreria 3D & Catalogo · Dic 2026</sub>
+      <p>Web App responsive per catalogare libri, manga e graphic novel con scaffale 3D interattivo, copertine editoriali e statistiche di lettura.</p>
+      <ul>
+        <li>Mensole 3D con ispezione volumi, citazioni, segnalibri e carrello acquisti drag-and-drop.</li>
+        <li>Compilazione rapida tramite Open Library, scanner ISBN da fotocamera (ZXing Wasm) e export JSON.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/React_19-131824?style=flat-square&logo=react&logoColor=93c5fd" alt="React 19" />
+        <img src="https://img.shields.io/badge/TypeScript-131824?style=flat-square&logo=typescript&logoColor=93c5fd" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-131824?style=flat-square&logo=tailwindcss&logoColor=93c5fd" alt="Tailwind CSS" />
+        <a href="mailto:christofer.tamburini92@gmail.com?subject=Richiesta%20codice%20ChrisBook">
+          <img src="https://img.shields.io/badge/Privato_%C2%B7_Su_richiesta-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Privato Su richiesta" />
+        </a>
+      </p>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="40%" align="center" valign="middle">
+      <img src="./assets/chriscash-preview.jpg" width="320" alt="ChrisCash Preview" />
+    </td>
+    <td width="60%" valign="top">
+      <h3>3. ChrisCash — Expense Companion</h3>
+      <sub>PWA Finanza Personale · Dic 2026</sub>
+      <p>Applicazione web progressiva (PWA) per il controllo del budget, previsioni di liquidità, gestione conti e analisi delle spese personali.</p>
+      <ul>
+        <li>Uscite, entrate, giroconti, tetti mensili, simulazioni acquisti, abbonamenti e rate BNPL.</li>
+        <li>OCR locale per scontrini, sync PocketBase/Docker offline-first ed export A4/PDF e CSV.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Solid.js-131824?style=flat-square&logo=solid&logoColor=93c5fd" alt="Solid.js" />
+        <img src="https://img.shields.io/badge/TypeScript-131824?style=flat-square&logo=typescript&logoColor=93c5fd" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-131824?style=flat-square&logo=tailwindcss&logoColor=93c5fd" alt="Tailwind CSS" />
+        <a href="mailto:christofer.tamburini92@gmail.com?subject=Richiesta%20codice%20ChrisCash">
+          <img src="https://img.shields.io/badge/Privato_%C2%B7_Su_richiesta-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Privato Su richiesta" />
+        </a>
+      </p>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="40%" align="center" valign="middle">
+      <img src="./assets/chrisdo-preview.jpg" width="320" alt="ChrisDo Preview" />
+    </td>
+    <td width="60%" valign="top">
+      <h3>4. ChrisDo — Task Companion</h3>
+      <sub>PWA Produttività & Gamification · Nov 2026</sub>
+      <p>Applicazione web progressiva per la pianificazione giornaliera e settimanale a due livelli (Macro-Trofei e Micro-Task) con motore XP.</p>
+      <ul>
+        <li>Riporto automatico task, timer integrati, Quest sbloccabili e rarità dei trofei.</li>
+        <li>Architettura 100% locale con Heatmap annuale, trend XP ed export report A4/PDF.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/React_19-131824?style=flat-square&logo=react&logoColor=93c5fd" alt="React 19" />
+        <img src="https://img.shields.io/badge/TypeScript-131824?style=flat-square&logo=typescript&logoColor=93c5fd" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-131824?style=flat-square&logo=tailwindcss&logoColor=93c5fd" alt="Tailwind CSS" />
+        <a href="mailto:christofer.tamburini92@gmail.com?subject=Richiesta%20codice%20ChrisDo">
+          <img src="https://img.shields.io/badge/Privato_%C2%B7_Su_richiesta-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Privato Su richiesta" />
+        </a>
+      </p>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="40%" align="center" valign="middle">
+      <img src="./assets/chrisgym-preview.jpg" width="320" alt="ChrisGym Preview" />
+    </td>
+    <td width="60%" valign="top">
+      <h3>5. ChrisGym — Gym Companion</h3>
+      <sub>PWA Allenamento & Analytics · Dic 2026</sub>
+      <p>Web App per programmazione atletica, tracciamento del volume allenante e analisi delle metriche corporee con Angular Signals.</p>
+      <ul>
+        <li>Split settimanale, timer di recupero automatico, database 890+ esercizi con mappa anatomica.</li>
+        <li>Tracking peso, BMI, TDEE, sicurezza PIN, sync PocketBase offline-first e stampa schede A4.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Angular_18-131824?style=flat-square&logo=angular&logoColor=93c5fd" alt="Angular 18" />
+        <img src="https://img.shields.io/badge/TypeScript-131824?style=flat-square&logo=typescript&logoColor=93c5fd" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/SCSS-131824?style=flat-square&logo=sass&logoColor=93c5fd" alt="SCSS" />
+        <a href="mailto:christofer.tamburini92@gmail.com?subject=Richiesta%20codice%20ChrisGym">
+          <img src="https://img.shields.io/badge/Privato_%C2%B7_Su_richiesta-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Privato Su richiesta" />
+        </a>
+      </p>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="40%" align="center" valign="middle">
+      <img src="./assets/chrisfood-preview.jpg" width="320" alt="ChrisFood Preview" />
+    </td>
+    <td width="60%" valign="top">
+      <h3>6. ChrisFood — Food Companion</h3>
+      <sub>PWA Nutrizione & Meal Planning · Dic 2026</sub>
+      <p>Web App basata su Svelte 5 Runes per pianificazione nutrizionale, calcolo scientifico della resa Crudo vs Cotto e gestione dispensa.</p>
+      <ul>
+        <li>Diete su 52 settimane con drag-and-drop, scanner Open Food Facts e ricette multi-ingrediente.</li>
+        <li>Dispensa/frigo virtuale con scarico scorte, idratazione, digiuno intermittente e report PDF A4.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Svelte_5-131824?style=flat-square&logo=svelte&logoColor=93c5fd" alt="Svelte 5" />
+        <img src="https://img.shields.io/badge/JavaScript-131824?style=flat-square&logo=javascript&logoColor=93c5fd" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-131824?style=flat-square&logo=tailwindcss&logoColor=93c5fd" alt="Tailwind CSS" />
+        <a href="mailto:christofer.tamburini92@gmail.com?subject=Richiesta%20codice%20ChrisFood">
+          <img src="https://img.shields.io/badge/Privato_%C2%B7_Su_richiesta-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Privato Su richiesta" />
+        </a>
+      </p>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="40%" align="center" valign="middle">
+      <img src="./assets/chrisnd-preview.jpg" width="320" alt="Chris&D Preview" />
+    </td>
+    <td width="60%" valign="top">
+      <h3>7. Chris&D — D&D Companion</h3>
+      <sub>Piattaforma GDR & Tavolo 3D · Nov 2026</sub>
+      <p>Piattaforma interattiva per Dungeons & Dragons 5e con wizard creazione personaggio a 9 tappe, schermo del Master e tavolo virtuale.</p>
+      <ul>
+        <li>Scheda multipagina, compendio regole SRD 5.1, generatori procedurali e motore dadi 3D.</li>
+        <li>Architettura Local-First reattiva con Pinia e import/export completo delle campagne in JSON.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Vue.js_3-131824?style=flat-square&logo=vuedotjs&logoColor=93c5fd" alt="Vue.js 3" />
+        <img src="https://img.shields.io/badge/TypeScript-131824?style=flat-square&logo=typescript&logoColor=93c5fd" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-131824?style=flat-square&logo=tailwindcss&logoColor=93c5fd" alt="Tailwind CSS" />
+        <a href="mailto:christofer.tamburini92@gmail.com?subject=Richiesta%20codice%20Chris%26D">
+          <img src="https://img.shields.io/badge/Privato_%C2%B7_Su_richiesta-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Privato Su richiesta" />
+        </a>
+      </p>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="40%" align="center" valign="middle">
       <a href="https://github.com/Tamburini-Christofer/progetto-finale-spec-frontend-front">
         <img src="https://raw.githubusercontent.com/Tamburini-Christofer/progetto-finale-spec-frontend-front/master/public/complete/preferiti.png" width="320" alt="Final Project Frontend Preview" />
       </a>
     </td>
     <td width="60%" valign="top">
-      <h3>2. Final Project Frontend</h3>
+      <h3>8. Final Project Frontend</h3>
       <sub>WebApp Film & Comparatore · Feb 2026</sub>
       <p>Applicazione React per cercare, filtrare, ordinare e confrontare fino a 4 film contemporaneamente, salvando i titoli preferiti.</p>
       <ul>
@@ -169,7 +308,7 @@ const christofer = {
       </a>
     </td>
     <td width="60%" valign="top">
-      <h3>3. Magic: The Gathering</h3>
+      <h3>9. Magic: The Gathering</h3>
       <sub>WebApp API Carte · Feb 2026</sub>
       <p>Applicazione dedicata al gioco di carte Magic: The Gathering per consultare il catalogo tramite chiamate asincrone a REST API esterne.</p>
       <ul>
@@ -194,7 +333,7 @@ const christofer = {
       </a>
     </td>
     <td width="60%" valign="top">
-      <h3>4. BooRoad</h3>
+      <h3>10. BooRoad</h3>
       <sub>Gestione Viaggi & Contatti · Nov 2025</sub>
       <p>Applicazione web collaborativa per organizzare itinerari di viaggio e rubrica dei partecipanti con layout a griglia e schede interattive.</p>
       <ul>
@@ -219,7 +358,7 @@ const christofer = {
       </a>
     </td>
     <td width="60%" valign="top">
-      <h3>5. Christofer Tamburini — Il Sito</h3>
+      <h3>11. Christofer Tamburini — Il Sito</h3>
       <sub>Portfolio & Design System · Apr 2026</sub>
       <p>Sito web personale sviluppato e documentato passo dopo passo, dalla progettazione della macro-struttura fino all'implementazione.</p>
       <ul>
@@ -244,7 +383,7 @@ const christofer = {
       </a>
     </td>
     <td width="60%" valign="top">
-      <h3>6. Landing Page Tailwind CSS</h3>
+      <h3>12. Landing Page Tailwind CSS</h3>
       <sub>UI & Responsive Design · Mag 2026</sub>
       <p>Interfaccia frontend moderna progettata con Tailwind CSS per tradurre un mockup in una pagina responsive fedele al pixel.</p>
       <ul>
@@ -269,7 +408,7 @@ const christofer = {
       </a>
     </td>
     <td width="60%" valign="top">
-      <h3>7. Mythos Grecia</h3>
+      <h3>13. Mythos Grecia</h3>
       <sub>Applicazione Web TypeScript · Giu 2026</sub>
       <p>Applicazione web interattiva dedicata alla mitologia greca per esplorare divinità, eroi, leggende e schede tematiche.</p>
       <ul>
