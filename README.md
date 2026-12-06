@@ -43,9 +43,9 @@ const christofer = {
 
 <br />
 
-<h2 align="center">Tech Stack & Competenze</h2>
+<div align="center"><img src="./assets/titles/tech-stack.svg" height="40" alt="Tech Stack & Competenze" /></div>
 
-<h3 align="center">Frontend · Librerie · Framework</h3>
+<div align="center"><img src="./assets/titles/frontend.svg" height="30" alt="Frontend · Librerie · Framework" /></div>
 <div align="center">
   <img src="./assets/badges/html5.svg" width="140" height="32" alt="HTML5" />
   <img src="./assets/badges/css3.svg" width="140" height="32" alt="CSS3" />
@@ -61,7 +61,7 @@ const christofer = {
   <img src="./assets/badges/bootstrap.svg" width="140" height="32" alt="Bootstrap" />
 </div>
 
-<h3 align="center">Backend · Database · Linguaggi</h3>
+<div align="center"><img src="./assets/titles/backend.svg" height="30" alt="Backend · Database · Linguaggi" /></div>
 <div align="center">
   <img src="./assets/badges/nodejs.svg" width="140" height="32" alt="Node.js" />
   <img src="./assets/badges/express.svg" width="140" height="32" alt="Express" />
@@ -71,7 +71,7 @@ const christofer = {
   <img src="./assets/badges/php.svg" width="140" height="32" alt="PHP" />
 </div>
 
-<h3 align="center">Dev Tools · Testing · Workflow</h3>
+<div align="center"><img src="./assets/titles/devtools.svg" height="30" alt="Dev Tools · Testing · Workflow" /></div>
 <div align="center">
   <img src="./assets/badges/vite.svg" width="140" height="32" alt="Vite" />
   <img src="./assets/badges/npm.svg" width="140" height="32" alt="npm" />
@@ -87,7 +87,7 @@ const christofer = {
   <img src="./assets/badges/trello.svg" width="140" height="32" alt="Trello" />
 </div>
 
-<h3 align="center">Design · Creatività · Hardware</h3>
+<div align="center"><img src="./assets/titles/design.svg" height="30" alt="Design · Creatività · Hardware" /></div>
 <div align="center">
   <img src="./assets/badges/figma.svg" width="140" height="32" alt="Figma" />
   <img src="./assets/badges/photoshop.svg" width="140" height="32" alt="Adobe Photoshop" />
@@ -98,7 +98,7 @@ const christofer = {
   <img src="./assets/badges/raspberry-pi.svg" width="140" height="32" alt="Raspberry Pi" />
 </div>
 
-<h3 align="center">Strumenti & Automazioni AI</h3>
+<div align="center"><img src="./assets/titles/ai.svg" height="30" alt="Strumenti & Automazioni AI" /></div>
 <div align="center">
   <img src="./assets/badges/gemini.svg" width="140" height="32" alt="Gemini" />
   <img src="./assets/badges/claude.svg" width="140" height="32" alt="Claude" />
@@ -114,7 +114,7 @@ const christofer = {
 
 <br />
 
-<h2 align="center">Progetti in Evidenza</h2>
+<div align="center"><img src="./assets/titles/progetti.svg" height="40" alt="Progetti in Evidenza" /></div>
 
 <br />
 
