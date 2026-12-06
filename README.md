@@ -41,6 +41,10 @@ const christofer = {
 };
 ```
 
+<div align="center">
+  <img width="100%" src="https://ghchart.rshah.org/3b82f6/Tamburini-Christofer" alt="Calendario Contributi GitHub di Christofer Tamburini" />
+</div>
+
 <br />
 
 <div align="center"><img src="./assets/titles/tech-stack.svg?v=2" height="48" alt="Tech Stack & Competenze" /></div>
