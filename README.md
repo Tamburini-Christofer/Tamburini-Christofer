@@ -344,7 +344,7 @@ const christofer = {
   <tr>
     <td width="40%" align="center" valign="middle">
       <a href="https://github.com/Tamburini-Christofer/booroad-cs5-main">
-        <img src="./assets/previews/booroad.png?v=3" width="320" height="192" alt="BooRoad Preview" />
+        <img src="./assets/previews/booroad.png?v=4" width="320" height="192" alt="BooRoad Preview" />
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
