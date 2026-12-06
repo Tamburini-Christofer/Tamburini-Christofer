@@ -1,36 +1,35 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&section=header&reversal=false&color=0:0b0d12,35:1d4ed8,75:3b82f6,100:c81e3a&text=Christofer%20Tamburini&fontSize=48&fontColor=FFFFFF&fontAlign=50&fontAlignY=34&desc=Full%20Stack%20Web%20Developer&descSize=20&descColor=93c5fd&descAlign=50&descAlignY=54" alt="Christofer Tamburini Header" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=175&section=header&reversal=false&color=0:0b0d12,35:1d4ed8,75:3b82f6,100:c81e3a&text=Christofer%20Tamburini&fontSize=46&fontColor=FFFFFF&fontAlign=50&fontAlignY=36&desc=Full%20Stack%20Web%20Developer&descSize=19&descColor=93c5fd&descAlign=50&descAlignY=58" alt="Christofer Tamburini Header" />
 </div>
 
 <div align="center">
-  <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=620&lines=Boolean+Alumni+%E2%80%A2+Trento%2C+Italia;React+%E2%80%A2+TypeScript+%E2%80%A2+Tailwind+CSS;Node.js+%E2%80%A2+Express+%E2%80%A2+MySQL+%E2%80%A2+Python;Dal+design+su+Figma+al+codice+in+produzione" alt="Typing SVG" />
+  <a href="https://www.linkedin.com/in/christofer-tamburini-6710b5346/" title="LinkedIn">
+    <img src="https://api.iconify.design/mdi/linkedin.svg?color=%23ffffff" height="30" alt="LinkedIn" />
+  </a>
+  <img width="18" />
+  <a href="mailto:christofer.tamburini92@gmail.com" title="Email">
+    <img src="https://api.iconify.design/mdi/email-outline.svg?color=%23ffffff" height="30" alt="Email" />
+  </a>
+  <img width="18" />
+  <a href="https://github.com/Tamburini-Christofer?tab=repositories" title="GitHub Repositories">
+    <img src="https://api.iconify.design/mdi/github.svg?color=%23ffffff" height="30" alt="GitHub" />
+  </a>
+  <img width="18" />
+  <a href="https://www.instagram.com/christofer.tamburini/" title="Instagram">
+    <img src="https://api.iconify.design/mdi/instagram.svg?color=%23ffffff" height="30" alt="Instagram" />
+  </a>
+  <img width="18" />
+  <a href="https://www.facebook.com/christofer.tamburini" title="Facebook">
+    <img src="https://api.iconify.design/mdi/facebook.svg?color=%23ffffff" height="30" alt="Facebook" />
   </a>
 </div>
 
 <br />
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/christofer-tamburini-6710b5346/" title="LinkedIn">
-    <img src="https://api.iconify.design/mdi/linkedin.svg?color=%23ffffff" height="32" alt="LinkedIn" />
-  </a>
-  <img width="16" />
-  <a href="mailto:christofer.tamburini92@gmail.com" title="Email">
-    <img src="https://api.iconify.design/mdi/email-outline.svg?color=%23ffffff" height="32" alt="Email" />
-  </a>
-  <img width="16" />
-  <a href="https://github.com/Tamburini-Christofer?tab=repositories" title="GitHub Repositories">
-    <img src="https://api.iconify.design/mdi/github.svg?color=%23ffffff" height="32" alt="GitHub" />
-  </a>
-  <img width="16" />
-  <a href="https://www.instagram.com/christofer.tamburini/" title="Instagram">
-    <img src="https://api.iconify.design/mdi/instagram.svg?color=%23ffffff" height="32" alt="Instagram" />
-  </a>
-  <img width="16" />
-  <a href="https://www.facebook.com/christofer.tamburini" title="Facebook">
-    <img src="https://api.iconify.design/mdi/facebook.svg?color=%23ffffff" height="32" alt="Facebook" />
-  </a>
-</div>
+<p align="center">
+  <strong>Boolean Alumni</strong> · Trento, Italia · Disponibile in sede e da remoto<br />
+  React · TypeScript · Next.js · Tailwind CSS · Node.js · Express · MySQL · Python
+</p>
 
 <br />
 
