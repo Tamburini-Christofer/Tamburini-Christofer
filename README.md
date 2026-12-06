@@ -139,7 +139,11 @@ const christofer = {
 
 <br />
 
+<br />
+
 <h2 align="center">Progetti in Evidenza</h2>
+
+<br />
 
 <table width="100%">
   <tr>
@@ -149,6 +153,7 @@ const christofer = {
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
+      <br />
       <p><strong>1. CV Vetrina</strong><br /><sub>Portfolio & Curriculum Interattivo · Dic 2026</sub></p>
       <p>Sito vetrina personale pensato per presentare a colpo d'occhio competenze, formazione, certificazioni, esperienze lavorative e progetti svolti.</p>
       <ul>
@@ -163,6 +168,7 @@ const christofer = {
           <img src="https://img.shields.io/badge/Vedi_Repository-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
         </a>
       </p>
+      <br />
     </td>
   </tr>
 
@@ -171,6 +177,7 @@ const christofer = {
       <img src="./assets/chrisbook-preview.jpg" width="320" alt="ChrisBook Preview" />
     </td>
     <td width="60%" align="left" valign="middle">
+      <br />
       <p><strong>2. ChrisBook — Book Companion</strong><br /><sub>Libreria 3D & Catalogo · Dic 2026</sub></p>
       <p>Web App responsive per catalogare libri, manga e graphic novel con scaffale 3D interattivo, copertine editoriali e statistiche di lettura.</p>
       <ul>
@@ -185,6 +192,7 @@ const christofer = {
           <img src="https://img.shields.io/badge/Privato_%C2%B7_Su_richiesta-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Privato Su richiesta" />
         </a>
       </p>
+      <br />
     </td>
   </tr>
 
@@ -193,6 +201,7 @@ const christofer = {
       <img src="./assets/chriscash-preview.jpg" width="320" alt="ChrisCash Preview" />
     </td>
     <td width="60%" align="left" valign="middle">
+      <br />
       <p><strong>3. ChrisCash — Expense Companion</strong><br /><sub>PWA Finanza Personale · Dic 2026</sub></p>
       <p>Applicazione web progressiva (PWA) per il controllo del budget, previsioni di liquidità, gestione conti e analisi delle spese personali.</p>
       <ul>
@@ -207,6 +216,7 @@ const christofer = {
           <img src="https://img.shields.io/badge/Privato_%C2%B7_Su_richiesta-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Privato Su richiesta" />
         </a>
       </p>
+      <br />
     </td>
   </tr>
 
@@ -215,6 +225,7 @@ const christofer = {
       <img src="./assets/chrisdo-preview.jpg" width="320" alt="ChrisDo Preview" />
     </td>
     <td width="60%" align="left" valign="middle">
+      <br />
       <p><strong>4. ChrisDo — Task Companion</strong><br /><sub>PWA Produttività & Gamification · Nov 2026</sub></p>
       <p>Applicazione web progressiva per la pianificazione giornaliera e settimanale a due livelli (Macro-Trofei e Micro-Task) con motore XP.</p>
       <ul>
@@ -229,6 +240,7 @@ const christofer = {
           <img src="https://img.shields.io/badge/Privato_%C2%B7_Su_richiesta-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Privato Su richiesta" />
         </a>
       </p>
+      <br />
     </td>
   </tr>
 
@@ -237,6 +249,7 @@ const christofer = {
       <img src="./assets/chrisgym-preview.jpg" width="320" alt="ChrisGym Preview" />
     </td>
     <td width="60%" align="left" valign="middle">
+      <br />
       <p><strong>5. ChrisGym — Gym Companion</strong><br /><sub>PWA Allenamento & Analytics · Dic 2026</sub></p>
       <p>Web App per programmazione atletica, tracciamento del volume allenante e analisi delle metriche corporee con Angular Signals.</p>
       <ul>
@@ -251,6 +264,7 @@ const christofer = {
           <img src="https://img.shields.io/badge/Privato_%C2%B7_Su_richiesta-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Privato Su richiesta" />
         </a>
       </p>
+      <br />
     </td>
   </tr>
 
@@ -259,6 +273,7 @@ const christofer = {
       <img src="./assets/chrisfood-preview.jpg" width="320" alt="ChrisFood Preview" />
     </td>
     <td width="60%" align="left" valign="middle">
+      <br />
       <p><strong>6. ChrisFood — Food Companion</strong><br /><sub>PWA Nutrizione & Meal Planning · Dic 2026</sub></p>
       <p>Web App basata su Svelte 5 Runes per pianificazione nutrizionale, calcolo scientifico della resa Crudo vs Cotto e gestione dispensa.</p>
       <ul>
@@ -273,6 +288,7 @@ const christofer = {
           <img src="https://img.shields.io/badge/Privato_%C2%B7_Su_richiesta-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Privato Su richiesta" />
         </a>
       </p>
+      <br />
     </td>
   </tr>
 
@@ -281,6 +297,7 @@ const christofer = {
       <img src="./assets/chrisnd-preview.jpg" width="320" alt="Chris&D Preview" />
     </td>
     <td width="60%" align="left" valign="middle">
+      <br />
       <p><strong>7. Chris&D — D&D Companion</strong><br /><sub>Piattaforma GDR & Tavolo 3D · Nov 2026</sub></p>
       <p>Piattaforma interattiva per Dungeons & Dragons 5e con wizard creazione personaggio a 9 tappe, schermo del Master e tavolo virtuale.</p>
       <ul>
@@ -295,6 +312,7 @@ const christofer = {
           <img src="https://img.shields.io/badge/Privato_%C2%B7_Su_richiesta-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Privato Su richiesta" />
         </a>
       </p>
+      <br />
     </td>
   </tr>
 
@@ -305,6 +323,7 @@ const christofer = {
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
+      <br />
       <p><strong>8. Final Project Frontend</strong><br /><sub>WebApp Film & Comparatore · Feb 2026</sub></p>
       <p>Applicazione React per cercare, filtrare, ordinare e confrontare fino a 4 film contemporaneamente, salvando i titoli preferiti.</p>
       <ul>
@@ -319,6 +338,7 @@ const christofer = {
           <img src="https://img.shields.io/badge/Vedi_Repository-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
         </a>
       </p>
+      <br />
     </td>
   </tr>
 
@@ -329,6 +349,7 @@ const christofer = {
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
+      <br />
       <p><strong>9. Magic: The Gathering</strong><br /><sub>WebApp API Carte · Feb 2026</sub></p>
       <p>Applicazione dedicata al gioco di carte Magic: The Gathering per consultare il catalogo tramite chiamate asincrone a REST API esterne.</p>
       <ul>
@@ -343,6 +364,7 @@ const christofer = {
           <img src="https://img.shields.io/badge/Vedi_Repository-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
         </a>
       </p>
+      <br />
     </td>
   </tr>
 
@@ -353,6 +375,7 @@ const christofer = {
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
+      <br />
       <p><strong>10. BooRoad</strong><br /><sub>Gestione Viaggi & Contatti · Nov 2025</sub></p>
       <p>Applicazione web collaborativa per organizzare itinerari di viaggio e rubrica dei partecipanti con layout a griglia e schede interattive.</p>
       <ul>
@@ -367,6 +390,7 @@ const christofer = {
           <img src="https://img.shields.io/badge/Vedi_Repository-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
         </a>
       </p>
+      <br />
     </td>
   </tr>
 
@@ -377,6 +401,7 @@ const christofer = {
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
+      <br />
       <p><strong>11. Christofer Tamburini — Il Sito</strong><br /><sub>Portfolio & Design System · Apr 2026</sub></p>
       <p>Sito web personale sviluppato e documentato passo dopo passo, dalla progettazione della macro-struttura fino all'implementazione.</p>
       <ul>
@@ -391,6 +416,7 @@ const christofer = {
           <img src="https://img.shields.io/badge/Vedi_Repository-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
         </a>
       </p>
+      <br />
     </td>
   </tr>
 
@@ -401,6 +427,7 @@ const christofer = {
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
+      <br />
       <p><strong>12. Landing Page Tailwind CSS</strong><br /><sub>UI & Responsive Design · Mag 2026</sub></p>
       <p>Interfaccia frontend moderna progettata con Tailwind CSS per tradurre un mockup in una pagina responsive fedele al pixel.</p>
       <ul>
@@ -415,6 +442,7 @@ const christofer = {
           <img src="https://img.shields.io/badge/Vedi_Repository-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
         </a>
       </p>
+      <br />
     </td>
   </tr>
 
@@ -425,6 +453,7 @@ const christofer = {
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
+      <br />
       <p><strong>13. Mythos Grecia</strong><br /><sub>Applicazione Web TypeScript · Giu 2026</sub></p>
       <p>Applicazione web interattiva dedicata alla mitologia greca per esplorare divinità, eroi, leggende e schede tematiche.</p>
       <ul>
@@ -439,6 +468,7 @@ const christofer = {
           <img src="https://img.shields.io/badge/Vedi_Repository-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
         </a>
       </p>
+      <br />
     </td>
   </tr>
 </table>
