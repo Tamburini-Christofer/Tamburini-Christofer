@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&section=header&reversal=false&color=0:0b0d12,35:1d4ed8,75:3b82f6,100:c81e3a&text=Christofer%20Tamburini&fontSize=46&fontColor=FFFFFF&fontAlign=50&fontAlignY=36&desc=Full%20Stack%20Web%20Developer&descSize=19&descColor=93c5fd&descAlign=50&descAlignY=58" alt="Christofer Tamburini Header" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=225&section=header&reversal=false&color=0:0b0d12,35:1d4ed8,75:3b82f6,100:c81e3a&text=Christofer%20Tamburini&fontSize=46&fontColor=FFFFFF&fontAlign=50&fontAlignY=32&desc=Full%20Stack%20Web%20Developer&descSize=19&descColor=93c5fd&descAlign=50&descAlignY=50" alt="Christofer Tamburini Header" />
 </div>
 
 <div align="center">
