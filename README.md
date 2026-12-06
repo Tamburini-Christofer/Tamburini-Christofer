@@ -126,7 +126,7 @@ const christofer = {
   <tr>
     <td width="40%" align="center" valign="middle">
       <a href="https://github.com/Tamburini-Christofer/Cv-Vetrina">
-        <img src="./assets/previews/cv-vetrina.png?v=10" width="320" height="192" alt="CV Vetrina Preview" />
+        <img src="./assets/previews/cv-vetrina.png?v=11" width="320" height="192" alt="CV Vetrina Preview" />
       </a>
     </td>
     <td width="60%" align="left" valign="middle">
@@ -145,7 +145,7 @@ const christofer = {
 
   <tr>
     <td width="40%" align="center" valign="middle">
-      <img src="./assets/chrisbook-preview.png?v=10" width="320" height="192" alt="ChrisBook Preview" />
+      <img src="./assets/chrisbook-preview.png?v=11" width="320" height="192" alt="ChrisBook Preview" />
     </td>
     <td width="60%" align="left" valign="middle">
       <br />
@@ -163,7 +163,7 @@ const christofer = {
 
   <tr>
     <td width="40%" align="center" valign="middle">
-      <img src="./assets/chriscash-preview.png?v=10" width="320" height="192" alt="ChrisCash Preview" />
+      <img src="./assets/chriscash-preview.png?v=11" width="320" height="192" alt="ChrisCash Preview" />
     </td>
     <td width="60%" align="left" valign="middle">
       <br />
@@ -181,7 +181,7 @@ const christofer = {
 
   <tr>
     <td width="40%" align="center" valign="middle">
-      <img src="./assets/chrisdo-preview.png?v=10" width="320" height="192" alt="ChrisDo Preview" />
+      <img src="./assets/chrisdo-preview.png?v=11" width="320" height="192" alt="ChrisDo Preview" />
     </td>
     <td width="60%" align="left" valign="middle">
       <br />
@@ -199,7 +199,7 @@ const christofer = {
 
   <tr>
     <td width="40%" align="center" valign="middle">
-      <img src="./assets/chrisgym-preview.png?v=10" width="320" height="192" alt="ChrisGym Preview" />
+      <img src="./assets/chrisgym-preview.png?v=11" width="320" height="192" alt="ChrisGym Preview" />
     </td>
     <td width="60%" align="left" valign="middle">
       <br />
@@ -217,7 +217,7 @@ const christofer = {
 
   <tr>
     <td width="40%" align="center" valign="middle">
-      <img src="./assets/chrisfood-preview.png?v=10" width="320" height="192" alt="ChrisFood Preview" />
+      <img src="./assets/chrisfood-preview.png?v=11" width="320" height="192" alt="ChrisFood Preview" />
     </td>
     <td width="60%" align="left" valign="middle">
       <br />
@@ -235,7 +235,7 @@ const christofer = {
 
   <tr>
     <td width="40%" align="center" valign="middle">
-      <img src="./assets/chrisnd-preview.png?v=10" width="320" height="192" alt="Chris&D Preview" />
+      <img src="./assets/chrisnd-preview.png?v=11" width="320" height="192" alt="Chris&D Preview" />
     </td>
     <td width="60%" align="left" valign="middle">
       <br />
