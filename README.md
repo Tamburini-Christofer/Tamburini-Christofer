@@ -1,8 +1,7 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=175&section=header&reversal=false&color=0:0b0d12,35:1d4ed8,75:3b82f6,100:c81e3a&text=Christofer%20Tamburini&fontSize=46&fontColor=FFFFFF&fontAlign=50&fontAlignY=36&desc=Full%20Stack%20Web%20Developer&descSize=19&descColor=93c5fd&descAlign=50&descAlignY=58" alt="Christofer Tamburini Header" />
-</div>
-
-<div align="center">
+  <h1>Christofer Tamburini</h1>
+  <h3>Full Stack Web Developer</h3>
+  <br />
   <a href="https://www.linkedin.com/in/christofer-tamburini-6710b5346/" title="LinkedIn">
     <img src="https://api.iconify.design/mdi/linkedin.svg?color=%23ffffff" height="30" alt="LinkedIn" />
   </a>
@@ -22,14 +21,12 @@
   <a href="https://www.facebook.com/christofer.tamburini" title="Facebook">
     <img src="https://api.iconify.design/mdi/facebook.svg?color=%23ffffff" height="30" alt="Facebook" />
   </a>
+  <br /><br />
+  <p>
+    <strong>Boolean Alumni</strong> · Trento, Italia · Disponibile in sede e da remoto<br />
+    React · TypeScript · Next.js · Tailwind CSS · Node.js · Express · MySQL · Python
+  </p>
 </div>
-
-<br />
-
-<p align="center">
-  <strong>Boolean Alumni</strong> · Trento, Italia · Disponibile in sede e da remoto<br />
-  React · TypeScript · Next.js · Tailwind CSS · Node.js · Express · MySQL · Python
-</p>
 
 <br />
 
@@ -379,6 +376,8 @@ const christofer = {
 
 <br />
 
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&reversal=false&color=0:0b0d12,35:1d4ed8,75:3b82f6,100:c81e3a" alt="Christofer Tamburini Footer" />
-</div>
+<hr />
+
+<p align="center">
+  <sub>Christofer Tamburini · Full Stack Web Developer</sub>
+</p>
