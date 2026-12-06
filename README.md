@@ -2,28 +2,48 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&section=header&reversal=false&color=0:0b0d12,35:1d4ed8,75:3b82f6,100:c81e3a&text=Christofer%20Tamburini&fontSize=48&fontColor=FFFFFF&fontAlign=50&fontAlignY=34&desc=Full%20Stack%20Web%20Developer&descSize=20&descColor=93c5fd&descAlign=50&descAlignY=54" alt="Christofer Tamburini Header" />
 </div>
 
-<p align="center">
-  Sviluppatore Web con preparazione <strong>Full Stack</strong> conseguita presso <strong>Boolean</strong>.<br />
-  Appassionato di interfacce moderne, codice pulito e architetture web scalabili.
-</p>
-
 <div align="center">
-  <a href="https://www.linkedin.com/in/christofer-tamburini-6710b5346/">
-    <img src="https://img.shields.io/badge/LinkedIn-2563eb?style=for-the-badge&logo=linkedin&logoColor=white" height="30" alt="LinkedIn" />
-  </a>
-  <a href="mailto:christofer.tamburini92@gmail.com">
-    <img src="https://img.shields.io/badge/Email-1e293b?style=for-the-badge&logo=gmail&logoColor=93c5fd" height="30" alt="Email" />
-  </a>
-  <a href="https://github.com/Tamburini-Christofer?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-2563eb?style=for-the-badge&logo=github&logoColor=white" height="30" alt="Repositories" />
-  </a>
-  <a href="https://www.instagram.com/christofer.tamburini/">
-    <img src="https://img.shields.io/badge/Instagram-1e293b?style=for-the-badge&logo=instagram&logoColor=93c5fd" height="30" alt="Instagram" />
-  </a>
-  <a href="https://www.facebook.com/christofer.tamburini">
-    <img src="https://img.shields.io/badge/Facebook-2563eb?style=for-the-badge&logo=facebook&logoColor=white" height="30" alt="Facebook" />
+  <a href="https://readme-typing-svg.demolab.com">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=93C5FD&center=true&vCenter=true&width=620&lines=Full+Stack+Web+Developer+%E2%80%A2+Boolean+Alumni;Frontend%3A+React+%E2%80%A2+TypeScript+%E2%80%A2+Tailwind+CSS;Backend%3A+Node.js+%E2%80%A2+Express+%E2%80%A2+MySQL+%E2%80%A2+Python;Dal+design+su+Figma+al+codice+in+produzione" alt="Typing SVG" />
   </a>
 </div>
+
+<br />
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/christofer-tamburini-6710b5346/" title="LinkedIn">
+    <img src="https://img.shields.io/badge/-%20-1d4ed8?style=for-the-badge&logo=linkedin&logoColor=white" height="34" alt="LinkedIn" />
+  </a>
+  <a href="mailto:christofer.tamburini92@gmail.com" title="Email">
+    <img src="https://img.shields.io/badge/-%20-c81e3a?style=for-the-badge&logo=gmail&logoColor=white" height="34" alt="Email" />
+  </a>
+  <a href="https://github.com/Tamburini-Christofer?tab=repositories" title="GitHub Repositories">
+    <img src="https://img.shields.io/badge/-%20-1d4ed8?style=for-the-badge&logo=github&logoColor=white" height="34" alt="GitHub Repositories" />
+  </a>
+  <a href="https://www.instagram.com/christofer.tamburini/" title="Instagram">
+    <img src="https://img.shields.io/badge/-%20-c81e3a?style=for-the-badge&logo=instagram&logoColor=white" height="34" alt="Instagram" />
+  </a>
+  <a href="https://www.facebook.com/christofer.tamburini" title="Facebook">
+    <img src="https://img.shields.io/badge/-%20-1d4ed8?style=for-the-badge&logo=facebook&logoColor=white" height="34" alt="Facebook" />
+  </a>
+</div>
+
+<br />
+
+```ts
+const christofer = {
+  ruolo: "Full Stack Web Developer",
+  base: "Trento, Italia (disponibile anche in remoto)",
+  formazione: "Boolean — Full Stack Web Development",
+  focus: {
+    frontend: ["React", "TypeScript", "Next.js", "Tailwind CSS"],
+    backend: ["Node.js", "Express", "MySQL", "Python", "Java"],
+    qualita: ["REST API", "Responsive UI", "Testing con Jest", "Git Flow"],
+  },
+  approccio: "Cura del dettaglio visivo, codice pulito e attenzione all'esperienza utente.",
+  obiettivo: "Contribuire a team di prodotto costruendo applicazioni web solide e scalabili.",
+};
+```
 
 <br />
 
@@ -48,12 +68,12 @@
 
 <h3 align="center">Backend · Database · Linguaggi</h3>
 <div align="center">
-  <img src="https://img.shields.io/badge/Node.js-1e293b?style=for-the-badge&logo=nodedotjs&logoColor=93c5fd" height="28" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-1e293b?style=for-the-badge&logo=express&logoColor=93c5fd" height="28" alt="Express" />
-  <img src="https://img.shields.io/badge/MySQL-1e293b?style=for-the-badge&logo=mysql&logoColor=93c5fd" height="28" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Python-1e293b?style=for-the-badge&logo=python&logoColor=93c5fd" height="28" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-1e293b?style=for-the-badge&logo=openjdk&logoColor=93c5fd" height="28" alt="Java" />
-  <img src="https://img.shields.io/badge/PHP-1e293b?style=for-the-badge&logo=php&logoColor=93c5fd" height="28" alt="PHP" />
+  <img src="https://img.shields.io/badge/Node.js-be123c?style=for-the-badge&logo=nodedotjs&logoColor=white" height="28" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-be123c?style=for-the-badge&logo=express&logoColor=white" height="28" alt="Express" />
+  <img src="https://img.shields.io/badge/MySQL-be123c?style=for-the-badge&logo=mysql&logoColor=white" height="28" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Python-be123c?style=for-the-badge&logo=python&logoColor=white" height="28" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-be123c?style=for-the-badge&logo=openjdk&logoColor=white" height="28" alt="Java" />
+  <img src="https://img.shields.io/badge/PHP-be123c?style=for-the-badge&logo=php&logoColor=white" height="28" alt="PHP" />
 </div>
 
 <h3 align="center">Dev Tools · Testing · Workflow</h3>
@@ -72,13 +92,13 @@
 
 <h3 align="center">Design · Creatività · Hardware</h3>
 <div align="center">
-  <img src="https://img.shields.io/badge/Figma-1e293b?style=for-the-badge&logo=figma&logoColor=93c5fd" height="28" alt="Figma" />
-  <img src="https://img.shields.io/badge/Photoshop-1e293b?style=for-the-badge&logo=adobephotoshop&logoColor=93c5fd" height="28" alt="Adobe Photoshop" />
-  <img src="https://img.shields.io/badge/Premiere_Pro-1e293b?style=for-the-badge&logo=adobepremierepro&logoColor=93c5fd" height="28" alt="Adobe Premiere Pro" />
-  <img src="https://img.shields.io/badge/Blender-1e293b?style=for-the-badge&logo=blender&logoColor=93c5fd" height="28" alt="Blender" />
-  <img src="https://img.shields.io/badge/Canva-1e293b?style=for-the-badge&logo=canva&logoColor=93c5fd" height="28" alt="Canva" />
-  <img src="https://img.shields.io/badge/Arduino-1e293b?style=for-the-badge&logo=arduino&logoColor=93c5fd" height="28" alt="Arduino" />
-  <img src="https://img.shields.io/badge/Raspberry_Pi-1e293b?style=for-the-badge&logo=raspberrypi&logoColor=93c5fd" height="28" alt="Raspberry Pi" />
+  <img src="https://img.shields.io/badge/Figma-be123c?style=for-the-badge&logo=figma&logoColor=white" height="28" alt="Figma" />
+  <img src="https://img.shields.io/badge/Photoshop-be123c?style=for-the-badge&logo=adobephotoshop&logoColor=white" height="28" alt="Adobe Photoshop" />
+  <img src="https://img.shields.io/badge/Premiere_Pro-be123c?style=for-the-badge&logo=adobepremierepro&logoColor=white" height="28" alt="Adobe Premiere Pro" />
+  <img src="https://img.shields.io/badge/Blender-be123c?style=for-the-badge&logo=blender&logoColor=white" height="28" alt="Blender" />
+  <img src="https://img.shields.io/badge/Canva-be123c?style=for-the-badge&logo=canva&logoColor=white" height="28" alt="Canva" />
+  <img src="https://img.shields.io/badge/Arduino-be123c?style=for-the-badge&logo=arduino&logoColor=white" height="28" alt="Arduino" />
+  <img src="https://img.shields.io/badge/Raspberry_Pi-be123c?style=for-the-badge&logo=raspberrypi&logoColor=white" height="28" alt="Raspberry Pi" />
 </div>
 
 <h3 align="center">Strumenti & Automazioni AI</h3>
@@ -97,202 +117,257 @@
 
 ---
 
-<h2 align="center">Progetti (dal più recente)</h2>
-<p align="center">Selezione ordinata cronologicamente tra applicazioni web, progetti frontend, backend e formazione.</p>
+<h2 align="center">Progetti in Evidenza</h2>
+<p align="center">10 progetti selezionati in ordine cronologico (dal più recente), tra applicazioni Full Stack, Frontend e UI Design.</p>
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top" align="center">
-      <h3>CV Vetrina</h3>
-      <sub>Portfolio & Curriculum · Dic 2026</sub><br /><br />
+    <td width="40%" align="center" valign="middle">
       <a href="https://github.com/Tamburini-Christofer/Cv-Vetrina">
-        <img src="https://raw.githubusercontent.com/Tamburini-Christofer/Cv-Vetrina/main/Completato/desktop.png" width="360" height="200" alt="CV Vetrina Preview" />
-      </a>
-      <p>
-        Sito vetrina interattivo per presentare curriculum vitae, competenze tecniche, certificazioni e progetti, con download del CV in PDF e modulo contatti.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/HTML5-1e293b?style=flat-square&logo=html5&logoColor=93c5fd" alt="HTML5" />
-        <img src="https://img.shields.io/badge/CSS3-1e293b?style=flat-square&logo=css3&logoColor=93c5fd" alt="CSS3" />
-        <img src="https://img.shields.io/badge/JavaScript-1e293b?style=flat-square&logo=javascript&logoColor=93c5fd" alt="JavaScript" />
-      </p>
-      <a href="https://github.com/Tamburini-Christofer/Cv-Vetrina">
-        <img src="https://img.shields.io/badge/Vedi_Repository-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
+        <img src="https://raw.githubusercontent.com/Tamburini-Christofer/Cv-Vetrina/main/Completato/desktop.png" width="320" alt="CV Vetrina Preview" />
       </a>
     </td>
-    <td width="50%" valign="top" align="center">
-      <h3>XML · JSON · YAML</h3>
-      <sub>Serializzazione Dati · Giu 2026</sub><br /><br />
+    <td width="60%" valign="top">
+      <h3>1. CV Vetrina</h3>
+      <sub>Portfolio & Curriculum Interattivo · Dic 2026</sub>
+      <p>Sito vetrina personale pensato per presentare a colpo d'occhio competenze, formazione, certificazioni, esperienze lavorative e progetti svolti.</p>
+      <ul>
+        <li>Navigazione fluida a sezioni, effetto typewriter e animazioni CSS su scroll.</li>
+        <li>Download immediato del CV in PDF e modulo di contatto integrato.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/HTML5-2563eb?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-2563eb?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+        <img src="https://img.shields.io/badge/JavaScript-2563eb?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+        <a href="https://github.com/Tamburini-Christofer/Cv-Vetrina">
+          <img src="https://img.shields.io/badge/Vedi_Repository-be123c?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
+        </a>
+      </p>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="40%" align="center" valign="middle">
       <a href="https://github.com/Tamburini-Christofer/Progetto-4-XML-JSON-YAML">
-        <img src="https://raw.githubusercontent.com/Tamburini-Christofer/Progetto-4-XML-JSON-YAML/main/Readme.png" width="360" height="200" alt="XML JSON YAML Preview" />
+        <img src="https://raw.githubusercontent.com/Tamburini-Christofer/Progetto-4-XML-JSON-YAML/main/Readme.png" width="320" alt="XML JSON YAML Preview" />
       </a>
+    </td>
+    <td width="60%" valign="top">
+      <h3>2. XML · JSON · YAML</h3>
+      <sub>Serializzazione & Struttura Dati · Giu 2026</sub>
+      <p>Progetto di confronto pratico tra i tre principali formati di scambio dati, applicati alla modellazione dello stesso catalogo di videogiochi.</p>
+      <ul>
+        <li>Analisi di sintassi, leggibilità, gerarchie annidate e casi d'uso API/config.</li>
+        <li>Strutturazione coerente e validazione di dataset equivalenti nei tre formati.</li>
+      </ul>
       <p>
-        Progetto dedicato alla modellazione e al confronto pratico tra XML, JSON e YAML attraverso la strutturazione dello stesso dataset sui videogiochi.
+        <img src="https://img.shields.io/badge/JSON-2563eb?style=flat-square&logo=json&logoColor=white" alt="JSON" />
+        <img src="https://img.shields.io/badge/YAML-2563eb?style=flat-square&logo=yaml&logoColor=white" alt="YAML" />
+        <img src="https://img.shields.io/badge/XML-2563eb?style=flat-square" alt="XML" />
+        <a href="https://github.com/Tamburini-Christofer/Progetto-4-XML-JSON-YAML">
+          <img src="https://img.shields.io/badge/Vedi_Repository-be123c?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
+        </a>
       </p>
-      <p>
-        <img src="https://img.shields.io/badge/JSON-1e293b?style=flat-square&logo=json&logoColor=93c5fd" alt="JSON" />
-        <img src="https://img.shields.io/badge/YAML-1e293b?style=flat-square&logo=yaml&logoColor=93c5fd" alt="YAML" />
-        <img src="https://img.shields.io/badge/XML-1e293b?style=flat-square" alt="XML" />
-      </p>
-      <a href="https://github.com/Tamburini-Christofer/Progetto-4-XML-JSON-YAML">
-        <img src="https://img.shields.io/badge/Vedi_Repository-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
-      </a>
     </td>
   </tr>
 
   <tr>
-    <td width="50%" valign="top" align="center">
-      <h3>Mythos Grecia</h3>
-      <sub>Applicazione TypeScript · Giu 2026</sub><br /><br />
+    <td width="40%" align="center" valign="middle">
       <a href="https://github.com/Tamburini-Christofer/Progetto-2-TypeScript-Mythos-Grecia">
-        <img src="https://raw.githubusercontent.com/Tamburini-Christofer/Progetto-2-TypeScript-Mythos-Grecia/main/public/Dextop.png" width="360" height="200" alt="Mythos Grecia Preview" />
-      </a>
-      <p>
-        Applicazione web dedicata alla mitologia greca, sviluppata con tipizzazione statica per esplorare divinità, miti e schede informative.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/TypeScript-1e293b?style=flat-square&logo=typescript&logoColor=93c5fd" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/HTML5-1e293b?style=flat-square&logo=html5&logoColor=93c5fd" alt="HTML5" />
-        <img src="https://img.shields.io/badge/CSS3-1e293b?style=flat-square&logo=css3&logoColor=93c5fd" alt="CSS3" />
-      </p>
-      <a href="https://github.com/Tamburini-Christofer/Progetto-2-TypeScript-Mythos-Grecia">
-        <img src="https://img.shields.io/badge/Vedi_Repository-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
+        <img src="https://raw.githubusercontent.com/Tamburini-Christofer/Progetto-2-TypeScript-Mythos-Grecia/main/public/Dextop.png" height="200" alt="Mythos Grecia Preview" />
       </a>
     </td>
-    <td width="50%" valign="top" align="center">
-      <h3>Landing Page Tailwind CSS</h3>
-      <sub>UI & Responsive Design · Mag 2026</sub><br /><br />
+    <td width="60%" valign="top">
+      <h3>3. Mythos Grecia</h3>
+      <sub>Applicazione Web TypeScript · Giu 2026</sub>
+      <p>Applicazione web interattiva dedicata alla mitologia greca per esplorare divinità, eroi, leggende e schede tematiche.</p>
+      <ul>
+        <li>Tipizzazione rigorosa con interfacce TypeScript per modelli dati e componenti.</li>
+        <li>Layout responsive curato per una consultazione chiara su desktop e mobile.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/TypeScript-2563eb?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/HTML5-2563eb?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-2563eb?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+        <a href="https://github.com/Tamburini-Christofer/Progetto-2-TypeScript-Mythos-Grecia">
+          <img src="https://img.shields.io/badge/Vedi_Repository-be123c?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
+        </a>
+      </p>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="40%" align="center" valign="middle">
       <a href="https://github.com/Tamburini-Christofer/FrontendMentor-1-Tailwindcss">
-        <img src="https://raw.githubusercontent.com/Tamburini-Christofer/FrontendMentor-1-Tailwindcss/main/CompleteImg/2.a.FinitoDextop.png" width="360" height="200" alt="Tailwind CSS Landing Preview" />
+        <img src="https://raw.githubusercontent.com/Tamburini-Christofer/FrontendMentor-1-Tailwindcss/main/CompleteImg/2.a.FinitoDextop.png" width="320" alt="Tailwind CSS Landing Preview" />
       </a>
+    </td>
+    <td width="60%" valign="top">
+      <h3>4. Landing Page Tailwind CSS</h3>
+      <sub>UI & Responsive Design · Mag 2026</sub>
+      <p>Interfaccia frontend moderna progettata con Tailwind CSS per tradurre un mockup in una pagina responsive fedele al pixel.</p>
+      <ul>
+        <li>Approccio utility-first con attenzione a spaziatura, tipografia e gerarchia visiva.</li>
+        <li>Struttura modulare e codice CSS ottimizzato per la manutenibilità.</li>
+      </ul>
       <p>
-        Interfaccia frontend moderna e responsive realizzata con Tailwind CSS, curando gerarchia visiva, spaziature e codice pulito.
+        <img src="https://img.shields.io/badge/Tailwind_CSS-2563eb?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+        <img src="https://img.shields.io/badge/HTML5-2563eb?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-2563eb?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+        <a href="https://github.com/Tamburini-Christofer/FrontendMentor-1-Tailwindcss">
+          <img src="https://img.shields.io/badge/Vedi_Repository-be123c?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
+        </a>
       </p>
-      <p>
-        <img src="https://img.shields.io/badge/Tailwind_CSS-1e293b?style=flat-square&logo=tailwindcss&logoColor=93c5fd" alt="Tailwind CSS" />
-        <img src="https://img.shields.io/badge/HTML5-1e293b?style=flat-square&logo=html5&logoColor=93c5fd" alt="HTML5" />
-        <img src="https://img.shields.io/badge/CSS3-1e293b?style=flat-square&logo=css3&logoColor=93c5fd" alt="CSS3" />
-      </p>
-      <a href="https://github.com/Tamburini-Christofer/FrontendMentor-1-Tailwindcss">
-        <img src="https://img.shields.io/badge/Vedi_Repository-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
-      </a>
     </td>
   </tr>
 
   <tr>
-    <td width="50%" valign="top" align="center">
-      <h3>Christofer Tamburini — Il Sito</h3>
-      <sub>Portfolio & Design System · Apr 2026</sub><br /><br />
+    <td width="40%" align="center" valign="middle">
       <a href="https://github.com/Tamburini-Christofer/Christofer.Tamburini.il.sito">
-        <img src="https://raw.githubusercontent.com/Tamburini-Christofer/Christofer.Tamburini.il.sito/main/Complete-per-readme/3.a.HomepageCode.png" width="360" height="200" alt="Christofer Tamburini Il Sito Preview" />
-      </a>
-      <p>
-        Sito web personale documentato passo dopo passo: dalla macro-struttura su Draw.io al prototipo su Figma fino allo sviluppo in React e Vite.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/React-1e293b?style=flat-square&logo=react&logoColor=93c5fd" alt="React" />
-        <img src="https://img.shields.io/badge/Vite-1e293b?style=flat-square&logo=vite&logoColor=93c5fd" alt="Vite" />
-        <img src="https://img.shields.io/badge/Figma-1e293b?style=flat-square&logo=figma&logoColor=93c5fd" alt="Figma" />
-      </p>
-      <a href="https://github.com/Tamburini-Christofer/Christofer.Tamburini.il.sito">
-        <img src="https://img.shields.io/badge/Vedi_Repository-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
+        <img src="https://raw.githubusercontent.com/Tamburini-Christofer/Christofer.Tamburini.il.sito/main/Complete-per-readme/3.a.HomepageCode.png" height="200" alt="Christofer Tamburini Il Sito Preview" />
       </a>
     </td>
-    <td width="50%" valign="top" align="center">
-      <h3>DogmaNotIa — Calcolatrice</h3>
-      <sub>Applicazione React No-AI · Mar 2026</sub><br /><br />
-      <a href="https://github.com/Tamburini-Christofer/dogmaNotIa-Calcolatrice">
-        <img src="https://raw.githubusercontent.com/Tamburini-Christofer/dogmaNotIa-Calcolatrice/main/Completato.png" width="360" height="200" alt="DogmaNotIa Calcolatrice Preview" />
-      </a>
+    <td width="60%" valign="top">
+      <h3>5. Christofer Tamburini — Il Sito</h3>
+      <sub>Portfolio & Design System · Apr 2026</sub>
+      <p>Sito web personale sviluppato e documentato passo dopo passo, dalla progettazione della macro-struttura fino all'implementazione.</p>
+      <ul>
+        <li>Workflow completo: architettura su Draw.io, wireframe/prototipo Figma e codice React.</li>
+        <li>Componenti riutilizzabili, carosello interattivo e sezioni dedicate ai lavori.</li>
+      </ul>
       <p>
-        Calcolatrice interattiva sviluppata interamente senza assistenza IA, concentrandosi su gestione dello stato, logica di calcolo e resa estetica.
+        <img src="https://img.shields.io/badge/React-2563eb?style=flat-square&logo=react&logoColor=white" alt="React" />
+        <img src="https://img.shields.io/badge/Vite-2563eb?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+        <img src="https://img.shields.io/badge/Figma-2563eb?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
+        <a href="https://github.com/Tamburini-Christofer/Christofer.Tamburini.il.sito">
+          <img src="https://img.shields.io/badge/Vedi_Repository-be123c?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
+        </a>
       </p>
-      <p>
-        <img src="https://img.shields.io/badge/React-1e293b?style=flat-square&logo=react&logoColor=93c5fd" alt="React" />
-        <img src="https://img.shields.io/badge/JavaScript-1e293b?style=flat-square&logo=javascript&logoColor=93c5fd" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/CSS3-1e293b?style=flat-square&logo=css3&logoColor=93c5fd" alt="CSS3" />
-      </p>
-      <a href="https://github.com/Tamburini-Christofer/dogmaNotIa-Calcolatrice">
-        <img src="https://img.shields.io/badge/Vedi_Repository-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
-      </a>
     </td>
   </tr>
 
   <tr>
-    <td width="50%" valign="top" align="center">
-      <h3>Final Project Frontend</h3>
-      <sub>WebApp Film & Preferiti · Feb 2026</sub><br /><br />
-      <a href="https://github.com/Tamburini-Christofer/progetto-finale-spec-frontend-front">
-        <img src="https://raw.githubusercontent.com/Tamburini-Christofer/progetto-finale-spec-frontend-front/master/public/complete/preferiti.png" width="360" height="200" alt="Final Project Frontend Preview" />
-      </a>
-      <p>
-        Applicazione React per cercare, ordinare e confrontare fino a 4 film contemporaneamente, con gestione persistente della lista preferiti.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/React-1e293b?style=flat-square&logo=react&logoColor=93c5fd" alt="React" />
-        <img src="https://img.shields.io/badge/JavaScript-1e293b?style=flat-square&logo=javascript&logoColor=93c5fd" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/CSS3-1e293b?style=flat-square&logo=css3&logoColor=93c5fd" alt="CSS3" />
-      </p>
-      <a href="https://github.com/Tamburini-Christofer/progetto-finale-spec-frontend-front">
-        <img src="https://img.shields.io/badge/Vedi_Repository-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
+    <td width="40%" align="center" valign="middle">
+      <a href="https://github.com/Tamburini-Christofer/dogmaNotIa-Calcolatrice">
+        <img src="https://raw.githubusercontent.com/Tamburini-Christofer/dogmaNotIa-Calcolatrice/main/Completato.png" width="320" alt="DogmaNotIa Calcolatrice Preview" />
       </a>
     </td>
-    <td width="50%" valign="top" align="center">
-      <h3>Magic: The Gathering</h3>
-      <sub>WebApp API Carte · Feb 2026</sub><br /><br />
-      <a href="https://github.com/Tamburini-Christofer/Magic-TheGathering">
-        <img src="https://raw.githubusercontent.com/Tamburini-Christofer/Magic-TheGathering/main/public/Completato/Screenshot%202026-01-13%20141310.png" width="360" height="200" alt="Magic The Gathering Preview" />
-      </a>
+    <td width="60%" valign="top">
+      <h3>6. DogmaNotIa — Calcolatrice</h3>
+      <sub>Sfida React 100% No-AI · Mar 2026</sub>
+      <p>Calcolatrice interattiva realizzata interamente senza supporto di intelligenza artificiale per consolidare logica applicativa e problem solving.</p>
+      <ul>
+        <li>Gestione manuale di stato, operazioni concatenate e casi limite di input.</li>
+        <li>Design skeuomorfico curato per un'esperienza d'uso immediata e realistica.</li>
+      </ul>
       <p>
-        Applicazione basata su API esterne dedicata al mondo di Magic: The Gathering per cercare, filtrare e consultare i dettagli delle carte.
+        <img src="https://img.shields.io/badge/React-2563eb?style=flat-square&logo=react&logoColor=white" alt="React" />
+        <img src="https://img.shields.io/badge/JavaScript-2563eb?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/CSS3-2563eb?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+        <a href="https://github.com/Tamburini-Christofer/dogmaNotIa-Calcolatrice">
+          <img src="https://img.shields.io/badge/Vedi_Repository-be123c?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
+        </a>
       </p>
-      <p>
-        <img src="https://img.shields.io/badge/React-1e293b?style=flat-square&logo=react&logoColor=93c5fd" alt="React" />
-        <img src="https://img.shields.io/badge/REST_API-1e293b?style=flat-square" alt="REST API" />
-        <img src="https://img.shields.io/badge/CSS3-1e293b?style=flat-square&logo=css3&logoColor=93c5fd" alt="CSS3" />
-      </p>
-      <a href="https://github.com/Tamburini-Christofer/Magic-TheGathering">
-        <img src="https://img.shields.io/badge/Vedi_Repository-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
-      </a>
     </td>
   </tr>
 
   <tr>
-    <td width="50%" valign="top" align="center">
-      <h3>BooRoad</h3>
-      <sub>Gestione Viaggi & Contatti · Nov 2025</sub><br /><br />
-      <a href="https://github.com/Tamburini-Christofer/booroad-cs5-main">
-        <img src="https://raw.githubusercontent.com/Tamburini-Christofer/booroad-cs5-main/main/Completate/HomePage.png" width="360" height="200" alt="BooRoad Preview" />
-      </a>
-      <p>
-        Applicazione web per organizzare viaggi e rubrica partecipanti con layout a griglia, schede dettagliate e aggiunta dinamica di nuovi elementi.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/React-1e293b?style=flat-square&logo=react&logoColor=93c5fd" alt="React" />
-        <img src="https://img.shields.io/badge/JavaScript-1e293b?style=flat-square&logo=javascript&logoColor=93c5fd" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/Bootstrap-1e293b?style=flat-square&logo=bootstrap&logoColor=93c5fd" alt="Bootstrap" />
-      </p>
-      <a href="https://github.com/Tamburini-Christofer/booroad-cs5-main">
-        <img src="https://img.shields.io/badge/Vedi_Repository-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
+    <td width="40%" align="center" valign="middle">
+      <a href="https://github.com/Tamburini-Christofer/progetto-finale-spec-frontend-front">
+        <img src="https://raw.githubusercontent.com/Tamburini-Christofer/progetto-finale-spec-frontend-front/master/public/complete/preferiti.png" width="320" alt="Final Project Frontend Preview" />
       </a>
     </td>
-    <td width="50%" valign="top" align="center">
-      <h3>WebApp Cinema Full Stack</h3>
-      <sub>React + Express + MySQL · Nov 2025</sub><br /><br />
-      <a href="https://github.com/Tamburini-Christofer/webapp-react">
-        <img src="https://raw.githubusercontent.com/Tamburini-Christofer/webapp-react/main/Img_complete/Completato2.png" width="360" height="200" alt="WebApp Cinema Preview" />
-      </a>
+    <td width="60%" valign="top">
+      <h3>7. Final Project Frontend</h3>
+      <sub>WebApp Film & Comparatore · Feb 2026</sub>
+      <p>Applicazione React per cercare, filtrare, ordinare e confrontare fino a 4 film contemporaneamente, salvando i titoli preferiti.</p>
+      <ul>
+        <li>Ricerca dinamica, filtri combinati e comparatore side-by-side multi-elemento.</li>
+        <li>Gestione stato globale per lista preferiti e viste di dettaglio.</li>
+      </ul>
       <p>
-        Applicazione full-stack per esplorare il catalogo film e pubblicare recensioni, con frontend React/Vite collegato a API Express e database MySQL.
+        <img src="https://img.shields.io/badge/React-2563eb?style=flat-square&logo=react&logoColor=white" alt="React" />
+        <img src="https://img.shields.io/badge/JavaScript-2563eb?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/CSS3-2563eb?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+        <a href="https://github.com/Tamburini-Christofer/progetto-finale-spec-frontend-front">
+          <img src="https://img.shields.io/badge/Vedi_Repository-be123c?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
+        </a>
       </p>
-      <p>
-        <img src="https://img.shields.io/badge/React-1e293b?style=flat-square&logo=react&logoColor=93c5fd" alt="React" />
-        <img src="https://img.shields.io/badge/Express-1e293b?style=flat-square&logo=express&logoColor=93c5fd" alt="Express" />
-        <img src="https://img.shields.io/badge/MySQL-1e293b?style=flat-square&logo=mysql&logoColor=93c5fd" alt="MySQL" />
-      </p>
-      <a href="https://github.com/Tamburini-Christofer/webapp-react">
-        <img src="https://img.shields.io/badge/Vedi_Repository-c81e3a?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
+    </td>
+  </tr>
+
+  <tr>
+    <td width="40%" align="center" valign="middle">
+      <a href="https://github.com/Tamburini-Christofer/Magic-TheGathering">
+        <img src="https://raw.githubusercontent.com/Tamburini-Christofer/Magic-TheGathering/main/public/Completato/Screenshot%202026-01-13%20141310.png" width="320" alt="Magic The Gathering Preview" />
       </a>
+    </td>
+    <td width="60%" valign="top">
+      <h3>8. Magic: The Gathering</h3>
+      <sub>WebApp API Carte · Feb 2026</sub>
+      <p>Applicazione dedicata al gioco di carte Magic: The Gathering per consultare il catalogo tramite chiamate asincrone a REST API esterne.</p>
+      <ul>
+        <li>Ricerca in tempo reale per nome, colore, rarità ed espansione delle carte.</li>
+        <li>Visualizzazione dettagliata di statistiche, costi di mana e artwork.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/React-2563eb?style=flat-square&logo=react&logoColor=white" alt="React" />
+        <img src="https://img.shields.io/badge/REST_API-2563eb?style=flat-square" alt="REST API" />
+        <img src="https://img.shields.io/badge/CSS3-2563eb?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+        <a href="https://github.com/Tamburini-Christofer/Magic-TheGathering">
+          <img src="https://img.shields.io/badge/Vedi_Repository-be123c?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
+        </a>
+      </p>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="40%" align="center" valign="middle">
+      <a href="https://github.com/Tamburini-Christofer/booroad-cs5-main">
+        <img src="https://raw.githubusercontent.com/Tamburini-Christofer/booroad-cs5-main/main/Completate/HomePage.png" height="200" alt="BooRoad Preview" />
+      </a>
+    </td>
+    <td width="60%" valign="top">
+      <h3>9. BooRoad</h3>
+      <sub>Gestione Viaggi & Contatti · Nov 2025</sub>
+      <p>Applicazione web collaborativa per organizzare itinerari di viaggio e rubrica dei partecipanti con layout a griglia e schede interattive.</p>
+      <ul>
+        <li>Aggiunta dinamica di nuovi viaggi/contatti e navigazione tra viste di dettaglio.</li>
+        <li>Componenti React riutilizzabili e interfaccia responsive con Bootstrap.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/React-2563eb?style=flat-square&logo=react&logoColor=white" alt="React" />
+        <img src="https://img.shields.io/badge/JavaScript-2563eb?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/Bootstrap-2563eb?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+        <a href="https://github.com/Tamburini-Christofer/booroad-cs5-main">
+          <img src="https://img.shields.io/badge/Vedi_Repository-be123c?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
+        </a>
+      </p>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="40%" align="center" valign="middle">
+      <a href="https://github.com/Tamburini-Christofer/webapp-react">
+        <img src="https://raw.githubusercontent.com/Tamburini-Christofer/webapp-react/main/Img_complete/Completato2.png" height="200" alt="WebApp Cinema Preview" />
+      </a>
+    </td>
+    <td width="60%" valign="top">
+      <h3>10. WebApp Cinema Full Stack</h3>
+      <sub>React + Express + MySQL · Nov 2025</sub>
+      <p>Applicazione full-stack end-to-end per esplorare un catalogo di film, leggere le schede e pubblicare nuove recensioni salvate su database.</p>
+      <ul>
+        <li>Frontend SPA in React + Vite con React Router, Context Loader e Axios.</li>
+        <li>Backend Node.js + Express con rotte REST, middleware CORS ed errori su MySQL.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/React-2563eb?style=flat-square&logo=react&logoColor=white" alt="React" />
+        <img src="https://img.shields.io/badge/Express-2563eb?style=flat-square&logo=express&logoColor=white" alt="Express" />
+        <img src="https://img.shields.io/badge/MySQL-2563eb?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+        <a href="https://github.com/Tamburini-Christofer/webapp-react">
+          <img src="https://img.shields.io/badge/Vedi_Repository-be123c?style=flat-square&logo=github&logoColor=white" alt="Vedi Repository" />
+        </a>
+      </p>
     </td>
   </tr>
 </table>
