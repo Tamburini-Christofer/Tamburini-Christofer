@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="4" viewBox="0 0 1000 4" preserveAspectRatio="none" role="presentation">
+  <defs>
+    <linearGradient id="divgrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b0d12" stop-opacity="0" />
+      <stop offset="20%" stop-color="#2563eb" stop-opacity="1" />
+      <stop offset="50%" stop-color="#93c5fd" stop-opacity="1" />
+      <stop offset="80%" stop-color="#c81e3a" stop-opacity="1" />
+      <stop offset="100%" stop-color="#0b0d12" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1000" height="4" fill="url(#divgrad)" />
+</svg>

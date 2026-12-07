@@ -47,6 +47,10 @@ const christofer = {
 
 <br />
 
+<div align="center"><img src="./assets/titles/divider.svg" width="100%" height="3" alt="" /></div>
+
+<br />
+
 <div align="center"><img src="./assets/titles/tech-stack.svg?v=2" height="48" alt="Tech Stack & Competenze" /></div>
 
 <div align="center"><img src="./assets/titles/frontend.svg" height="30" alt="Frontend · Librerie · Framework" /></div>
@@ -115,6 +119,10 @@ const christofer = {
 </div>
 
 <br />
+
+<br />
+
+<div align="center"><img src="./assets/titles/divider.svg" width="100%" height="3" alt="" /></div>
 
 <br />
 
