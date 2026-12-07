@@ -125,8 +125,9 @@ const christofer = {
 <table width="100%">
   <tr>
     <td width="100%" align="center">
-      <br />
-      <img src="./assets/titles/proj/cv-vetrina.svg?v=4" height="44" alt="CV Vetrina" /><br /><sub>Portfolio & Curriculum Interattivo · Dic 2026</sub>
+      <br /><br />
+      <img src="./assets/titles/proj/cv-vetrina.svg?v=4" width=\"540\" alt="CV Vetrina" /><br />
+      <strong>Portfolio & Curriculum Interattivo · Dic 2026</strong>
         <br />
         <img src="./assets/badges/proj/html5.svg?v=7" width="90" height="25" alt="HTML5" /> <img src="./assets/badges/proj/css3.svg?v=7" width="90" height="25" alt="CSS3" /> <img src="./assets/badges/proj/javascript.svg?v=7" width="90" height="25" alt="JavaScript" />
         <br /><br />
@@ -140,13 +141,14 @@ const christofer = {
         • Download immediato del CV in PDF e modulo di contatto integrato.
         </p>
         <a href="https://github.com/Tamburini-Christofer/Cv-Vetrina"><img src="./assets/badges/proj/vedi-repository.svg?v=4" width="145" height="26" alt="Vedi Repository" /></a>
-      <br />
+      <br /><br />
     </td>
   </tr>
   <tr>
     <td width="100%" align="center">
-      <br />
-      <img src="./assets/titles/proj/chrisbook.svg?v=4" height="44" alt="ChrisBook — Book Companion" /><br /><sub>Libreria 3D & Catalogo · Dic 2026</sub>
+      <br /><br />
+      <img src="./assets/titles/proj/chrisbook.svg?v=4" width=\"540\" alt="ChrisBook — Book Companion" /><br />
+      <strong>Libreria 3D & Catalogo · Dic 2026</strong>
         <br />
         <img src="./assets/badges/proj/react-19-red.svg?v=7" width="90" height="25" alt="React 19" /> <img src="./assets/badges/proj/typescript-red.svg?v=7" width="90" height="25" alt="TypeScript" /> <img src="./assets/badges/proj/tailwindcss-red.svg?v=7" width="90" height="25" alt="Tailwind CSS" />
         <br /><br />
@@ -158,13 +160,14 @@ const christofer = {
         • Compilazione rapida tramite Open Library, scanner ISBN da fotocamera (ZXing Wasm) e export JSON.
         </p>
         <a href="mailto:christofer.tamburini92@gmail.com?subject=Richiesta%20codice%20ChrisBook"><img src="./assets/badges/proj/privato-su-richiesta.svg?v=4" width="145" height="26" alt="Privato · Su richiesta" /></a>
-      <br />
+      <br /><br />
     </td>
   </tr>
   <tr>
     <td width="100%" align="center">
-      <br />
-      <img src="./assets/titles/proj/chriscash.svg?v=4" height="44" alt="ChrisCash — Expense Companion" /><br /><sub>PWA Finanza Personale · Dic 2026</sub>
+      <br /><br />
+      <img src="./assets/titles/proj/chriscash.svg?v=4" width=\"540\" alt="ChrisCash — Expense Companion" /><br />
+      <strong>PWA Finanza Personale · Dic 2026</strong>
         <br />
         <img src="./assets/badges/proj/solidjs.svg?v=7" width="90" height="25" alt="Solid.js" /> <img src="./assets/badges/proj/typescript.svg?v=7" width="90" height="25" alt="TypeScript" /> <img src="./assets/badges/proj/tailwindcss.svg?v=7" width="90" height="25" alt="Tailwind CSS" />
         <br /><br />
@@ -176,13 +179,14 @@ const christofer = {
         • OCR locale per scontrini, sync PocketBase/Docker offline-first ed export A4/PDF e CSV.
         </p>
         <a href="mailto:christofer.tamburini92@gmail.com?subject=Richiesta%20codice%20ChrisCash"><img src="./assets/badges/proj/privato-su-richiesta.svg?v=4" width="145" height="26" alt="Privato · Su richiesta" /></a>
-      <br />
+      <br /><br />
     </td>
   </tr>
   <tr>
     <td width="100%" align="center">
-      <br />
-      <img src="./assets/titles/proj/chrisdo.svg?v=4" height="44" alt="ChrisDo — Task Companion" /><br /><sub>PWA Produttività & Gamification · Nov 2026</sub>
+      <br /><br />
+      <img src="./assets/titles/proj/chrisdo.svg?v=4" width=\"540\" alt="ChrisDo — Task Companion" /><br />
+      <strong>PWA Produttività & Gamification · Nov 2026</strong>
         <br />
         <img src="./assets/badges/proj/react-19-red.svg?v=7" width="90" height="25" alt="React 19" /> <img src="./assets/badges/proj/typescript-red.svg?v=7" width="90" height="25" alt="TypeScript" /> <img src="./assets/badges/proj/tailwindcss-red.svg?v=7" width="90" height="25" alt="Tailwind CSS" />
         <br /><br />
@@ -194,13 +198,14 @@ const christofer = {
         • Architettura 100% locale con Heatmap annuale, trend XP ed export report A4/PDF.
         </p>
         <a href="mailto:christofer.tamburini92@gmail.com?subject=Richiesta%20codice%20ChrisDo"><img src="./assets/badges/proj/privato-su-richiesta.svg?v=4" width="145" height="26" alt="Privato · Su richiesta" /></a>
-      <br />
+      <br /><br />
     </td>
   </tr>
   <tr>
     <td width="100%" align="center">
-      <br />
-      <img src="./assets/titles/proj/chrisgym.svg?v=4" height="44" alt="ChrisGym — Gym Companion" /><br /><sub>PWA Allenamento & Analytics · Dic 2026</sub>
+      <br /><br />
+      <img src="./assets/titles/proj/chrisgym.svg?v=4" width=\"540\" alt="ChrisGym — Gym Companion" /><br />
+      <strong>PWA Allenamento & Analytics · Dic 2026</strong>
         <br />
         <img src="./assets/badges/proj/angular-18.svg?v=7" width="90" height="25" alt="Angular 18" /> <img src="./assets/badges/proj/typescript.svg?v=7" width="90" height="25" alt="TypeScript" /> <img src="./assets/badges/proj/scss.svg?v=7" width="90" height="25" alt="SCSS" />
         <br /><br />
@@ -212,13 +217,14 @@ const christofer = {
         • Tracking peso, BMI, TDEE, sicurezza PIN, sync PocketBase offline-first e stampa schede A4.
         </p>
         <a href="mailto:christofer.tamburini92@gmail.com?subject=Richiesta%20codice%20ChrisGym"><img src="./assets/badges/proj/privato-su-richiesta.svg?v=4" width="145" height="26" alt="Privato · Su richiesta" /></a>
-      <br />
+      <br /><br />
     </td>
   </tr>
   <tr>
     <td width="100%" align="center">
-      <br />
-      <img src="./assets/titles/proj/chrisfood.svg?v=4" height="44" alt="ChrisFood — Food Companion" /><br /><sub>PWA Nutrizione & Meal Planning · Dic 2026</sub>
+      <br /><br />
+      <img src="./assets/titles/proj/chrisfood.svg?v=4" width=\"540\" alt="ChrisFood — Food Companion" /><br />
+      <strong>PWA Nutrizione & Meal Planning · Dic 2026</strong>
         <br />
         <img src="./assets/badges/proj/svelte-5-red.svg?v=7" width="90" height="25" alt="Svelte 5" /> <img src="./assets/badges/proj/javascript-red.svg?v=7" width="90" height="25" alt="JavaScript" /> <img src="./assets/badges/proj/tailwindcss-red.svg?v=7" width="90" height="25" alt="Tailwind CSS" />
         <br /><br />
@@ -230,13 +236,14 @@ const christofer = {
         • Dispensa/frigo virtuale con scarico scorte, idratazione, digiuno intermittente e report PDF A4.
         </p>
         <a href="mailto:christofer.tamburini92@gmail.com?subject=Richiesta%20codice%20ChrisFood"><img src="./assets/badges/proj/privato-su-richiesta.svg?v=4" width="145" height="26" alt="Privato · Su richiesta" /></a>
-      <br />
+      <br /><br />
     </td>
   </tr>
   <tr>
     <td width="100%" align="center">
-      <br />
-      <img src="./assets/titles/proj/chrisnd.svg?v=4" height="44" alt="Chris&D — D&D Companion" /><br /><sub>Piattaforma GDR & Tavolo 3D · Nov 2026</sub>
+      <br /><br />
+      <img src="./assets/titles/proj/chrisnd.svg?v=4" width=\"540\" alt="Chris&D — D&D Companion" /><br />
+      <strong>Piattaforma GDR & Tavolo 3D · Nov 2026</strong>
         <br />
         <img src="./assets/badges/proj/vuejs-3.svg?v=7" width="90" height="25" alt="Vue.js 3" /> <img src="./assets/badges/proj/typescript.svg?v=7" width="90" height="25" alt="TypeScript" /> <img src="./assets/badges/proj/tailwindcss.svg?v=7" width="90" height="25" alt="Tailwind CSS" />
         <br /><br />
@@ -248,13 +255,14 @@ const christofer = {
         • Architettura Local-First reattiva con Pinia e import/export completo delle campagne in JSON.
         </p>
         <a href="mailto:christofer.tamburini92@gmail.com?subject=Richiesta%20codice%20Chris%26D"><img src="./assets/badges/proj/privato-su-richiesta.svg?v=4" width="145" height="26" alt="Privato · Su richiesta" /></a>
-      <br />
+      <br /><br />
     </td>
   </tr>
   <tr>
     <td width="100%" align="center">
-      <br />
-      <img src="./assets/titles/proj/final-frontend.svg?v=4" height="44" alt="Final Project Frontend" /><br /><sub>WebApp Film & Comparatore · Feb 2026</sub>
+      <br /><br />
+      <img src="./assets/titles/proj/final-frontend.svg?v=4" width=\"540\" alt="Final Project Frontend" /><br />
+      <strong>WebApp Film & Comparatore · Feb 2026</strong>
         <br />
         <img src="./assets/badges/proj/react-red.svg?v=7" width="90" height="25" alt="React" /> <img src="./assets/badges/proj/javascript-red.svg?v=7" width="90" height="25" alt="JavaScript" /> <img src="./assets/badges/proj/css3-red.svg?v=7" width="90" height="25" alt="CSS3" />
         <br /><br />
@@ -268,13 +276,14 @@ const christofer = {
         • Gestione stato globale per lista preferiti e viste di dettaglio.
         </p>
         <a href="https://github.com/Tamburini-Christofer/progetto-finale-spec-frontend-front"><img src="./assets/badges/proj/vedi-repository.svg?v=4" width="145" height="26" alt="Vedi Repository" /></a>
-      <br />
+      <br /><br />
     </td>
   </tr>
   <tr>
     <td width="100%" align="center">
-      <br />
-      <img src="./assets/titles/proj/magic-mtg.svg?v=4" height="44" alt="Magic: The Gathering" /><br /><sub>WebApp API Carte · Feb 2026</sub>
+      <br /><br />
+      <img src="./assets/titles/proj/magic-mtg.svg?v=4" width=\"540\" alt="Magic: The Gathering" /><br />
+      <strong>WebApp API Carte · Feb 2026</strong>
         <br />
         <img src="./assets/badges/proj/react.svg?v=7" width="90" height="25" alt="React" /> <img src="./assets/badges/proj/rest-api.svg?v=7" width="90" height="25" alt="REST API" /> <img src="./assets/badges/proj/css3.svg?v=7" width="90" height="25" alt="CSS3" />
         <br /><br />
@@ -288,13 +297,14 @@ const christofer = {
         • Visualizzazione dettagliata di statistiche, costi di mana e artwork.
         </p>
         <a href="https://github.com/Tamburini-Christofer/Magic-TheGathering"><img src="./assets/badges/proj/vedi-repository.svg?v=4" width="145" height="26" alt="Vedi Repository" /></a>
-      <br />
+      <br /><br />
     </td>
   </tr>
   <tr>
     <td width="100%" align="center">
-      <br />
-      <img src="./assets/titles/proj/booroad.svg?v=4" height="44" alt="BooRoad" /><br /><sub>Gestione Viaggi & Contatti · Nov 2025</sub>
+      <br /><br />
+      <img src="./assets/titles/proj/booroad.svg?v=4" width=\"540\" alt="BooRoad" /><br />
+      <strong>Gestione Viaggi & Contatti · Nov 2025</strong>
         <br />
         <img src="./assets/badges/proj/react-red.svg?v=7" width="90" height="25" alt="React" /> <img src="./assets/badges/proj/javascript-red.svg?v=7" width="90" height="25" alt="JavaScript" /> <img src="./assets/badges/proj/bootstrap-red.svg?v=7" width="90" height="25" alt="Bootstrap" />
         <br /><br />
@@ -308,13 +318,14 @@ const christofer = {
         • Componenti React riutilizzabili e interfaccia responsive con Bootstrap.
         </p>
         <a href="https://github.com/Tamburini-Christofer/booroad-cs5-main"><img src="./assets/badges/proj/vedi-repository.svg?v=4" width="145" height="26" alt="Vedi Repository" /></a>
-      <br />
+      <br /><br />
     </td>
   </tr>
   <tr>
     <td width="100%" align="center">
-      <br />
-      <img src="./assets/titles/proj/tailwind-landing.svg?v=4" height="44" alt="Landing Page Tailwind CSS" /><br /><sub>UI & Responsive Design · Mag 2026</sub>
+      <br /><br />
+      <img src="./assets/titles/proj/tailwind-landing.svg?v=4" width=\"540\" alt="Landing Page Tailwind CSS" /><br />
+      <strong>UI & Responsive Design · Mag 2026</strong>
         <br />
         <img src="./assets/badges/proj/tailwindcss.svg?v=7" width="90" height="25" alt="Tailwind CSS" /> <img src="./assets/badges/proj/html5.svg?v=7" width="90" height="25" alt="HTML5" /> <img src="./assets/badges/proj/css3.svg?v=7" width="90" height="25" alt="CSS3" />
         <br /><br />
@@ -328,13 +339,14 @@ const christofer = {
         • Struttura modulare e codice CSS ottimizzato per la manutenibilità.
         </p>
         <a href="https://github.com/Tamburini-Christofer/FrontendMentor-1-Tailwindcss"><img src="./assets/badges/proj/vedi-repository.svg?v=4" width="145" height="26" alt="Vedi Repository" /></a>
-      <br />
+      <br /><br />
     </td>
   </tr>
   <tr>
     <td width="100%" align="center">
-      <br />
-      <img src="./assets/titles/proj/browser-extensions.svg?v=4" height="44" alt="Browser Extensions Manager UI" /><br /><sub>Dashboard Interattiva · Set 2025</sub>
+      <br /><br />
+      <img src="./assets/titles/proj/browser-extensions.svg?v=4" width=\"540\" alt="Browser Extensions Manager UI" /><br />
+      <strong>Dashboard Interattiva · Set 2025</strong>
         <br />
         <img src="./assets/badges/proj/html5-red.svg?v=7" width="90" height="25" alt="HTML5" /> <img src="./assets/badges/proj/css3-red.svg?v=7" width="90" height="25" alt="CSS3" /> <img src="./assets/badges/proj/javascript-red.svg?v=7" width="90" height="25" alt="JavaScript" />
         <br /><br />
@@ -348,13 +360,14 @@ const christofer = {
         • Layout adattivo multi-colonna con cura per contrasto e accessibilità.
         </p>
         <a href="https://github.com/Tamburini-Christofer/Junior-Ex_Front-browser-extensions-manager-ui-main"><img src="./assets/badges/proj/vedi-repository.svg?v=4" width="145" height="26" alt="Vedi Repository" /></a>
-      <br />
+      <br /><br />
     </td>
   </tr>
   <tr>
     <td width="100%" align="center">
-      <br />
-      <img src="./assets/titles/proj/super-mario.svg?v=4" height="44" alt="Speciale: Super Mario" /><br /><sub>CSS Grid Pixel Art · Set 2025</sub>
+      <br /><br />
+      <img src="./assets/titles/proj/super-mario.svg?v=4" width=\"540\" alt="Speciale: Super Mario" /><br />
+      <strong>CSS Grid Pixel Art · Set 2025</strong>
         <br />
         <img src="./assets/badges/proj/html5.svg?v=7" width="90" height="25" alt="HTML5" /> <img src="./assets/badges/proj/css3.svg?v=7" width="90" height="25" alt="CSS3" /> <img src="./assets/badges/proj/css-grid.svg?v=7" width="90" height="25" alt="CSS Grid" />
         <br /><br />
@@ -368,7 +381,7 @@ const christofer = {
         • Esercizio mirato sulla padronanza di posizionamento, proporzioni e CSS Grid.
         </p>
         <a href="https://github.com/Tamburini-Christofer/Special-Art-Supermario"><img src="./assets/badges/proj/vedi-repository.svg?v=4" width="145" height="26" alt="Vedi Repository" /></a>
-      <br />
+      <br /><br />
     </td>
   </tr>
 </table>
