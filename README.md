@@ -124,7 +124,7 @@ const christofer = {
 
 <div align="center">
   <br /><br />
-  <img src="./assets/titles/proj/cv-vetrina.svg?v=4" width=\"540\" alt="CV Vetrina" /><br />
+  <img src="./assets/titles/proj/cv-vetrina.svg?v=5" width="540" alt="CV Vetrina" /><br />
   <strong>Portfolio & Curriculum Interattivo · Dic 2026</strong>
     <br />
     <img src="./assets/badges/proj/html5.svg?v=7" width="90" height="25" alt="HTML5" /> <img src="./assets/badges/proj/css3.svg?v=7" width="90" height="25" alt="CSS3" /> <img src="./assets/badges/proj/javascript.svg?v=7" width="90" height="25" alt="JavaScript" />
@@ -150,7 +150,7 @@ const christofer = {
 
 <div align="center">
   <br /><br />
-  <img src="./assets/titles/proj/chrisbook.svg?v=4" width=\"540\" alt="ChrisBook — Book Companion" /><br />
+  <img src="./assets/titles/proj/chrisbook.svg?v=5" width="540" alt="ChrisBook — Book Companion" /><br />
   <strong>Libreria 3D & Catalogo · Dic 2026</strong>
     <br />
     <img src="./assets/badges/proj/react-19-red.svg?v=7" width="90" height="25" alt="React 19" /> <img src="./assets/badges/proj/typescript-red.svg?v=7" width="90" height="25" alt="TypeScript" /> <img src="./assets/badges/proj/tailwindcss-red.svg?v=7" width="90" height="25" alt="Tailwind CSS" />
@@ -174,7 +174,7 @@ const christofer = {
 
 <div align="center">
   <br /><br />
-  <img src="./assets/titles/proj/chriscash.svg?v=4" width=\"540\" alt="ChrisCash — Expense Companion" /><br />
+  <img src="./assets/titles/proj/chriscash.svg?v=5" width="540" alt="ChrisCash — Expense Companion" /><br />
   <strong>PWA Finanza Personale · Dic 2026</strong>
     <br />
     <img src="./assets/badges/proj/solidjs.svg?v=7" width="90" height="25" alt="Solid.js" /> <img src="./assets/badges/proj/typescript.svg?v=7" width="90" height="25" alt="TypeScript" /> <img src="./assets/badges/proj/tailwindcss.svg?v=7" width="90" height="25" alt="Tailwind CSS" />
@@ -198,7 +198,7 @@ const christofer = {
 
 <div align="center">
   <br /><br />
-  <img src="./assets/titles/proj/chrisdo.svg?v=4" width=\"540\" alt="ChrisDo — Task Companion" /><br />
+  <img src="./assets/titles/proj/chrisdo.svg?v=5" width="540" alt="ChrisDo — Task Companion" /><br />
   <strong>PWA Produttività & Gamification · Nov 2026</strong>
     <br />
     <img src="./assets/badges/proj/react-19-red.svg?v=7" width="90" height="25" alt="React 19" /> <img src="./assets/badges/proj/typescript-red.svg?v=7" width="90" height="25" alt="TypeScript" /> <img src="./assets/badges/proj/tailwindcss-red.svg?v=7" width="90" height="25" alt="Tailwind CSS" />
@@ -222,7 +222,7 @@ const christofer = {
 
 <div align="center">
   <br /><br />
-  <img src="./assets/titles/proj/chrisgym.svg?v=4" width=\"540\" alt="ChrisGym — Gym Companion" /><br />
+  <img src="./assets/titles/proj/chrisgym.svg?v=5" width="540" alt="ChrisGym — Gym Companion" /><br />
   <strong>PWA Allenamento & Analytics · Dic 2026</strong>
     <br />
     <img src="./assets/badges/proj/angular-18.svg?v=7" width="90" height="25" alt="Angular 18" /> <img src="./assets/badges/proj/typescript.svg?v=7" width="90" height="25" alt="TypeScript" /> <img src="./assets/badges/proj/scss.svg?v=7" width="90" height="25" alt="SCSS" />
@@ -246,7 +246,7 @@ const christofer = {
 
 <div align="center">
   <br /><br />
-  <img src="./assets/titles/proj/chrisfood.svg?v=4" width=\"540\" alt="ChrisFood — Food Companion" /><br />
+  <img src="./assets/titles/proj/chrisfood.svg?v=5" width="540" alt="ChrisFood — Food Companion" /><br />
   <strong>PWA Nutrizione & Meal Planning · Dic 2026</strong>
     <br />
     <img src="./assets/badges/proj/svelte-5-red.svg?v=7" width="90" height="25" alt="Svelte 5" /> <img src="./assets/badges/proj/javascript-red.svg?v=7" width="90" height="25" alt="JavaScript" /> <img src="./assets/badges/proj/tailwindcss-red.svg?v=7" width="90" height="25" alt="Tailwind CSS" />
@@ -270,7 +270,7 @@ const christofer = {
 
 <div align="center">
   <br /><br />
-  <img src="./assets/titles/proj/chrisnd.svg?v=4" width=\"540\" alt="Chris&D — D&D Companion" /><br />
+  <img src="./assets/titles/proj/chrisnd.svg?v=5" width="540" alt="Chris&D — D&D Companion" /><br />
   <strong>Piattaforma GDR & Tavolo 3D · Nov 2026</strong>
     <br />
     <img src="./assets/badges/proj/vuejs-3.svg?v=7" width="90" height="25" alt="Vue.js 3" /> <img src="./assets/badges/proj/typescript.svg?v=7" width="90" height="25" alt="TypeScript" /> <img src="./assets/badges/proj/tailwindcss.svg?v=7" width="90" height="25" alt="Tailwind CSS" />
@@ -294,7 +294,7 @@ const christofer = {
 
 <div align="center">
   <br /><br />
-  <img src="./assets/titles/proj/final-frontend.svg?v=4" width=\"540\" alt="Final Project Frontend" /><br />
+  <img src="./assets/titles/proj/final-frontend.svg?v=5" width="540" alt="Final Project Frontend" /><br />
   <strong>WebApp Film & Comparatore · Feb 2026</strong>
     <br />
     <img src="./assets/badges/proj/react-red.svg?v=7" width="90" height="25" alt="React" /> <img src="./assets/badges/proj/javascript-red.svg?v=7" width="90" height="25" alt="JavaScript" /> <img src="./assets/badges/proj/css3-red.svg?v=7" width="90" height="25" alt="CSS3" />
@@ -320,7 +320,7 @@ const christofer = {
 
 <div align="center">
   <br /><br />
-  <img src="./assets/titles/proj/magic-mtg.svg?v=4" width=\"540\" alt="Magic: The Gathering" /><br />
+  <img src="./assets/titles/proj/magic-mtg.svg?v=5" width="540" alt="Magic: The Gathering" /><br />
   <strong>WebApp API Carte · Feb 2026</strong>
     <br />
     <img src="./assets/badges/proj/react.svg?v=7" width="90" height="25" alt="React" /> <img src="./assets/badges/proj/rest-api.svg?v=7" width="90" height="25" alt="REST API" /> <img src="./assets/badges/proj/css3.svg?v=7" width="90" height="25" alt="CSS3" />
@@ -346,7 +346,7 @@ const christofer = {
 
 <div align="center">
   <br /><br />
-  <img src="./assets/titles/proj/booroad.svg?v=4" width=\"540\" alt="BooRoad" /><br />
+  <img src="./assets/titles/proj/booroad.svg?v=5" width="540" alt="BooRoad" /><br />
   <strong>Gestione Viaggi & Contatti · Nov 2025</strong>
     <br />
     <img src="./assets/badges/proj/react-red.svg?v=7" width="90" height="25" alt="React" /> <img src="./assets/badges/proj/javascript-red.svg?v=7" width="90" height="25" alt="JavaScript" /> <img src="./assets/badges/proj/bootstrap-red.svg?v=7" width="90" height="25" alt="Bootstrap" />
@@ -372,7 +372,7 @@ const christofer = {
 
 <div align="center">
   <br /><br />
-  <img src="./assets/titles/proj/tailwind-landing.svg?v=4" width=\"540\" alt="Landing Page Tailwind CSS" /><br />
+  <img src="./assets/titles/proj/tailwind-landing.svg?v=5" width="540" alt="Landing Page Tailwind CSS" /><br />
   <strong>UI & Responsive Design · Mag 2026</strong>
     <br />
     <img src="./assets/badges/proj/tailwindcss.svg?v=7" width="90" height="25" alt="Tailwind CSS" /> <img src="./assets/badges/proj/html5.svg?v=7" width="90" height="25" alt="HTML5" /> <img src="./assets/badges/proj/css3.svg?v=7" width="90" height="25" alt="CSS3" />
@@ -398,7 +398,7 @@ const christofer = {
 
 <div align="center">
   <br /><br />
-  <img src="./assets/titles/proj/browser-extensions.svg?v=4" width=\"540\" alt="Browser Extensions Manager UI" /><br />
+  <img src="./assets/titles/proj/browser-extensions.svg?v=5" width="540" alt="Browser Extensions Manager UI" /><br />
   <strong>Dashboard Interattiva · Set 2025</strong>
     <br />
     <img src="./assets/badges/proj/html5-red.svg?v=7" width="90" height="25" alt="HTML5" /> <img src="./assets/badges/proj/css3-red.svg?v=7" width="90" height="25" alt="CSS3" /> <img src="./assets/badges/proj/javascript-red.svg?v=7" width="90" height="25" alt="JavaScript" />
@@ -424,7 +424,7 @@ const christofer = {
 
 <div align="center">
   <br /><br />
-  <img src="./assets/titles/proj/super-mario.svg?v=4" width=\"540\" alt="Speciale: Super Mario" /><br />
+  <img src="./assets/titles/proj/super-mario.svg?v=5" width="540" alt="Speciale: Super Mario" /><br />
   <strong>CSS Grid Pixel Art · Set 2025</strong>
     <br />
     <img src="./assets/badges/proj/html5.svg?v=7" width="90" height="25" alt="HTML5" /> <img src="./assets/badges/proj/css3.svg?v=7" width="90" height="25" alt="CSS3" /> <img src="./assets/badges/proj/css-grid.svg?v=7" width="90" height="25" alt="CSS Grid" />
