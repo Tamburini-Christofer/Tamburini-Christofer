@@ -123,7 +123,7 @@ const christofer = {
 <br />
 
 <div align="center">
-  <img src="./assets/titles/proj/cv-vetrina.svg?v=3" height="34" alt="CV Vetrina" /><br /><sub>Portfolio & Curriculum Interattivo · Dic 2026</sub>
+  <img src="./assets/titles/proj/cv-vetrina.svg?v=4" height=\"44\" alt="CV Vetrina" /><br /><sub>Portfolio & Curriculum Interattivo · Dic 2026</sub>
   <br />
   <img src="./assets/badges/proj/html5.svg?v=7" width="90" height="25" alt="HTML5" /> <img src="./assets/badges/proj/css3.svg?v=7" width="90" height="25" alt="CSS3" /> <img src="./assets/badges/proj/javascript.svg?v=7" width="90" height="25" alt="JavaScript" />
   <br /><br />
@@ -146,7 +146,7 @@ const christofer = {
 <br />
 
 <div align="center">
-  <img src="./assets/titles/proj/chrisbook.svg?v=3" height="34" alt="ChrisBook — Book Companion" /><br /><sub>Libreria 3D & Catalogo · Dic 2026</sub>
+  <img src="./assets/titles/proj/chrisbook.svg?v=4" height=\"44\" alt="ChrisBook — Book Companion" /><br /><sub>Libreria 3D & Catalogo · Dic 2026</sub>
   <br />
   <img src="./assets/badges/proj/react-19-red.svg?v=7" width="90" height="25" alt="React 19" /> <img src="./assets/badges/proj/typescript-red.svg?v=7" width="90" height="25" alt="TypeScript" /> <img src="./assets/badges/proj/tailwindcss-red.svg?v=7" width="90" height="25" alt="Tailwind CSS" />
   <br /><br />
@@ -167,7 +167,7 @@ const christofer = {
 <br />
 
 <div align="center">
-  <img src="./assets/titles/proj/chriscash.svg?v=3" height="34" alt="ChrisCash — Expense Companion" /><br /><sub>PWA Finanza Personale · Dic 2026</sub>
+  <img src="./assets/titles/proj/chriscash.svg?v=4" height=\"44\" alt="ChrisCash — Expense Companion" /><br /><sub>PWA Finanza Personale · Dic 2026</sub>
   <br />
   <img src="./assets/badges/proj/solidjs.svg?v=7" width="90" height="25" alt="Solid.js" /> <img src="./assets/badges/proj/typescript.svg?v=7" width="90" height="25" alt="TypeScript" /> <img src="./assets/badges/proj/tailwindcss.svg?v=7" width="90" height="25" alt="Tailwind CSS" />
   <br /><br />
@@ -188,7 +188,7 @@ const christofer = {
 <br />
 
 <div align="center">
-  <img src="./assets/titles/proj/chrisdo.svg?v=3" height="34" alt="ChrisDo — Task Companion" /><br /><sub>PWA Produttività & Gamification · Nov 2026</sub>
+  <img src="./assets/titles/proj/chrisdo.svg?v=4" height=\"44\" alt="ChrisDo — Task Companion" /><br /><sub>PWA Produttività & Gamification · Nov 2026</sub>
   <br />
   <img src="./assets/badges/proj/react-19-red.svg?v=7" width="90" height="25" alt="React 19" /> <img src="./assets/badges/proj/typescript-red.svg?v=7" width="90" height="25" alt="TypeScript" /> <img src="./assets/badges/proj/tailwindcss-red.svg?v=7" width="90" height="25" alt="Tailwind CSS" />
   <br /><br />
@@ -209,7 +209,7 @@ const christofer = {
 <br />
 
 <div align="center">
-  <img src="./assets/titles/proj/chrisgym.svg?v=3" height="34" alt="ChrisGym — Gym Companion" /><br /><sub>PWA Allenamento & Analytics · Dic 2026</sub>
+  <img src="./assets/titles/proj/chrisgym.svg?v=4" height=\"44\" alt="ChrisGym — Gym Companion" /><br /><sub>PWA Allenamento & Analytics · Dic 2026</sub>
   <br />
   <img src="./assets/badges/proj/angular-18.svg?v=7" width="90" height="25" alt="Angular 18" /> <img src="./assets/badges/proj/typescript.svg?v=7" width="90" height="25" alt="TypeScript" /> <img src="./assets/badges/proj/scss.svg?v=7" width="90" height="25" alt="SCSS" />
   <br /><br />
@@ -230,7 +230,7 @@ const christofer = {
 <br />
 
 <div align="center">
-  <img src="./assets/titles/proj/chrisfood.svg?v=3" height="34" alt="ChrisFood — Food Companion" /><br /><sub>PWA Nutrizione & Meal Planning · Dic 2026</sub>
+  <img src="./assets/titles/proj/chrisfood.svg?v=4" height=\"44\" alt="ChrisFood — Food Companion" /><br /><sub>PWA Nutrizione & Meal Planning · Dic 2026</sub>
   <br />
   <img src="./assets/badges/proj/svelte-5-red.svg?v=7" width="90" height="25" alt="Svelte 5" /> <img src="./assets/badges/proj/javascript-red.svg?v=7" width="90" height="25" alt="JavaScript" /> <img src="./assets/badges/proj/tailwindcss-red.svg?v=7" width="90" height="25" alt="Tailwind CSS" />
   <br /><br />
@@ -251,7 +251,7 @@ const christofer = {
 <br />
 
 <div align="center">
-  <img src="./assets/titles/proj/chrisnd.svg?v=3" height="34" alt="Chris&D — D&D Companion" /><br /><sub>Piattaforma GDR & Tavolo 3D · Nov 2026</sub>
+  <img src="./assets/titles/proj/chrisnd.svg?v=4" height=\"44\" alt="Chris&D — D&D Companion" /><br /><sub>Piattaforma GDR & Tavolo 3D · Nov 2026</sub>
   <br />
   <img src="./assets/badges/proj/vuejs-3.svg?v=7" width="90" height="25" alt="Vue.js 3" /> <img src="./assets/badges/proj/typescript.svg?v=7" width="90" height="25" alt="TypeScript" /> <img src="./assets/badges/proj/tailwindcss.svg?v=7" width="90" height="25" alt="Tailwind CSS" />
   <br /><br />
@@ -272,7 +272,7 @@ const christofer = {
 <br />
 
 <div align="center">
-  <img src="./assets/titles/proj/final-frontend.svg?v=3" height="34" alt="Final Project Frontend" /><br /><sub>WebApp Film & Comparatore · Feb 2026</sub>
+  <img src="./assets/titles/proj/final-frontend.svg?v=4" height=\"44\" alt="Final Project Frontend" /><br /><sub>WebApp Film & Comparatore · Feb 2026</sub>
   <br />
   <img src="./assets/badges/proj/react-red.svg?v=7" width="90" height="25" alt="React" /> <img src="./assets/badges/proj/javascript-red.svg?v=7" width="90" height="25" alt="JavaScript" /> <img src="./assets/badges/proj/css3-red.svg?v=7" width="90" height="25" alt="CSS3" />
   <br /><br />
@@ -295,7 +295,7 @@ const christofer = {
 <br />
 
 <div align="center">
-  <img src="./assets/titles/proj/magic-mtg.svg?v=3" height="34" alt="Magic: The Gathering" /><br /><sub>WebApp API Carte · Feb 2026</sub>
+  <img src="./assets/titles/proj/magic-mtg.svg?v=4" height=\"44\" alt="Magic: The Gathering" /><br /><sub>WebApp API Carte · Feb 2026</sub>
   <br />
   <img src="./assets/badges/proj/react.svg?v=7" width="90" height="25" alt="React" /> <img src="./assets/badges/proj/rest-api.svg?v=7" width="90" height="25" alt="REST API" /> <img src="./assets/badges/proj/css3.svg?v=7" width="90" height="25" alt="CSS3" />
   <br /><br />
@@ -318,7 +318,7 @@ const christofer = {
 <br />
 
 <div align="center">
-  <img src="./assets/titles/proj/booroad.svg?v=3" height="34" alt="BooRoad" /><br /><sub>Gestione Viaggi & Contatti · Nov 2025</sub>
+  <img src="./assets/titles/proj/booroad.svg?v=4" height=\"44\" alt="BooRoad" /><br /><sub>Gestione Viaggi & Contatti · Nov 2025</sub>
   <br />
   <img src="./assets/badges/proj/react-red.svg?v=7" width="90" height="25" alt="React" /> <img src="./assets/badges/proj/javascript-red.svg?v=7" width="90" height="25" alt="JavaScript" /> <img src="./assets/badges/proj/bootstrap-red.svg?v=7" width="90" height="25" alt="Bootstrap" />
   <br /><br />
@@ -341,7 +341,7 @@ const christofer = {
 <br />
 
 <div align="center">
-  <img src="./assets/titles/proj/tailwind-landing.svg?v=3" height="34" alt="Landing Page Tailwind CSS" /><br /><sub>UI & Responsive Design · Mag 2026</sub>
+  <img src="./assets/titles/proj/tailwind-landing.svg?v=4" height=\"44\" alt="Landing Page Tailwind CSS" /><br /><sub>UI & Responsive Design · Mag 2026</sub>
   <br />
   <img src="./assets/badges/proj/tailwindcss.svg?v=7" width="90" height="25" alt="Tailwind CSS" /> <img src="./assets/badges/proj/html5.svg?v=7" width="90" height="25" alt="HTML5" /> <img src="./assets/badges/proj/css3.svg?v=7" width="90" height="25" alt="CSS3" />
   <br /><br />
@@ -364,7 +364,7 @@ const christofer = {
 <br />
 
 <div align="center">
-  <img src="./assets/titles/proj/browser-extensions.svg?v=3" height="34" alt="Browser Extensions Manager UI" /><br /><sub>Dashboard Interattiva · Set 2025</sub>
+  <img src="./assets/titles/proj/browser-extensions.svg?v=4" height=\"44\" alt="Browser Extensions Manager UI" /><br /><sub>Dashboard Interattiva · Set 2025</sub>
   <br />
   <img src="./assets/badges/proj/html5-red.svg?v=7" width="90" height="25" alt="HTML5" /> <img src="./assets/badges/proj/css3-red.svg?v=7" width="90" height="25" alt="CSS3" /> <img src="./assets/badges/proj/javascript-red.svg?v=7" width="90" height="25" alt="JavaScript" />
   <br /><br />
@@ -387,7 +387,7 @@ const christofer = {
 <br />
 
 <div align="center">
-  <img src="./assets/titles/proj/super-mario.svg?v=3" height="34" alt="Speciale: Super Mario" /><br /><sub>CSS Grid Pixel Art · Set 2025</sub>
+  <img src="./assets/titles/proj/super-mario.svg?v=4" height=\"44\" alt="Speciale: Super Mario" /><br /><sub>CSS Grid Pixel Art · Set 2025</sub>
   <br />
   <img src="./assets/badges/proj/html5.svg?v=7" width="90" height="25" alt="HTML5" /> <img src="./assets/badges/proj/css3.svg?v=7" width="90" height="25" alt="CSS3" /> <img src="./assets/badges/proj/css-grid.svg?v=7" width="90" height="25" alt="CSS Grid" />
   <br /><br />
